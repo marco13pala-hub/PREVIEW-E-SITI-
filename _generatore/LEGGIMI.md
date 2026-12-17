@@ -12,3 +12,5 @@ Tempo massimo per anteprima: 10 minuti.
 Banner in alto ("Anteprima gratuita creata da WEBORA..."): il link WhatsApp usa SEMPRE il numero di WEBORA 393751007718. Solo la pillola fissa "Prenota ora" usa il numero dell'attivita'.
 
 Toggle: il pallino colorato deve seguire il tab attivo con QUALSIASI chiave (a/b o altre): nel generatore e' gia' gestito. Se scrivi HTML a mano, la regola CSS .seg[data-on=...] deve coprire la chiave del secondo tab.
+
+Preferenza di Marco (17/12): quando cerchi i dati di un prospect, se trovi anche l'email personale del titolare (non solo info@), preferiscila e salutalo per nome. Non e' obbligatorio: usa solo email scritte in pagine reali, mai indovinate.
