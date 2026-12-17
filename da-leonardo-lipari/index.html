@@ -195,7 +195,6 @@ footer{border-top:1px solid var(--line);padding:30px 20px 120px;text-align:cente
 @media(max-width:820px){.fix{left:0;right:0;display:flex;justify-content:center;bottom:calc(14px + env(safe-area-inset-bottom,0))}}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
@@ -419,8 +418,8 @@ addEventListener('keydown',function(e){if(!lb)return;if(e.key==='Escape')close()
 var sl=$$('.slide'),dots=$('#dots'),si=0,timer;
 sl.forEach(function(_,i){var b=document.createElement('button');b.setAttribute('aria-label','Recensione '+(i+1));b.onclick=function(){go(i,true)};dots.appendChild(b)});
 function go(i,manual){si=(i+sl.length)%sl.length;sl.forEach(function(s,k){s.classList.toggle('on',k===si)});$$('button',dots).forEach(function(b,k){b.setAttribute('aria-current',k===si)});if(manual){clearInterval(timer);auto()}}
-function auto(){if(!reduce)timer=setInterval(function(){go(si+1)},5600)}
-go(0);auto();var car=$('#car');car.addEventListener('pointerenter',function(){clearInterval(timer)});car.addEventListener('pointerleave',auto);
+function auto(){clearInterval(timer);timer=setInterval(function(){go(si+1)},5600)}
+go(0);auto();var car=$('#car');car.addEventListener('pointerenter',function(e){if(e.pointerType==='mouse')clearInterval(timer)});car.addEventListener('pointerleave',function(e){if(e.pointerType==='mouse')auto()});var cx=0;car.addEventListener('touchstart',function(e){cx=e.touches[0].clientX},{passive:true});car.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-cx;if(Math.abs(d)>40)go(si+(d<0?1:-1),true)});
 var cp=$('#cp');cp.addEventListener('click',function(){try{navigator.clipboard.writeText('+39 333 1766811')}catch(e){}cp.textContent='Copiato';setTimeout(function(){cp.textContent='Copia'},1600)});
 })();
 </script>
