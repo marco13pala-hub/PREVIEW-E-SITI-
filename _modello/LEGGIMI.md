@@ -4,3 +4,5 @@ Cambia colori e font in base al brand dell'attivita' (variabili :root e Google F
 Struttura: barra anteprima, header con progress, hero (foto a tutto bordo + logo prima + titolo), marquee, interruttore animato, quiz in 2 domande, galleria con filtri e lightbox, recensioni vere, schede, contatti, UNA pillola fissa "Prenota ora · WhatsApp".
 Regole: niente modalita' scura, niente immagini ripetute, niente dati inventati, nessun overflow a 390px.
 Pubblica in <slug>/index.html + <slug>/img/ nella radice del repo.
+
+REGOLA: striscia e recensioni devono muoversi sempre (niente regola prefers-reduced-motion, il telefono di Marco la ha attiva). Recensioni scorrevoli anche col dito.
