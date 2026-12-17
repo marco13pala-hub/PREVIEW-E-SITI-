@@ -4,7 +4,7 @@ src=open(BASE,encoding='utf8').read()
 css=re.search(r'<style>(.*?)</style>',src,re.S).group(1)
 # togli blocco :root (verra' rigenerato)
 css=re.sub(r':root\{.*?\}\n','',css,count=1,flags=re.S)
-js_tail=src[src.index("var tiles=$$('.tile')"):src.index("</script>")]
+_a=src.index("var tiles=$$('.tile')");js_tail=src[_a:src.index("</script>",_a)]
 e=lambda s:html.escape(s,quote=True)
 def js(s):return json.dumps(s,ensure_ascii=False)
 def build(S):
@@ -85,7 +85,7 @@ q1();
     cp="var cp=$('#cp');if(cp)cp.addEventListener('click',function(){try{navigator.clipboard.writeText(%s)}catch(e){}cp.textContent='Copiato';setTimeout(function(){cp.textContent='Copia'},1600)});"%js(S.get('copy_number',''))
     js2=re.sub(r"var cp=\$\('#cp'\);.*?\n",cp+'\n',js2,count=1,flags=re.S)
     css_=css+'.menucard,.menucard *{text-decoration:none}'+S.get('xcss','')
-    out='<!doctype html>\n<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>%s, anteprima sito</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet"><style>%s%s</style></head>\n%s%s%s</script>\n</body></html>'%(e(nm),fam,root,css_,body,script,js2)
+    out='<!doctype html>\n<html lang="it"><head><meta charset="utf-8"><script>document.documentElement.className+=" js";setTimeout(function(){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("in")})},3500)</script><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>%s, anteprima sito</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet"></noscript><style>%s%s</style></head>\n%s%s%s</script>\n</body></html>'%(e(nm),fam,fam,root,css_,body,script,js2)
     return out
 if __name__=='__main__':
     S=json.load(open(sys.argv[1]));o=build(S)
