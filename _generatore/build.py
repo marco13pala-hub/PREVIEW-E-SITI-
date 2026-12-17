@@ -50,7 +50,7 @@ def build(S):
 </main>
 <footer>Anteprima dimostrativa realizzata da WEBORA con foto e informazioni pubbliche di %(nm)s. Nessun dato è stato inventato.</footer>
 <div class="fix"><a class="pill" href="%(walink2)s"><i></i>Prenota ora · WhatsApp</a></div>
-'''%dict(nm=e(nm),walink=wal('Ciao, ho visto l\'anteprima del sito per '+nm),short=e(S['short']),nav=nav,tel=tel,hero=S['hero'],lc=lc,eyebrow=e(S['eyebrow']),h1=e(S['h1']),lead=e(S['lead']),chips=chips,tog=tog,about=about,quiz=quiz,gal=gal,rev=rev,menu=menu,visit=visit,walink2=wal('Ciao, vorrei prenotare da '+nm))
+'''%dict(nm=e(nm),walink='https://wa.me/393751007718?text='+('Ciao, ho visto l\'anteprima del sito per '+nm).replace(' ','%20').replace(',','%2C').replace("'",'%27'),short=e(S['short']),nav=nav,tel=tel,hero=S['hero'],lc=lc,eyebrow=e(S['eyebrow']),h1=e(S['h1']),lead=e(S['lead']),chips=chips,tog=tog,about=about,quiz=quiz,gal=gal,rev=rev,menu=menu,visit=visit,walink2=wal('Ciao, vorrei prenotare da '+nm))
     cfg=dict(words=S['marquee'],toggle={'a':{'t':t['a']['tab'],'p':t['a']['text'],'b':t['a']['btn']},'b':{'t':t['b']['tab'],'p':t['b']['text'],'b':t['b']['btn']}},
              q1=q['q1'],o1=q['o1'],q2=q['q2'],o2=q['o2'],wa=wa,tel=tel,copy=S.get('copy_number',''),wamsg=wal('Ciao, vorrei prenotare'))
     script='''<script>
