@@ -6,3 +6,4 @@ Regole: niente modalita' scura, niente immagini ripetute, niente dati inventati,
 Pubblica in <slug>/index.html + <slug>/img/ nella radice del repo.
 
 REGOLA: striscia e recensioni devono muoversi sempre (niente regola prefers-reduced-motion, il telefono di Marco la ha attiva). Recensioni scorrevoli anche col dito.
+Dopo il push: aspetta e controlla due volte (a distanza di 1 minuto) che il link risponda 200 PRIMA di mettere il link nell'email. Immagini max ~150 KB ciascuna (resize 1600px, jpg q80) per caricare in fretta.
