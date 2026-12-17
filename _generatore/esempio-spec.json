@@ -1,0 +1,213 @@
+{
+ "hero": "hero.jpg",
+ "slug": "pintun-carru",
+ "name": "Ristorante Pizzeria Pintun",
+ "short": "Pintun",
+ "wa": "393396139248",
+ "fonts": [
+  "Gloock",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fbf6ee",
+  "ink": "#2a1a14",
+  "mute": "#6e5a4e",
+  "line": "#eadfce",
+  "c": "#b44a26",
+  "c2": "#cf5f36",
+  "a": "#6f7d35",
+  "navy": "#2c1a12",
+  "sun": "#f0c987"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Carrù (CN)",
+  "Pizza e cucina moderna",
+  "Corso Luigi Einaudi 2/E"
+ ],
+ "logo_img": null,
+ "logo_top": "Ristorante Pizzeria",
+ "logo_name": "Pintun",
+ "logo_sub": "Carrù · Cuneo",
+ "eyebrow": "Carrù · Cuneo",
+ "h1": "Creiamo piatti unici per farvi innamorare",
+ "lead": "Pizza dal cornicione alto e piatti di una cucina moderna che appaga la vista e il palato, serviti con garbo a Carrù.",
+ "marquee": [
+  "Pizza",
+  "Cucina moderna",
+  "Carrù",
+  "Piatti unici",
+  "Pintun"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza o piatti dal gusto moderno?",
+  "a": {
+   "tab": "La pizza",
+   "img": "pizza.jpg",
+   "text": "Una pizza con il cornicione alto e ben cotto, condita con ingredienti scelti: dalla margherita alle versioni con burrata e prosciutto.",
+   "btn": "Prenota una pizza"
+  },
+  "b": {
+   "tab": "I piatti",
+   "img": "roast.jpg",
+   "text": "Piatti curati anche alla vista: ogni portata è pensata per essere bella da vedere e buona da mangiare.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "pizze.jpg",
+  "alt": "Pizze appena sfornate",
+  "eyebrow": "Il locale",
+  "title": "Una cucina moderna, un servizio gentile",
+  "text": "Nelle recensioni dei clienti tornano sempre le stesse parole: personale giovane e gentile, scelte ampie e non banali, piatti saporiti senza eccedere con il sale.",
+  "facts": [
+   "<b>Pizza</b> e cucina",
+   "Personale <b>giovane e gentile</b>",
+   "<b>Carrù</b> (CN)"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza",
+    "Una pizza fatta come si deve",
+    "Cornicione alto, cottura giusta e tante farciture: scegli dal menù del sito."
+   ],
+   [
+    "Un antipasto",
+    "Qualcosa da dividere",
+    "Crocchette, bruschette e piatti da dividere."
+   ],
+   [
+    "Un dolce",
+    "Il finale giusto",
+    "Panna cotta, tiramisù, bunet piemontese e altri dolci in carta."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Una serata per due, con un buon tavolo."
+   ],
+   [
+    "Con amici",
+    "Prenota con qualche giorno di anticipo."
+   ],
+   [
+    "In famiglia",
+    "Dillo al personale, sarà contento di aiutarvi."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina",
+ "gal_title": "Pizze e piatti",
+ "cats": [
+  [
+   "pizza",
+   "Pizze"
+  ],
+  [
+   "piatti",
+   "Piatti"
+  ]
+ ],
+ "gallery": [
+  [
+   "pizza.jpg",
+   "Margherita",
+   "pizza",
+   "Pizza margherita con basilico"
+  ],
+  [
+   "pizze.jpg",
+   "Con il giallo",
+   "pizza",
+   "Pizze appena sfornate"
+  ],
+  [
+   "roast.jpg",
+   "Il piatto",
+   "piatti",
+   "Fette di carne con salsa"
+  ],
+  [
+   "crocchette.jpg",
+   "Crocchette",
+   "piatti",
+   "Crocchette con salsa"
+  ],
+  [
+   "stuzzichini.jpg",
+   "Da dividere",
+   "piatti",
+   "Bruschette con prosciutto e stracciatella"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [
+  [
+   "Pizza buonissima e un servizio impeccabile.",
+   "Cliente · dal sito del ristorante"
+  ],
+  [
+   "Cucina ottima... personale giovane e gentile... consigliatissimo.",
+   "Cliente · dal sito del ristorante"
+  ],
+  [
+   "Scelte ampie e non banali, di suprema qualità. Il tutto servito con educazione, garbo e molta attenzione per la clientela.",
+   "Cliente · dal sito del ristorante"
+  ],
+  [
+   "Una cucina moderna che appaga la vista e il palato.",
+   "Cliente · dal sito del ristorante"
+  ]
+ ],
+ "rev_lead": "Le parole dei clienti, riprese dal sito del ristorante.",
+ "menu_url": "https://sites.google.com/view/pintun/menu",
+ "menu_sub": "Pizze, antipasti e dolci. Hai un’allergia? Chiedi al personale.",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Carrù, in Corso Einaudi",
+ "visit_img": "crocchette.jpg",
+ "info": [
+  "<b>Corso Luigi Einaudi 2/E</b>, 12061 Carrù (CN)",
+  "<b>Tel. 0173 750966</b>",
+  "WhatsApp 339 6139248 · pintunpizzeria@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Pintun+Corso+Luigi+Einaudi+2+Carru"
+  ],
+  [
+   "Sito attuale",
+   "https://sites.google.com/view/pintun/home"
+  ]
+ ],
+ "tel_href": "390173750966",
+ "copy_number": "0173 750966"
+}
