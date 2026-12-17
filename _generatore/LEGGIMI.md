@@ -10,3 +10,5 @@ Costo basso: per ogni attivita' serve solo uno spec.json e le foto. Non modifica
 Tempo massimo per anteprima: 10 minuti.
 
 Banner in alto ("Anteprima gratuita creata da WEBORA..."): il link WhatsApp usa SEMPRE il numero di WEBORA 393751007718. Solo la pillola fissa "Prenota ora" usa il numero dell'attivita'.
+
+Toggle: il pallino colorato deve seguire il tab attivo con QUALSIASI chiave (a/b o altre): nel generatore e' gia' gestito. Se scrivi HTML a mano, la regola CSS .seg[data-on=...] deve coprire la chiave del secondo tab.

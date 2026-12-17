@@ -89,7 +89,7 @@ h1 .w{display:inline-block;animation:rise .9s cubic-bezier(.2,.7,.2,1) both;anim
 .seg button{position:relative;z-index:1;font:600 .92rem var(--fb);padding:11px 28px;border:0;background:transparent;color:var(--mute);cursor:pointer;border-radius:999px;transition:color .3s}
 .seg button[aria-selected="true"]{color:#fff}
 .seg i{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--c);transition:transform .45s cubic-bezier(.2,.7,.2,1)}
-.seg[data-on="sala"] i{transform:translateX(100%)}
+.seg[data-on="sala"] i,.seg[data-on="b"] i{transform:translateX(100%)}
 .floors{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,60px);align-items:center;margin-top:34px}
 .floors>*{min-width:0}
 .fimg{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/4.6;background:var(--line)}
