@@ -1,0 +1,181 @@
+{
+ "hero": "hero.jpg",
+ "slug": "nymphea-maranello",
+ "name": "Nymphea Studio di Estetica Avanzata",
+ "short": "Nymphea",
+ "wa": "390536920070",
+ "fonts": [
+  "Playfair Display",
+  "Mulish"
+ ],
+ "colors": {
+  "bg": "#f6f4ee",
+  "ink": "#233326",
+  "mute": "#737c72",
+  "line": "#e1e1da",
+  "c": "#5d7f3c",
+  "c2": "#7a9c52",
+  "a": "#c07b4a",
+  "navy": "#1f2c22",
+  "sun": "#ead8a8"
+ },
+ "nav": [
+  [
+   "locale",
+   "I trattamenti"
+  ],
+  [
+   "storia",
+   "Lo studio"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Maranello (MO)",
+  "Estetica avanzata",
+  "Epilazione laser"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Studio di Estetica Avanzata",
+ "logo_name": "Nymphea",
+ "logo_sub": "Maranello · Modena",
+ "eyebrow": "Maranello · Modena",
+ "h1": "Nel cuore di Maranello, un angolo di paradiso",
+ "lead": "Dove il corpo e l'anima si fondono per raggiungere il benessere: estetica tradizionale, programmi personalizzati, relax viso e corpo, trucco semipermanente.",
+ "marquee": [
+  "Estetica",
+  "Epilazione laser",
+  "Massaggi",
+  "Trucco semipermanente",
+  "Maranello"
+ ],
+ "toggle": {
+  "eyebrow": "I trattamenti",
+  "title": "Estetica o laser?",
+  "a": {
+   "tab": "Estetica",
+   "img": "a.jpg",
+   "text": "Estetica tradizionale, massaggi, programmi personalizzati viso e corpo, make up professionale, ricostruzione unghie, extension ciglia.",
+   "btn": "Prenota un trattamento"
+  },
+  "b": {
+   "tab": "Epilazione laser",
+   "img": "b.jpg",
+   "text": "Macchinari tecnologicamente avanzati con raffreddamento a contatto: sedute brevi, piacevoli, per ogni tipo di pelle.",
+   "btn": "Chiedi informazioni"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La reception dello studio Nymphea",
+  "eyebrow": "Lo studio",
+  "title": "Staff qualificato e tecniche avanzate",
+  "text": "Staff altamente qualificato, tecniche avanzate e attrezzature all'avanguardia per soddisfare ogni esigenza. Lo studio offre anche personal trainer, dietologia, medicina estetica e corsi di avviamento alla professione di estetica.",
+  "facts": [
+   "<b>Epilazione</b> uomo e donna",
+   "<b>Trucco</b> semipermanente",
+   "<b>Corsi</b> di estetica"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Relax",
+    "Massaggi",
+    "Relax viso e corpo."
+   ],
+   [
+    "Epilazione",
+    "Laser",
+    "Sedute brevi e risultati per ogni tipo di pelle."
+   ],
+   [
+    "Mani",
+    "Unghie",
+    "Ricostruzione unghie e make up professionale."
+   ]
+  ],
+  "q2": "Per chi?",
+  "o2": [
+   [
+    "Per me",
+    "Programmi personalizzati viso e corpo."
+   ],
+   [
+    "Per lui",
+    "Epilazione uomo e donna."
+   ],
+   [
+    "Un'occasione",
+    "Make up professionale ed extension ciglia."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Lo studio",
+ "gal_title": "Atmosfera",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "studio",
+   "Lo studio"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Profumi",
+   "studio",
+   "Flaconi di profumo in penombra"
+  ],
+  [
+   "g02.jpg",
+   "Smalti",
+   "studio",
+   "Smalti colorati allineati"
+  ],
+  [
+   "g03.jpg",
+   "Comfort zone",
+   "studio",
+   "Dettaglio dei prodotti"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Maranello, in via Claudia",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Claudia 58</b>, Maranello (MO)",
+  "<b>Tel. 0536 92 00 70</b>",
+  "nympheamaranello@outlook.it"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Claudia+58+Maranello"
+  ],
+  [
+   "Sito attuale",
+   "https://infonympheamaranel.wixsite.com/nymphea"
+  ]
+ ],
+ "tel_href": "390536920070",
+ "copy_number": "0536 92 00 70"
+}

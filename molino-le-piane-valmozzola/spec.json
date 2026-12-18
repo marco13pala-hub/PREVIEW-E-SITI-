@@ -1,0 +1,175 @@
+{
+ "hero": "hero.jpg",
+ "slug": "molino-le-piane-valmozzola",
+ "name": "Agriturismo Molino Le Piane",
+ "short": "Molino Le Piane",
+ "wa": "393276353927",
+ "fonts": [
+  "Yeseva One",
+  "Nunito Sans"
+ ],
+ "colors": {
+  "bg": "#f7f0e6",
+  "ink": "#2a1b16",
+  "mute": "#786c65",
+  "line": "#e2dbd1",
+  "c": "#a52a24",
+  "c2": "#c23b33",
+  "a": "#7d5a2a",
+  "navy": "#26181a",
+  "sun": "#e6c789"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "L'agriturismo"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Valmozzola (PR)",
+  "Agriturismo e ristorante",
+  "Camere"
+ ],
+ "logo_img": "logo.jpg",
+ "logo_h": 70,
+ "logo_top": "",
+ "logo_name": "Molino Le Piane",
+ "logo_sub": "Valmozzola · Parma",
+ "eyebrow": "Valmozzola · Parma",
+ "h1": "La cucina parmigiana e ferrarese, in una sala di pietra",
+ "lead": "Primi che uniscono la tradizione parmigiana e ferrarese, cacciagione, funghi e tartufi del luogo, dolci fatti in casa. Un agriturismo con ristorante e camere.",
+ "marquee": [
+  "Tortelli",
+  "Pisarei e fasö",
+  "Cacciagione",
+  "Funghi e tartufi",
+  "Valmozzola"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Primi della tradizione o dal territorio?",
+  "a": {
+   "tab": "A tavola",
+   "img": "a.jpg",
+   "text": "Tortelli di patate con funghi e speck, pisarei e fasö, anolini in brodo, pappardelle con cinghiale: i primi sono un connubio tra cucina parmigiana e ferrarese.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Dal territorio",
+   "img": "b.jpg",
+   "text": "Cacciagione, funghi e tartufi del luogo, formaggi misti con miele di loro produzione e dolci da forno fatti in casa.",
+   "btn": "Chiedi il menù"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La sala con tavoli apparecchiati e candele accese",
+  "eyebrow": "L'agriturismo",
+  "title": "Pietra, legno e candele",
+  "text": "Una sala dai muri in pietra, con tavoli apparecchiati di rosso. Oltre al ristorante l'agriturismo ha camere e organizza eventi a tema: San Valentino, Halloween, Pasqua, Natale e Capodanno, compleanni e battesimi.",
+  "facts": [
+   "<b>Cucina</b> parmigiana e ferrarese",
+   "<b>Camere</b> in agriturismo",
+   "<b>Eventi</b> a tema e feste"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un primo",
+    "I primi della casa",
+    "Tortelli di patate con funghi e speck, tortelli di erbette, chicche della nonna, anolini in brodo."
+   ],
+   [
+    "Un secondo",
+    "Tagliata e cacciagione",
+    "Tagliata, filetto al tartufo, cinghiale con polenta, grigliata mista."
+   ],
+   [
+    "Un dolce",
+    "Fatti in casa",
+    "Dolci da forno e gelato, per chiudere in bellezza."
+   ]
+  ],
+  "q2": "Per quale occasione?",
+  "o2": [
+   [
+    "Una cena",
+    "Prenota un tavolo e scegli dal menù della casa."
+   ],
+   [
+    "Una festa",
+    "Organizzano eventi a tema, compleanni, battesimi e addii al nubilato e celibato."
+   ],
+   [
+    "Un weekend",
+    "L'agriturismo ha anche camere: la pagina Camere & Prezzi è sul loro sito."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dentro il Molino",
+ "gal_title": "Le sale",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "sala",
+   "Le sale"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "La sala",
+   "sala",
+   "Tavoli apparecchiati in una sala con muri di pietra"
+  ],
+  [
+   "g02.jpg",
+   "I tavoli",
+   "sala",
+   "Una seconda sala con travi di legno"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Valmozzola, nell'Appennino parmense",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Valmozzola</b> (PR)",
+  "<b>Tel. 327 635 3927</b>",
+  "tchiara71@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Agriturismo+Molino+Le+Piane+Valmozzola"
+  ],
+  [
+   "Sito attuale",
+   "https://agritur.wixsite.com/molinolepiane/il-ristorante"
+  ]
+ ],
+ "tel_href": "393276353927",
+ "copy_number": "327 635 3927"
+}

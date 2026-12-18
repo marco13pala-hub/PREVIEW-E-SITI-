@@ -1,0 +1,198 @@
+{
+ "hero": "hero.jpg",
+ "slug": "parrucchiera-lui-lei-rimini",
+ "name": "Parrucchiera Lui & Lei da Cristina",
+ "short": "Lui & Lei",
+ "wa": "393342341007",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fbf5f2",
+  "ink": "#241b1f",
+  "mute": "#766e6f",
+  "line": "#e6dfdd",
+  "c": "#c2336f",
+  "c2": "#d9558c",
+  "a": "#b88a2e",
+  "navy": "#241a21",
+  "sun": "#f2d8a0"
+ },
+ "nav": [
+  [
+   "locale",
+   "I trattamenti"
+  ],
+  [
+   "storia",
+   "Chi sono"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "San Savino, Rimini",
+  "Taglio, colore e piega",
+  "Con passione"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Parrucchiera",
+ "logo_name": "Lui & Lei",
+ "logo_sub": "da Cristina · San Savino, Rimini",
+ "eyebrow": "San Savino · Rimini",
+ "h1": "Ogni persona merita di sentirsi bella",
+ "lead": "Taglio, colore e piega nel salone di Cristina a San Savino: qualità, professionalità e un tocco personale. Ogni cliente esce con un sorriso.",
+ "marquee": [
+  "Taglio",
+  "Colore",
+  "Piega",
+  "Senza ammoniaca",
+  "San Savino"
+ ],
+ "toggle": {
+  "eyebrow": "I trattamenti",
+  "title": "Taglio, colore o piega?",
+  "a": {
+   "tab": "Taglio e piega",
+   "img": "a.jpg",
+   "text": "Taglio scalato, sfilato, corto, pieno. Piega corta, media, lunga.",
+   "btn": "Prenota il tuo taglio"
+  },
+  "b": {
+   "tab": "Colore",
+   "img": "b.jpg",
+   "text": "Colore totale, ricrescita, senza ammoniaca.",
+   "btn": "Prenota il colore"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Cristina nel suo salone",
+  "eyebrow": "Chi sono",
+  "title": "Mi chiamo Cristina",
+  "text": "Sono nata in Romania e sin da giovane ho coltivato una grande passione per la bellezza e l'arte del parrucchiere. In Italia ho realizzato il mio sogno: aprire un salone in un piccolo paese che mi ha accolta con calore.",
+  "facts": [
+   "<b>Taglio</b>, colore e piega",
+   "<b>Qualità</b> e professionalità",
+   "<b>Chiuso</b> domenica e lunedì"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un taglio",
+    "Taglio",
+    "Scalato, sfilato, corto, pieno: scegli con Cristina."
+   ],
+   [
+    "Un colore",
+    "Colore",
+    "Colore totale, ricrescita, senza ammoniaca."
+   ],
+   [
+    "Una piega",
+    "Piega",
+    "Corta, media o lunga."
+   ]
+  ],
+  "q2": "Quando passi?",
+  "o2": [
+   [
+    "Di mattina",
+    "Dalle 8:30 alle 12:00."
+   ],
+   [
+    "Di pomeriggio",
+    "Dalle 15:00 alle 19:30."
+   ],
+   [
+    "Domenica o lunedì",
+    "Il salone è chiuso: scegli un altro giorno."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Nel salone",
+ "gal_title": "Al lavoro",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "salone",
+   "Il salone"
+  ],
+  [
+   "lavori",
+   "I lavori"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Al lavoro",
+   "salone",
+   "Cristina durante una piega con lo specchio dietro"
+  ],
+  [
+   "g02.jpg",
+   "Piega",
+   "salone",
+   "Cristina asciuga i capelli a una cliente"
+  ],
+  [
+   "g03.jpg",
+   "Phon",
+   "lavori",
+   "Cristina con il phon"
+  ],
+  [
+   "g04.jpg",
+   "Forbici e pettine",
+   "lavori",
+   "Taglio con forbici e pettine"
+  ],
+  [
+   "g05.jpg",
+   "Il salone",
+   "salone",
+   "Cristina di spalle davanti allo specchio"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A San Savino, in via Roma",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Roma 956</b>, 47854 San Savino, Rimini",
+  "<b>Tel. 334 234 1007</b>",
+  "parrucchieraluielei@gmail.com",
+  "Orari: 8:30–12:00 e 15:00–19:30 · chiuso domenica e lunedì"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Roma+956+San+Savino+Rimini"
+  ],
+  [
+   "Sito attuale",
+   "https://parrucchieraluielei.wixsite.com/parrucchieralui"
+  ]
+ ],
+ "tel_href": "393342341007",
+ "copy_number": "334 234 1007"
+}

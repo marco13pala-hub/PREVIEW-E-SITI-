@@ -1,0 +1,202 @@
+{
+ "hero": "hero.jpg",
+ "slug": "forest-garden-san-daniele",
+ "name": "Agriturismo Forest Garden",
+ "short": "Forest Garden",
+ "wa": "393892789631",
+ "fonts": [
+  "Vollkorn",
+  "Karla"
+ ],
+ "colors": {
+  "bg": "#f6f5ec",
+  "ink": "#22301f",
+  "mute": "#737b6d",
+  "line": "#e1e1d8",
+  "c": "#3d7a38",
+  "c2": "#58994a",
+  "a": "#b0682b",
+  "navy": "#1d2a1b",
+  "sun": "#e8d59b"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "L'agriturismo"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "San Daniele del Friuli (UD)",
+  "Azienda agrobiologica",
+  "Cucina vegetariana e vegana"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Agriturismo",
+ "logo_name": "Forest Garden",
+ "logo_sub": "San Daniele del Friuli · Udine",
+ "eyebrow": "San Daniele del Friuli · Udine",
+ "h1": "I sapori del benessere e della salute",
+ "lead": "Azienda agrobiologica con cucina vegetariana, vegana e senza glutine su richiesta. Il sabato a cena e la domenica a pranzo, nel verde di San Daniele.",
+ "marquee": [
+  "Biologico",
+  "Vegetariano",
+  "Vegano",
+  "Senza glutine su richiesta",
+  "San Daniele"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Dall'orto al piatto",
+  "a": {
+   "tab": "In tavola",
+   "img": "a.jpg",
+   "text": "Antichi e nuovi sapori: tradizione italiana arricchita dalla cucina vegana e vegetariana internazionale. Piatti senza glutine su richiesta, a ogni cena e pranzo.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Dall'orto",
+   "img": "b.jpg",
+   "text": "Un'azienda agricola a totale conduzione biologica, con sistema di controllo CCPB. Si cercano prodotti IGP, DOP e di aziende biologiche friulane.",
+   "btn": "Scrivici per informazioni"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Una lunga tavola apparecchiata nell'agriturismo",
+  "eyebrow": "L'agriturismo",
+  "title": "Cucina, cultura e natura",
+  "text": "Oltre al ristoro, nella sede dell'agriturismo sono previsti incontri ricreativi e culturali. Le escursioni nella cucina etnica danno la possibilità di accostarsi a nuovi sapori.",
+  "facts": [
+   "<b>Sabato</b> cena dalle 19:30",
+   "<b>Domenica</b> pranzo dalle 12:00",
+   "<b>Agrobiologica</b> (controllo CCPB)"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un pranzo",
+    "La domenica a pranzo",
+    "Dalle 12:00, con cucina vegetariana, vegana su richiesta e senza glutine."
+   ],
+   [
+    "Una cena",
+    "Il sabato sera",
+    "La cucina è aperta dalle 19:30. Prenota al cellulare."
+   ],
+   [
+    "Qualcosa di nuovo",
+    "Cucina etnica",
+    "Escursioni nella cucina etnica per accostarsi a nuovi sapori."
+   ]
+  ],
+  "q2": "Come ti piace mangiare?",
+  "o2": [
+   [
+    "Vegetariano",
+    "La cucina del Forest Garden è vegetariana."
+   ],
+   [
+    "Vegano",
+    "La cucina vegana è disponibile su richiesta."
+   ],
+   [
+    "Senza glutine",
+    "Le pietanze senza glutine su richiesta sono disponibili a ogni cena e pranzo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Intorno a noi",
+ "gal_title": "Sale, orto e giardino",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "sala",
+   "Sale"
+  ],
+  [
+   "orto",
+   "Orto"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Il buffet",
+   "sala",
+   "Un buffet apparecchiato con piatti e bicchieri"
+  ],
+  [
+   "g02.jpg",
+   "La sala",
+   "sala",
+   "Una sala con camino e tavolo apparecchiato"
+  ],
+  [
+   "g03.jpg",
+   "Dall'orto",
+   "orto",
+   "Piante nell'orto biologico"
+  ],
+  [
+   "g04.jpg",
+   "Le coltivazioni",
+   "orto",
+   "File di ortaggi in campo"
+  ],
+  [
+   "g05.jpg",
+   "Nei campi",
+   "orto",
+   "Piante di mais"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A San Daniele, in via Agarat",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Agarat 14</b>, San Daniele del Friuli (UD)",
+  "<b>Prenotazioni 389 278 9631 · 347 767 4475</b>",
+  "masotto.claudio@gmail.com",
+  "Cucina aperta: sabato sera dalle 19:30, domenica a pranzo dalle 12:00"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Agriturismo+Forest+Garden+Via+Agarat+14+San+Daniele+del+Friuli"
+  ],
+  [
+   "Sito attuale",
+   "https://agriturforestgarde.wixsite.com/agriturforestgarden"
+  ],
+  [
+   "Facebook",
+   "https://it-it.facebook.com/agriturforestgarden"
+  ]
+ ],
+ "tel_href": "393892789631",
+ "copy_number": "389 278 9631"
+}

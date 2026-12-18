@@ -1,0 +1,184 @@
+{
+ "hero": "hero.jpg",
+ "slug": "il-re-della-brace-pulsano",
+ "name": "Il Re della Brace da Zio Luigi",
+ "short": "Il Re della Brace",
+ "wa": "393337975471",
+ "fonts": [
+  "Alfa Slab One",
+  "Rubik"
+ ],
+ "colors": {
+  "bg": "#faf3e8",
+  "ink": "#2a1a14",
+  "mute": "#796c65",
+  "line": "#e5ddd3",
+  "c": "#b3331b",
+  "c2": "#d04a2a",
+  "a": "#7d4a1f",
+  "navy": "#2a1610",
+  "sun": "#f0c987"
+ },
+ "nav": [
+  [
+   "locale",
+   "La brace"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Pulsano (TA)",
+  "Carne alla brace",
+  "Aperti tutti i giorni"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "da Zio Luigi",
+ "logo_name": "Il Re della Brace",
+ "logo_sub": "Pulsano · Taranto",
+ "eyebrow": "Pulsano · Taranto",
+ "h1": "Carne alla brace, salumi e formaggi tipici",
+ "lead": "Un'ampia scelta di carne alla brace con salumi e formaggi tipici. Posti interni d'inverno, esterni d'estate. Si può prenotare anche la carne da asporto, già cotta.",
+ "marquee": [
+  "Carne alla brace",
+  "Salumi e formaggi tipici",
+  "Asporto",
+  "Eventi su richiesta",
+  "Pulsano"
+ ],
+ "toggle": {
+  "eyebrow": "Come vuoi gustarla",
+  "title": "Al tavolo o da portare via?",
+  "a": {
+   "tab": "Al tavolo",
+   "img": "a.jpg",
+   "text": "Posti interni nel periodo invernale ed esterni nel periodo estivo. Prenota il tuo tavolo per cena telefonicamente.",
+   "btn": "Prenota il tavolo"
+  },
+  "b": {
+   "tab": "Da asporto",
+   "img": "b.jpg",
+   "text": "Possibilità di prenotare carne per asporto, anche già cotta.",
+   "btn": "Ordina per asporto"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Il macellaio con un taglio di carne",
+  "eyebrow": "Il locale",
+  "title": "Da Zio Luigi",
+  "text": "Il Re della Brace è il locale di Calvelli Luigi Giuseppe, in Largo Oratorio 6 a Pulsano. Su richiesta si organizzano pranzi per eventi: compleanni, battesimi, comunioni.",
+  "facts": [
+   "<b>Aperti</b> tutti i giorni",
+   "<b>Asporto</b> anche già cotto",
+   "<b>Eventi</b> su richiesta"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Carne",
+    "Alla brace",
+    "Un'ampia scelta di carne alla brace."
+   ],
+   [
+    "Antipasti",
+    "Salumi e formaggi",
+    "Salumi e formaggi tipici a contorno."
+   ],
+   [
+    "Una festa",
+    "Un pranzo per un evento",
+    "Compleanni, battesimi e comunioni su richiesta."
+   ]
+  ],
+  "q2": "Dove la vuoi?",
+  "o2": [
+   [
+    "Al tavolo",
+    "Interni d'inverno, esterni d'estate."
+   ],
+   [
+    "A casa",
+    "Prenota la carne per asporto, anche già cotta."
+   ],
+   [
+    "In compagnia",
+    "Chiama per organizzare il pranzo per il tuo evento."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra brace",
+ "gal_title": "Piatti e sala",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "sala",
+   "Sala"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Dolci",
+   "piatti",
+   "Due piatti con dolci e salse"
+  ],
+  [
+   "g02.jpg",
+   "Dalla cucina",
+   "piatti",
+   "Piatti di carne in preparazione"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Pulsano, in Largo Oratorio",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Largo Oratorio 6</b>, Pulsano (TA)",
+  "<b>Tel. 099 533 8983</b> · 333 797 5471",
+  "ilredellabracebrasserie@gmail.com",
+  "Aperti tutti i giorni: 9:30–13:00 e 17:30–1:00"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Largo+Oratorio+6+Pulsano"
+  ],
+  [
+   "Sito attuale",
+   "https://ilredellabracebras.wixsite.com/ilredellabrace"
+  ],
+  [
+   "Facebook",
+   "https://www.facebook.com/ilredellabracebrasserie/"
+  ]
+ ],
+ "tel_href": "393337975471",
+ "copy_number": "333 797 5471"
+}

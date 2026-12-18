@@ -1,0 +1,176 @@
+{
+ "hero": "hero.jpg",
+ "slug": "la-ca-di-gatt-roncofreddo",
+ "name": "La Cà di Gatt",
+ "short": "La Cà di Gatt",
+ "wa": "393346633500",
+ "fonts": [
+  "Fraunces",
+  "Figtree"
+ ],
+ "colors": {
+  "bg": "#f5f3e8",
+  "ink": "#26301f",
+  "mute": "#757a6b",
+  "line": "#e0e0d4",
+  "c": "#4f7a3a",
+  "c2": "#6a9650",
+  "a": "#c0743a",
+  "navy": "#222c1c",
+  "sun": "#ead9a0"
+ },
+ "nav": [
+  [
+   "locale",
+   "Il ristorante"
+  ],
+  [
+   "storia",
+   "La Cà di Gatt"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Roncofreddo (FC)",
+  "Solo su prenotazione",
+  "Colline romagnole"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "by Terramani APS",
+ "logo_name": "La Cà di Gatt",
+ "logo_sub": "Roncofreddo · Forlì-Cesena",
+ "eyebrow": "Roncofreddo · colline romagnole",
+ "h1": "Rallentare, nel verde delle colline romagnole",
+ "lead": "Una piccola fattoria, una colonia felina e uno spazio dedicato all'ospitalità: cucina casalinga con prodotti locali, camere curate, tutto solo su prenotazione.",
+ "marquee": [
+  "Solo su prenotazione",
+  "Cucina casalinga",
+  "Prodotti locali",
+  "Camere",
+  "Colline romagnole"
+ ],
+ "toggle": {
+  "eyebrow": "Come vuoi viverla",
+  "title": "A tavola o per una notte?",
+  "a": {
+   "tab": "A tavola",
+   "img": "a.jpg",
+   "text": "Pranzi e cene su prenotazione, in un ambiente intimo e autentico: piatti semplici ma ricchi di gusto, con ingredienti locali e stagionali.",
+   "btn": "Prenota un pranzo o una cena"
+  },
+  "b": {
+   "tab": "Le camere",
+   "img": "b.jpg",
+   "text": "Alcune stanze molto curate nell'arredamento. Per pernottare scrivici o chiamaci per un preventivo.",
+   "btn": "Chiedi un preventivo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La tavolata lunga con gli ospiti che brindano",
+  "eyebrow": "La Cà di Gatt",
+  "title": "Natura, animali e accoglienza familiare",
+  "text": "Un luogo pensato per chi desidera rallentare, riconnettersi con la natura e sentirsi davvero a casa: passeggiate nel bosco, attività manuali e momenti di benessere, con le iniziative di Terramani APS.",
+  "facts": [
+   "<b>Solo su prenotazione</b>",
+   "<b>Camere</b> per il pernottamento",
+   "<b>Fattoria</b> e colonia felina"
+  ]
+ },
+ "quiz": {
+  "title": "Come vuoi passare il tempo?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Mangiare",
+    "Pranzo o cena",
+    "Cucina genuina con prodotti locali, su prenotazione."
+   ],
+   [
+    "Dormire",
+    "Una notte da noi",
+    "Camere curate nell'arredamento: chiedi un preventivo."
+   ],
+   [
+    "Stare all'aria aperta",
+    "Natura e animali",
+    "Passeggiate nel bosco, vita rurale, momenti di relax nel verde."
+   ]
+  ],
+  "q2": "Con chi vieni?",
+  "o2": [
+   [
+    "In coppia",
+    "Un ambiente intimo e familiare, dove il tempo torna ad avere valore."
+   ],
+   [
+    "Con amici",
+    "Una tavolata lunga, come quella nelle foto del sito."
+   ],
+   [
+    "Con la famiglia",
+    "Un luogo familiare a contatto con gli animali."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla Cà di Gatt",
+ "gal_title": "Il luogo",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "luogo",
+   "Il luogo"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Il gatto di casa",
+   "luogo",
+   "Un gatto sdraiato su un tavolo di legno"
+  ],
+  [
+   "g02.jpg",
+   "Un aperitivo",
+   "luogo",
+   "Una persona versa una bevanda accanto a un tagliere"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Roncofreddo, in via Prodena",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Prodena</b>, Roncofreddo (FC)",
+  "<b>Tel. 334 663 3500</b>",
+  "lacadigatt@gmail.com",
+  "Aperti solo su prenotazione"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Prodena+Roncofreddo"
+  ],
+  [
+   "Sito attuale",
+   "https://lacadigatt.webnode.it/"
+  ]
+ ],
+ "tel_href": "393346633500",
+ "copy_number": "334 663 3500"
+}

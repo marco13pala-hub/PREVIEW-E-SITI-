@@ -1,0 +1,175 @@
+{
+ "hero": "hero.jpg",
+ "slug": "pomponio-ruvo",
+ "name": "Antica Osteria Pomponio",
+ "short": "Pomponio",
+ "wa": "393272374778",
+ "fonts": [
+  "Marcellus",
+  "Karla"
+ ],
+ "colors": {
+  "bg": "#f8f1e4",
+  "ink": "#2d2118",
+  "mute": "#7a7066",
+  "line": "#e4dcd0",
+  "c": "#a2491f",
+  "c2": "#bf6330",
+  "a": "#5f6b2f",
+  "navy": "#2a1d14",
+  "sun": "#e9c98e"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "L'osteria"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Ruvo di Puglia (BA)",
+  "Cucina pugliese",
+  "Da oltre 30 anni"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Antica Osteria",
+ "logo_name": "Pomponio",
+ "logo_sub": "Ruvo di Puglia · Bari",
+ "eyebrow": "Ruvo di Puglia · Bari",
+ "h1": "Cuciniamo onestamente, nel cuore antico di Ruvo",
+ "lead": "Cucina pugliese di tradizione in una casa antica con interni in pietra locale, a due passi dalla cattedrale romanico-pugliese. Da oltre 30 anni.",
+ "marquee": [
+  "Cucina pugliese",
+  "Forno a legna",
+  "Carni alla brace",
+  "Pietra locale",
+  "Ruvo di Puglia"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Forno a legna o piatti della casa?",
+  "a": {
+   "tab": "Il forno",
+   "img": "a.jpg",
+   "text": "I legumi cucinati nel forno a legna, nei cocci di terracotta, secondo le più antiche ricette contadine: una delle specialità che rendono unica l'osteria.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I piatti",
+   "img": "b.jpg",
+   "text": "Una cucina prettamente tradizionale pugliese, con un menù molto vario, freschezza e creatività, e le carni alla brace.",
+   "btn": "Prenota una cena"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Due persone dello staff in cucina",
+  "eyebrow": "L'osteria",
+  "title": "Una squadra di buongustai",
+  "text": "Antica Osteria Pomponio è nata da un gruppo di amici a cui piace mangiare, bere e preparare piatti insieme. Il locale è ricavato da un'antica abitazione, arredato in modo elegante e sobrio, in vico Pomponio 3.",
+  "facts": [
+   "<b>Da oltre 30 anni</b> a Ruvo",
+   "<b>Interni in pietra</b> locale",
+   "<b>Banchetti</b>, rinfreschi e feste"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Qualcosa di antico",
+    "I legumi nei cocci",
+    "Cotti nel forno a legna in terracotta, come nelle vecchie ricette contadine."
+   ],
+   [
+    "Carne",
+    "Le carni alla brace",
+    "Una delle specialità della casa, insieme alla cucina tradizionale pugliese."
+   ],
+   [
+    "Una festa",
+    "Un'occasione speciale",
+    "L'osteria organizza banchetti, rinfreschi, feste e ricorrenze: battesimi, comunioni, cresime."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Un ristorantino ricavato da un'antica abitazione: un posto raccolto, con interni in pietra locale."
+   ],
+   [
+    "Con amici",
+    "Chiama per prenotare: il locale nasce proprio da un gruppo di amici."
+   ],
+   [
+    "Per una festa",
+    "Parlane con loro: organizzano anche rinfreschi e momenti conviviali."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dentro l'osteria",
+ "gal_title": "Sale e dettagli",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "sala",
+   "Il locale"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Tra le piante",
+   "sala",
+   "Una sala vista attraverso una finestra di legno"
+  ],
+  [
+   "g02.jpg",
+   "Zucca e castagne",
+   "sala",
+   "Decorazione con zucca e castagne"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "Nel vicolo, in vico Pomponio 3",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Vico Pomponio 3</b>, Ruvo di Puglia (BA)",
+  "<b>Tel. 327 237 4778</b>",
+  "breakfast483@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Antica+Osteria+Pomponio+Vico+Pomponio+3+Ruvo+di+Puglia"
+  ],
+  [
+   "Sito attuale",
+   "https://breakfast483.wixsite.com/anticaosteriapompoio"
+  ]
+ ],
+ "tel_href": "393272374778",
+ "copy_number": "327 237 4778"
+}

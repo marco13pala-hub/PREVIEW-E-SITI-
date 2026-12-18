@@ -1,0 +1,192 @@
+{
+ "hero": "hero.jpg",
+ "slug": "la-locanda-desenzano",
+ "name": "La Locanda",
+ "short": "La Locanda",
+ "wa": "393397475980",
+ "fonts": [
+  "Prata",
+  "Jost"
+ ],
+ "colors": {
+  "bg": "#f6f2ea",
+  "ink": "#1f2a33",
+  "mute": "#717679",
+  "line": "#e0ded8",
+  "c": "#7a4a2a",
+  "c2": "#98623a",
+  "a": "#3d6b73",
+  "navy": "#1b252d",
+  "sun": "#e8d3a3"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Desenzano del Garda (BS)",
+  "Bistrot e cucina con pizza",
+  "Aperti tutti i giorni tranne il martedì"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Bistrot e cucina con pizza",
+ "logo_name": "La Locanda",
+ "logo_sub": "Desenzano del Garda · Brescia",
+ "eyebrow": "Desenzano del Garda · Brescia",
+ "h1": "Benvenuti nella nostra trattoria",
+ "lead": "Bistrot e cucina con pizza in via Anelli, a Desenzano del Garda. Pranzo e cena tutti i giorni, tranne il martedì.",
+ "marquee": [
+  "Bistrot",
+  "Cucina",
+  "Pizza",
+  "Pranzo e cena",
+  "Desenzano"
+ ],
+ "toggle": {
+  "eyebrow": "Quando vieni",
+  "title": "A pranzo o a cena?",
+  "a": {
+   "tab": "A pranzo",
+   "img": "a.jpg",
+   "text": "Dalle 12 alle 14:30, tutti i giorni tranne il martedì.",
+   "btn": "Prenota per pranzo"
+  },
+  "b": {
+   "tab": "A cena",
+   "img": "b.jpg",
+   "text": "Dalle 19; la cucina chiude alle 21:30. Aperti tutti i giorni tranne il martedì.",
+   "btn": "Prenota per cena"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "L'insegna La Locanda, bistrot e cucina con pizza",
+  "eyebrow": "Il locale",
+  "title": "Bistrot e cucina con pizza",
+  "text": "La Locanda è in via Anelli 14, a Desenzano del Garda. Per informazioni e prenotazioni si chiama il numero fisso o il cellulare.",
+  "facts": [
+   "<b>Pranzo</b> 12:00–14:30",
+   "<b>Cena</b> dalle 19:00",
+   "<b>Chiuso</b> il martedì"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un piatto di pasta",
+    "Un primo",
+    "Dalla pasta ai gnocchi: i primi che si vedono nelle foto del sito."
+   ],
+   [
+    "Un secondo",
+    "Dal mare",
+    "Polpo e altri piatti di pesce."
+   ],
+   [
+    "Un dolce",
+    "Per finire",
+    "Tiramisù e altri dolci fatti in cucina."
+   ]
+  ],
+  "q2": "Quando vieni?",
+  "o2": [
+   [
+    "A pranzo",
+    "Dalle 12 alle 14:30."
+   ],
+   [
+    "A cena",
+    "Dalle 19, la cucina chiude alle 21:30."
+   ],
+   [
+    "Il martedì",
+    "Il martedì il locale è chiuso."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina",
+ "gal_title": "I piatti",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "dolci",
+   "Dolci"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Un primo",
+   "piatti",
+   "Piatto di gnocchi"
+  ],
+  [
+   "g02.jpg",
+   "Dolci",
+   "dolci",
+   "Due piatti con una fetta di dolce"
+  ],
+  [
+   "g03.jpg",
+   "Al forno",
+   "dolci",
+   "Dolci al forno con frutti di bosco"
+  ],
+  [
+   "g04.jpg",
+   "Tiramisù",
+   "dolci",
+   "Un bicchiere di tiramisù"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Desenzano, in via Anelli",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Anelli 14</b>, 25015 Desenzano del Garda (BS)",
+  "<b>Tel. 030 094 8437</b> · 339 747 5980",
+  "lalocandadesenzano@gmail.com",
+  "Pranzo 12–14:30 · cena dalle 19, cucina fino alle 21:30 · chiuso il martedì"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=La+Locanda+Via+Anelli+14+Desenzano+del+Garda"
+  ],
+  [
+   "Sito attuale",
+   "https://lalocandadesenzano.wixsite.com/ilmiosito"
+  ]
+ ],
+ "tel_href": "390300948437",
+ "copy_number": "030 094 8437"
+}

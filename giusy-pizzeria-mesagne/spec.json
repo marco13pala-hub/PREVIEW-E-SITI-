@@ -1,0 +1,198 @@
+{
+ "hero": "hero.jpg",
+ "slug": "giusy-pizzeria-mesagne",
+ "name": "Giusy Pizzeria Braceria",
+ "short": "Giusy",
+ "wa": "393886484900",
+ "fonts": [
+  "Alfa Slab One",
+  "Work Sans"
+ ],
+ "colors": {
+  "bg": "#fbf7ef",
+  "ink": "#2b1d16",
+  "mute": "#7a7068",
+  "line": "#e6e1d9",
+  "c": "#c4322a",
+  "c2": "#dd4a3d",
+  "a": "#2f7a3e",
+  "navy": "#241a15",
+  "sun": "#f2d58a"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Mesagne (BR)",
+  "Pizzeria e braceria",
+  "Aperti tutte le sere"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Pizzeria Braceria",
+ "logo_name": "Giusy",
+ "logo_sub": "Mesagne · Brindisi",
+ "eyebrow": "Mesagne · Brindisi",
+ "h1": "Il nostro tricolore, la nostra pizza",
+ "lead": "Pizze ispirate alle tradizioni del territorio, ingredienti freschi e a km 0, pollo allo spiedo tutte le sere. A Mesagne, in un locale sobrio ed elegante.",
+ "marquee": [
+  "Pizza",
+  "Braceria",
+  "Pollo allo spiedo",
+  "Km 0",
+  "Mesagne"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza o braceria?",
+  "a": {
+   "tab": "La pizza",
+   "img": "a.jpg",
+   "text": "La Pugliese, la novità del menù: mortadella Bologna IGP, burrata dei produttori locali e granella di pistacchio di Bronte, su un impasto con olio evo di loro produzione.",
+   "btn": "Prenota una pizza"
+  },
+  "b": {
+   "tab": "La braceria",
+   "img": "b.jpg",
+   "text": "Il pollo allo spiedo, elemento iconico della casa, servito tutte le sere con contorni curati.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Un tavolo con una lanterna accesa e due calici",
+  "eyebrow": "Il locale",
+  "title": "Sobrio, pulito, elegante",
+  "text": "Un ambiente curato dove farti servire con professionalità e cortesia. La carta privilegia ingredienti freschi e genuini, anche per chi ha esigenze alimentari diverse, e il proprietario è anche il pizzaiolo.",
+  "facts": [
+   "<b>Pizze</b> del territorio",
+   "<b>Pollo allo spiedo</b> ogni sera",
+   "<b>Asporto</b> e domicilio su prenotazione"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza",
+    "La Pugliese",
+    "Mortadella Bologna IGP, burrata e granella di pistacchio di Bronte: la novità del menù."
+   ],
+   [
+    "Qualcosa di sostanzioso",
+    "Il pollo allo spiedo",
+    "Il piatto simbolo della casa, ogni sera, con i suoi contorni."
+   ],
+   [
+    "Qualcosa di tipico",
+    "La puccia salentina",
+    "Rivisitata in chiave integrale, in vari gusti dalla classica alla più sofisticata."
+   ]
+  ],
+  "q2": "Dove la mangi?",
+  "o2": [
+   [
+    "Al tavolo",
+    "Prenota un tavolo: il locale è sobrio, pulito ed elegante."
+   ],
+   [
+    "Da asporto",
+    "Su prenotazione si fa anche l'asporto."
+   ],
+   [
+    "A casa",
+    "Su prenotazione c'è anche il servizio a domicilio."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina",
+ "gal_title": "Pizze e piatti",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "pizza",
+   "Pizze"
+  ],
+  [
+   "piatti",
+   "Piatti"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Crudo e rucola",
+   "pizza",
+   "Pizza con prosciutto crudo e rucola"
+  ],
+  [
+   "g02.jpg",
+   "Le farine",
+   "pizza",
+   "Sacchi di farina in pizzeria"
+  ],
+  [
+   "g03.jpg",
+   "In cucina",
+   "pizza",
+   "Preparazione in cucina"
+  ],
+  [
+   "g04.jpg",
+   "Il panino",
+   "piatti",
+   "Panino con prosciutto e mozzarella"
+  ],
+  [
+   "g05.jpg",
+   "Da dividere",
+   "piatti",
+   "Cono di patatine e crocchette"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Mesagne, in via Ugo Granafei",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Tenente Ugo Granafei</b>, 72023 Mesagne (BR)",
+  "<b>Tel. 0831 713102</b>",
+  "WhatsApp 388 648 4900 · vincenzo.fina.80@gmail.com",
+  "Tutte le sere dalle 19:00 alle 24:00 · mercoledì riposo"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Giusy+pizzeria+braceria+Via+Tenente+Ugo+Granafei+Mesagne"
+  ],
+  [
+   "Sito attuale",
+   "https://vincenzofina80.wixsite.com/giusypizzeriabraceri"
+  ]
+ ],
+ "tel_href": "390831713102",
+ "copy_number": "0831 713102"
+}
