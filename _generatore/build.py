@@ -6,6 +6,7 @@ css=re.search(r'<style>(.*?)</style>',src,re.S).group(1)
 css=re.sub(r':root\{.*?\}\n','',css,count=1,flags=re.S)
 _a=src.index("var tiles=$$('.tile')");js_tail=src[_a:src.index("</script>",_a)]
 e=lambda s:html.escape(s,quote=True)
+SPECDIR='.'
 def js(s):return json.dumps(s,ensure_ascii=False)
 def build(S):
     c=S['colors'];wa=S['wa'];nm=S['name'];tel=S.get('tel_href',wa)
@@ -15,8 +16,11 @@ def build(S):
     root=':root{--bg:%(bg)s;--surface:#ffffff;--ink:%(ink)s;--mute:%(mute)s;--line:%(line)s;--c:%(c)s;--c2:%(c2)s;--a:%(a)s;--navy:%(navy)s;--navy2:%(navy)s;--on-navy:#fff;--sun:%(sun)s;--fd:"%(fd)s",Georgia,serif;--fb:"%(fb)s",system-ui,sans-serif;--r:20px;color-scheme:light}'%dict(c,fd=fd,fb=fb)
     nav=''.join('<li><a href="#%s">%s</a></li>'%(i,l) for i,l in S['nav'])
     chips=''.join('<span class="chip">%s</span>'%e(x) for x in S['chips'])
-    logo=('<img src="img/%s" alt="Logo %s" style="max-height:%spx;width:auto;margin:0 auto 8px">'%(S['logo_img'],e(nm),S.get('logo_h',74))) if S.get('logo_img') else ''
-    lc='<div class="logo-card" id="lc">%s<span class="da">%s</span><span class="nm">%s</span><span class="sb">%s</span></div>'%(logo,e(S.get('logo_top','')),e(S['logo_name']),e(S['logo_sub']))
+    # logo (regola Marco 21/12): niente archetto/card centrale nel banner. Il logo, se c'e' e sta bene, va solo nell'header in alto; altrimenti solo il nome scritto.
+    brand=e(S['short'])
+    if S.get('logo_img'):
+        brand='<img src="img/%s" alt="Logo %s" style="height:%spx;width:auto;max-width:170px;display:block">'%(S['logo_img'],e(nm),S.get('logo_h',36))
+    lc='<div class="logo-card" id="lc" style="display:none"></div>'
     # sezione toggle
     t=S['toggle']
     tog='''<section id="locale"><div class="wrap rv"><div class="head"><p class="eyebrow">%s</p><h2>%s</h2>
@@ -42,7 +46,7 @@ def build(S):
     visit='''<section id="vieni"><div class="wrap visit rv"><div><p class="eyebrow">Passa a trovarci</p><h2>%s</h2><div class="info">%s</div><div class="row"><a class="btn p" href="tel:+%s">Chiama</a>%s</div></div><div class="ph"><img loading="lazy" src="img/%s" alt="%s" style="object-position:center 40%%"></div></div></section>'''%(e(S['visit_title']),info,tel,btns,S['visit_img'],e(nm))
     body='''<body>
 <div class="bar">Anteprima gratuita creata da WEBORA per %(nm)s · <a href="%(walink)s">scrivici su WhatsApp</a></div>
-<header id="hd"><div class="wrap nav"><a class="brand" href="#top">%(short)s</a><ul>%(nav)s</ul><a class="btn p" href="tel:+%(tel)s" style="padding:10px 20px">Prenota</a></div><div class="prog"></div></header>
+<header id="hd"><div class="wrap nav"><a class="brand" href="#top">%(brand)s</a><ul>%(nav)s</ul><a class="btn p" href="tel:+%(tel)s" style="padding:10px 20px">Prenota</a></div><div class="prog"></div></header>
 <main id="top">
 <section class="hero" id="heroS"><div class="hero-bg"><img src="img/%(hero)s" alt="%(nm)s"></div><div class="wrap hero-in">%(lc)s<p class="eyebrow">%(eyebrow)s</p><h1 id="h1">%(h1)s</h1><p class="lead">%(lead)s</p><div class="row"><a class="btn p" href="tel:+%(tel)s">Prenota un tavolo</a><a class="btn w" href="#serata">Trova la tua serata</a></div><div class="chips">%(chips)s</div></div></section>
 <div class="mqw"><div class="mq" aria-hidden="true"><div class="t" id="mqt"></div></div></div>
@@ -50,7 +54,7 @@ def build(S):
 </main>
 <footer>Anteprima dimostrativa realizzata da WEBORA con foto e informazioni pubbliche di %(nm)s. Nessun dato è stato inventato.</footer>
 <div class="fix"><a class="pill" href="%(walink2)s"><i></i>Prenota ora · WhatsApp</a></div>
-'''%dict(nm=e(nm),walink='https://wa.me/393751007718?text='+('Ciao, ho visto l\'anteprima del sito per '+nm).replace(' ','%20').replace(',','%2C').replace("'",'%27'),short=e(S['short']),nav=nav,tel=tel,hero=S['hero'],lc=lc,eyebrow=e(S['eyebrow']),h1=e(S['h1']),lead=e(S['lead']),chips=chips,tog=tog,about=about,quiz=quiz,gal=gal,rev=rev,menu=menu,visit=visit,walink2=wal('Ciao, vorrei prenotare da '+nm))
+'''%dict(nm=e(nm),walink='https://wa.me/393751007718?text='+('Ciao, ho visto l\'anteprima del sito per '+nm).replace(' ','%20').replace(',','%2C').replace("'",'%27'),brand=brand,nav=nav,tel=tel,hero=S['hero'],lc=lc,eyebrow=e(S['eyebrow']),h1=e(S['h1']),lead=e(S['lead']),chips=chips,tog=tog,about=about,quiz=quiz,gal=gal,rev=rev,menu=menu,visit=visit,walink2=wal('Ciao, vorrei prenotare da '+nm))
     cfg=dict(words=S['marquee'],toggle={'a':{'t':t['a']['tab'],'p':t['a']['text'],'b':t['a']['btn']},'b':{'t':t['b']['tab'],'p':t['b']['text'],'b':t['b']['btn']}},
              q1=q['q1'],o1=q['o1'],q2=q['q2'],o2=q['o2'],wa=wa,tel=tel,copy=S.get('copy_number',''),wamsg=wal('Ciao, vorrei prenotare'))
     script='''<script>
@@ -84,9 +88,9 @@ q1();
         js2=js2[:js2.index("var sl=$$('.slide')")]+js2[js2.index("var cp=$('#cp')"):]
     cp="var cp=$('#cp');if(cp)cp.addEventListener('click',function(){try{navigator.clipboard.writeText(%s)}catch(e){}cp.textContent='Copiato';setTimeout(function(){cp.textContent='Copia'},1600)});"%js(S.get('copy_number',''))
     js2=re.sub(r"var cp=\$\('#cp'\);.*?\n",cp+'\n',js2,count=1,flags=re.S)
-    css_=css+'.menucard,.menucard *{text-decoration:none}'+S.get('xcss','')
+    css_=css+'.logo-card.sq{width:min(230px,62%);aspect-ratio:1/1;padding:0;display:flex;align-items:center;justify-content:center;overflow:hidden}.logo-card.sq img{width:70%;height:70%;object-fit:contain;margin-top:14%}.nav .brand{display:flex;align-items:center}.menucard,.menucard *{text-decoration:none}'+S.get('xcss','')
     out='<!doctype html>\n<html lang="it"><head><meta charset="utf-8"><script>document.documentElement.className+=" js";setTimeout(function(){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("in")})},3500)</script><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>%s, anteprima sito</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet"></noscript><style>%s%s</style></head>\n%s%s%s</script>\n</body></html>'%(e(nm),fam,fam,root,css_,body,script,js2)
     return out
 if __name__=='__main__':
-    S=json.load(open(sys.argv[1]));o=build(S)
+    SPECDIR=os.path.dirname(os.path.abspath(sys.argv[1]));S=json.load(open(sys.argv[1]));o=build(S)
     d=os.path.dirname(os.path.abspath(sys.argv[1]));open(d+'/index.html','w',encoding='utf8').write(o);print('ok',len(o))

@@ -14,3 +14,5 @@ Banner in alto ("Anteprima gratuita creata da WEBORA..."): il link WhatsApp usa 
 Toggle: il pallino colorato deve seguire il tab attivo con QUALSIASI chiave (a/b o altre): nel generatore e' gia' gestito. Se scrivi HTML a mano, la regola CSS .seg[data-on=...] deve coprire la chiave del secondo tab.
 
 Preferenza di Marco (17/12): quando cerchi i dati di un prospect, se trovi anche l'email personale del titolare (non solo info@), preferiscila e salutalo per nome. Non e' obbligatorio: usa solo email scritte in pagine reali, mai indovinate.
+
+LOGO (regola di Marco 21/12, sostituisce le precedenti): NIENTE archetto/card centrale nel banner in alto, mai. Il logo (logo_img) va solo nell'header in alto, al posto del nome, e solo se ci sta bene (orizzontale o compatto, leggibile su sfondo chiaro, proporzioni curate). Se non ci sta bene metti logo_img null: resta solo il nome scritto. logo_top/logo_name/logo_sub non servono piu'.
