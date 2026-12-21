@@ -1,0 +1,83 @@
+{
+ "hero": "tavoli.jpg",
+ "slug": "hosteria-del-mare-terracina",
+ "name": "Hosteria del Mare da Gianni",
+ "short": "Hosteria del Mare",
+ "wa": "393887913368",
+ "fonts": ["Bricolage Grotesque", "Figtree"],
+ "colors": {"bg":"#f6f3ec","ink":"#14232a","mute":"#566770","line":"#dfe3dc","c":"#0e5f78","c2":"#1a7a96","a":"#c4572f","navy":"#0f242d","sun":"#f2c779"},
+ "nav": [["locale","La cucina"],["storia","Gianni"],["serata","Cosa ti va"],["foto","Foto"],["vieni","Dove siamo"]],
+ "chips": ["Terracina (LT)", "Pesce fresco locale, tutti i giorni", "Dalle barche della marineria"],
+ "logo_img": "logo.jpg",
+ "logo_h": 44,
+ "logo_top": "",
+ "logo_name": "",
+ "logo_sub": "",
+ "eyebrow": "Via Mazzini 20 · Terracina",
+ "h1": "Il meglio del nostro mare, ogni giorno",
+ "lead": "Pesce fresco locale, arrivato dalle barche di Terracina e preparato dai cuochi. A tavola ti accoglie Gianni, l'oste.",
+ "marquee": ["Pesce fresco locale","Marineria di Terracina","Crudi","Vongole veraci","Hosteria del Mare"],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Crudo o cucinato?",
+  "a": {"tab":"I crudi","img":"crudo.jpg","text":"Ostriche, scampi, gamberi e tartare di tonno: il pescato di giornata, servito com'è.","btn":"Prenota un tavolo"},
+  "b": {"tab":"I primi","img":"vongole.jpg","text":"Spaghetti alle vongole veraci, strozzapreti allo scoglio, linguine: il mare di Terracina nel piatto.","btn":"Prenota un tavolo"}
+ },
+ "about": {
+  "img": "gianni-banco.jpg",
+  "alt": "Gianni al mercato del pesce",
+  "eyebrow": "Gianni",
+  "title": "Ritorno alle origini",
+  "text": "Dopo 14 anni passati in Irlanda, siamo tornati alla nostra terra con l'Hosteria del Mare. Ogni giorno il pescato arriva fresco dalle barche della marineria terracinese, da sempre vanto della cucina locale, e lo preparano i nostri cuochi. A guidarti durante il pasto c'è l'oste Gianni.",
+  "facts": ["Pesce <b>fresco locale</b> tutti i giorni","Pescato dalla <b>marineria</b> di Terracina","<b>14 anni</b> in Irlanda, poi il ritorno a casa"]
+ },
+ "quiz": {
+  "title": "Cosa ti va oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   ["Un antipasto di mare","Dal banco del crudo","Ostriche, tartare di tonno, polpo e i fritti della paranza."],
+   ["Un primo","Pasta di pesce","Spaghetti alle vongole veraci, paccheri allo scorfano, linguine agli scampi."],
+   ["Un secondo","Il pesce locale","Grigliata mista, frittura di gamberi e calamari, pesce del giorno."]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   ["In coppia","Un calice di vino bianco e il mare nel piatto."],
+   ["Con amici","Un gran crudo da dividere al centro."],
+   ["In famiglia","Chiedi a Gianni: ti consiglia lui."]
+  ]
+ },
+ "gal_eyebrow": "Dal nostro mare",
+ "gal_title": "Piatti e pescato",
+ "cats": [["piatti","Piatti"],["pescato","Pescato"],["locale","Il locale"]],
+ "gallery": [
+  ["crudo.jpg","Gran crudo","piatti","Piatto di crudi"],
+  ["ostriche.jpg","Ostriche","piatti","Ostriche e frutti di mare"],
+  ["bivalvi.jpg","Frutti di mare","piatti","Frutti di mare"],
+  ["vongole.jpg","Vongole veraci","piatti","Spaghetti alle vongole"],
+  ["alici.jpg","Alici","piatti","Alici marinate"],
+  ["tartare.jpg","Tartare di tonno","piatti","Tartare di tonno e avocado"],
+  ["gamberetti.jpg","Gamberetti","piatti","Gamberetti su riso nero"],
+  ["gamberi.jpg","Gamberi","piatti","Gamberi e scampi"],
+  ["tonno.jpg","Il tonno","pescato","Tonno fresco"],
+  ["branzino.jpg","Il branzino","pescato","Branzino fresco"],
+  ["casse.jpg","Al mercato","pescato","Casse di pesce fresco"],
+  ["gianni-banco.jpg","Gianni","pescato","Gianni con il pescato"],
+  ["gianni-carretto.jpg","La consegna","pescato","Consegna del pesce"],
+  ["tavoli.jpg","I tavoli","locale","Tavoli all'aperto"],
+  ["insegna.jpg","L'ingresso","locale","L'ingresso dell'Hosteria"],
+  ["vino.jpg","Un calice","locale","Calice di vino bianco"],
+  ["pasta-vista.jpg","A cena","locale","Una cena al tavolo"]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://hosteriadelmareweb.wixsite.com/hosteria/cibo",
+ "menu_sub": "Il menù di pesce fresco locale. Hai un'allergia? Chiedi al personale.",
+ "menu_btn": "Apri il menù",
+ "visit_title": "In Via Mazzini, a Terracina",
+ "visit_img": "insegna.jpg",
+ "info": ["<b>Via Mazzini 20</b>, Terracina (LT)","<b>Tel. 0773 24 99 82</b> · Cell. 388 79 13 368","hosteriadelmareterracina@gmail.com","Aperti tutti i giorni · pranzo 12:30-15:00, cena 19:00-23:00 · Martedì a pranzo chiuso"],
+ "links": [["Indicazioni","https://www.google.com/maps/dir/?api=1&destination=Hosteria+del+Mare+Via+Mazzini+20+Terracina"],["Sito attuale","https://hosteriadelmareweb.wixsite.com/hosteria"]],
+ "tel_href": "390773249982",
+ "copy_number": "0773 24 99 82"
+}
