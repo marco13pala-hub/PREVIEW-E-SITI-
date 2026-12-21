@@ -1,0 +1,280 @@
+{
+ "hero": "giardino.jpg",
+ "slug": "le-mandriacce-ponzano-romano",
+ "name": "Agriturismo Le Mandriacce",
+ "short": "Le Mandriacce",
+ "wa": "393483965838",
+ "fonts": [
+  "Cormorant Garamond",
+  "Mulish"
+ ],
+ "colors": {
+  "bg": "#f8f4e9",
+  "ink": "#272016",
+  "mute": "#6c6353",
+  "line": "#e6dfcb",
+  "c": "#8a5a1c",
+  "c2": "#a8742e",
+  "a": "#4a6b34",
+  "navy": "#25301f",
+  "sun": "#f0d38e"
+ },
+ "nav": [
+  [
+   "locale",
+   "Ristorante"
+  ],
+  [
+   "storia",
+   "L'azienda"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Ponzano Romano (RM)",
+  "65 ettari, biologico",
+  "A 30 km da Roma"
+ ],
+ "logo_img": null,
+ "logo_top": "Agriturismo",
+ "logo_name": "Le Mandriacce",
+ "logo_sub": "Ponzano Romano · Roma",
+ "eyebrow": "Tra la Riserva Tevere Farfa e il Monte Soratte",
+ "h1": "A casa lontani da casa, a 30 km da Roma",
+ "lead": "Un'azienda agrituristica biologica di 65 ettari: ristorante con camino e forno a legna, camere e appartamenti, cerimonie e tanto verde.",
+ "marquee": [
+  "65 ettari biologici",
+  "Ristorante con forno a legna",
+  "Camere e appartamenti",
+  "Cerimonie",
+  "30 km da Roma"
+ ],
+ "toggle": {
+  "eyebrow": "Un posto, tre modi di viverlo",
+  "title": "A tavola o a dormire?",
+  "a": {
+   "tab": "Il ristorante",
+   "img": "tavolo-tondo.jpg",
+   "text": "Ampia sala con camino in pietra e forno a legna, menù alla carta con prodotti di stagione, per lo più biologici e della nostra azienda o a km zero.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Le camere",
+   "img": "appartamento.jpg",
+   "text": "Camere Classic e Superior e appartamenti di 40 mq con tutti i comfort, a pochi passi dal ristorante.",
+   "btn": "Prenota un soggiorno"
+  }
+ },
+ "about": {
+  "img": "autunno.jpg",
+  "alt": "I boschi dell'azienda in autunno",
+  "eyebrow": "L'azienda",
+  "title": "Un'azienda biologica tra due riserve naturali",
+  "text": "Le Mandriacce si trova tra la Riserva Naturale Tevere Farfa e la Riserva del Monte Soratte, in un'area ricca di suggestioni storiche, artistiche e naturali. Ci sono percorsi naturalistici, un'area giochi per bambini e ospitalità per i cavalli.",
+  "facts": [
+   "<b>65 ettari</b> di azienda biologica",
+   "<b>30 km</b> da Roma",
+   "<b>Cerimonie</b> con rito civile in loco"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa cerchi oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un pranzo",
+    "Sala con camino e forno a legna",
+    "Aperti sabato a pranzo e cena, domenica a pranzo."
+   ],
+   [
+    "Un soggiorno",
+    "Camere e appartamenti",
+    "Dalla Classic all'appartamento per la famiglia."
+   ],
+   [
+    "Una festa",
+    "Cerimonie ed eventi",
+    "Rito civile in loco, banchetti e feste a tema."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Un tavolo accanto al camino, o un grottino per un aperitivo."
+   ],
+   [
+    "In famiglia",
+    "Area giochi all'aperto e appartamenti fino a 4 persone."
+   ],
+   [
+    "Con un gruppo",
+    "Eventi, feste aziendali, compleanni e raduni."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina e dall'azienda",
+ "gal_title": "Tavola, camere e natura",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "piatti",
+   "Cucina"
+  ],
+  [
+   "locale",
+   "Il locale"
+  ],
+  [
+   "natura",
+   "Camere e natura"
+  ]
+ ],
+ "gallery": [
+  [
+   "pasta.jpg",
+   "Pasta",
+   "piatti",
+   "Pasta con peperoni"
+  ],
+  [
+   "sfoglia.jpg",
+   "Pasta fatta a mano",
+   "piatti",
+   "Pasta tirata a mano"
+  ],
+  [
+   "uova.jpg",
+   "Fontana di farina",
+   "piatti",
+   "Uova e farina per la pasta"
+  ],
+  [
+   "carne.jpg",
+   "Alla brace",
+   "piatti",
+   "Salsicce e bistecca alla brace"
+  ],
+  [
+   "spiedini.jpg",
+   "Spiedini",
+   "piatti",
+   "Spiedini di fegatini"
+  ],
+  [
+   "tavolo.jpg",
+   "La tavola",
+   "locale",
+   "Tavola apparecchiata"
+  ],
+  [
+   "tavolo-tondo.jpg",
+   "Il tavolo tondo",
+   "locale",
+   "Il tavolo tondo nella sala"
+  ],
+  [
+   "sala.jpg",
+   "La sala",
+   "locale",
+   "La sala del ristorante"
+  ],
+  [
+   "grottino.jpg",
+   "Il grottino",
+   "locale",
+   "Un grottino apparecchiato"
+  ],
+  [
+   "forno.jpg",
+   "Il forno a legna",
+   "locale",
+   "Il forno a legna all'aperto"
+  ],
+  [
+   "patio.jpg",
+   "Il patio",
+   "locale",
+   "Il patio con le sedie"
+  ],
+  [
+   "ingresso.jpg",
+   "L'ingresso",
+   "locale",
+   "L'ingresso del ristorante"
+  ],
+  [
+   "camere.jpg",
+   "Le camere",
+   "natura",
+   "Le camere con il portico"
+  ],
+  [
+   "camera.jpg",
+   "La camera",
+   "natura",
+   "Interno di una camera"
+  ],
+  [
+   "appartamento.jpg",
+   "L'appartamento",
+   "natura",
+   "La zona salotto dell'appartamento"
+  ],
+  [
+   "giardino.jpg",
+   "Il giardino",
+   "natura",
+   "Il giardino dell'agriturismo"
+  ],
+  [
+   "pini.jpg",
+   "I pini",
+   "natura",
+   "Pini e panorama"
+  ],
+  [
+   "asini.jpg",
+   "Gli asinelli",
+   "natura",
+   "Asini al pascolo"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "",
+ "visit_title": "A Ponzano Romano",
+ "visit_img": "viale.jpg",
+ "info": [
+  "<b>Via Piana 11</b>, 00060 Ponzano Romano (RM)",
+  "<b>Cell. 348 396 5838</b>",
+  "info@mandriacce.it",
+  "Ristorante aperto il sabato a pranzo e cena e la domenica a pranzo; negli altri giorni su prenotazione",
+  "Check-in 15:00-21:00"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Agriturismo+Le+Mandriacce+Via+Piana+11+Ponzano+Romano"
+  ],
+  [
+   "Sito attuale",
+   "https://agriturismo-le-mandriacce.webnode.it/"
+  ]
+ ],
+ "tel_href": "393483965838",
+ "copy_number": "348 396 5838"
+}

@@ -1,0 +1,215 @@
+{
+ "hero": "pizza2.jpg",
+ "slug": "al-posto-giusto-castelli-calepio",
+ "name": "Al Posto Giusto Ristorante Pizzeria",
+ "short": "Al Posto Giusto",
+ "wa": "393498735514",
+ "fonts": [
+  "Bricolage Grotesque",
+  "Figtree"
+ ],
+ "colors": {
+  "bg": "#faf6ef",
+  "ink": "#241a17",
+  "mute": "#6f625b",
+  "line": "#eadfd1",
+  "c": "#b3203a",
+  "c2": "#cc3350",
+  "a": "#2f6b47",
+  "navy": "#2a1616",
+  "sun": "#f2cf86"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "I premi"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Castelli Calepio (BG)",
+  "1° al Campionato Europeo della Pizza 2015",
+  "Pizze d'autore"
+ ],
+ "logo_img": "logo.jpg",
+ "logo_h": 38,
+ "logo_top": "",
+ "logo_name": "Al Posto Giusto",
+ "logo_sub": "",
+ "eyebrow": "Castelli Calepio · Bergamo",
+ "h1": "La pizza che ha vinto in Europa, a due passi da casa",
+ "lead": "Pizze d'autore, pesce e piatti curati: da Al Posto Giusto la cucina si mette in gioco, e i premi lo raccontano.",
+ "marquee": [
+  "Campionato Europeo 2015",
+  "Pizze speciali",
+  "Mondiali della Pizza 2017",
+  "Piatti di mare",
+  "Castelli Calepio"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza d'autore o piatti di pesce?",
+  "a": {
+   "tab": "Le pizze",
+   "img": "pizza1.jpg",
+   "text": "Pizze speciali con ingredienti scelti e abbinamenti creativi, premiate in gare italiane ed europee.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Il pesce",
+   "img": "polpo.jpg",
+   "text": "Piovra e patate, gamberi, astice: piatti dove il mare è protagonista.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "campionato.jpg",
+  "alt": "Targa del primo classificato al Campionato Europeo della Pizza 2015",
+  "eyebrow": "I premi",
+  "title": "Una pizzeria che gareggia, e vince",
+  "text": "La Pizza Strega è arrivata prima al Campionato Europeo della Pizza 2015. La Pizza Valentina ha vinto Pizza in Rosa ed è arrivata seconda al Giro Pizza d'Europa 2014, e la Pizza Matilde è stata presentata ai Mondiali della Pizza 2017.",
+  "facts": [
+   "<b>1° posto</b> Campionato Europeo 2015",
+   "<b>Pizza Matilde</b> ai Mondiali 2017",
+   "<b>Pizze speciali</b> sempre in carta"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza speciale",
+    "Pizze d'autore",
+    "Dalla Pizza Strega alla Matilde, con abbinamenti che sorprendono."
+   ],
+   [
+    "Del pesce",
+    "Piovra, gamberi, astice",
+    "Piatti di mare, preparati con cura."
+   ],
+   [
+    "La classica",
+    "Margherita come si deve",
+    "Pomodoro, mozzarella e basilico: il punto di partenza."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Una pizza da dividere e un buon calice."
+   ],
+   [
+    "Con amici",
+    "Un tavolo grande e tante pizze diverse da provare."
+   ],
+   [
+    "In famiglia",
+    "Pizze per tutti i gusti, anche le più semplici."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina",
+ "gal_title": "Pizze e piatti",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "premi",
+   "Premi e persone"
+  ]
+ ],
+ "gallery": [
+  [
+   "pizza1.jpg",
+   "Pizza speciale",
+   "piatti",
+   "Pizza speciale"
+  ],
+  [
+   "pizza2.jpg",
+   "Pizza d'autore",
+   "piatti",
+   "Pizza d'autore con fiori e verdure"
+  ],
+  [
+   "margherita.jpg",
+   "Margherita",
+   "piatti",
+   "Pizza margherita"
+  ],
+  [
+   "astice.jpg",
+   "Astice",
+   "piatti",
+   "Astice servito sul piatto"
+  ],
+  [
+   "polpo.jpg",
+   "Polpo e acciughe",
+   "piatti",
+   "Insalata di polpo e acciughe"
+  ],
+  [
+   "chef.jpg",
+   "Dal forno",
+   "premi",
+   "Il pizzaiolo con pizza e piovra"
+  ],
+  [
+   "coppa.jpg",
+   "Il trofeo",
+   "premi",
+   "La pizzaiola con il trofeo"
+  ],
+  [
+   "campionato.jpg",
+   "Campionato Europeo 2015",
+   "premi",
+   "Targa del 1° classificato"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "",
+ "visit_title": "A Castelli Calepio",
+ "visit_img": "pizza2.jpg",
+ "info": [
+  "<b>Via Aldo Moro 19</b>, 24060 Castelli Calepio (BG)",
+  "<b>Tel. 035 848411</b> · Cell. 349 873 5514",
+  "info@alpostogiusto.net"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Al+Posto+Giusto+Via+Aldo+Moro+19+Castelli+Calepio"
+  ],
+  [
+   "Sito attuale",
+   "https://francescalaporta.wixsite.com/alpostogiusto"
+  ]
+ ],
+ "tel_href": "39035848411",
+ "copy_number": "035 848411"
+}

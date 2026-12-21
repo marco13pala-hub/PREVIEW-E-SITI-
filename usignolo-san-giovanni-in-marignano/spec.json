@@ -1,0 +1,209 @@
+{
+ "hero": "notte.jpg",
+ "slug": "usignolo-san-giovanni-in-marignano",
+ "name": "Ristorante Pizzeria L'Usignolo",
+ "short": "L'Usignolo",
+ "wa": "393494969680",
+ "fonts": [
+  "Fraunces",
+  "Nunito Sans"
+ ],
+ "colors": {
+  "bg": "#faf3e6",
+  "ink": "#2b1d16",
+  "mute": "#75665a",
+  "line": "#e9dcc6",
+  "c": "#9c3b22",
+  "c2": "#b9502f",
+  "a": "#5b6b33",
+  "navy": "#2a1b14",
+  "sun": "#efc982"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "San Giovanni in Marignano (RN)",
+  "Dal 1969",
+  "Terza generazione"
+ ],
+ "logo_img": null,
+ "logo_top": "Ristorante Pizzeria",
+ "logo_name": "L'Usignolo",
+ "logo_sub": "Dal 1969 · Romagna",
+ "eyebrow": "San Giovanni in Marignano · Rimini",
+ "h1": "I sapori antichi romagnoli, dal 1969",
+ "lead": "Pizze nel forno a legna, brace e paste fatte in casa: una cucina semplice, con materie prime di alta qualità, gestita dalla stessa famiglia da tre generazioni.",
+ "marquee": [
+  "Dal 1969",
+  "Forno a legna",
+  "Paste fatte in casa",
+  "La brace",
+  "Sapori romagnoli"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza o brace?",
+  "a": {
+   "tab": "La pizza",
+   "img": "forno.jpg",
+   "text": "Le nostre pizze sono cotte rigorosamente nel forno a legna.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "La brace",
+   "img": "grigliata.jpg",
+   "text": "Carni selezionate e grigliate miste, per chi vuole sedersi e prendersela comoda.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "epoca.jpg",
+  "alt": "Foto d'epoca appesa nel ristorante",
+  "eyebrow": "La nostra storia",
+  "title": "Nato da un usignolo che cantava",
+  "text": "Il ristorante nasce nel 1969, quando Italo e Lina, una sera guardando il panorama e sentendo cantare un usignolo, decisero di aprire un piccolo ristorante. Da allora la famiglia, arrivata alla terza generazione, lo gestisce con professionalità e gentilezza, per far sentire ogni cliente a casa.",
+  "facts": [
+   "<b>Dal 1969</b>, a gestione familiare",
+   "<b>Forno a legna</b> per le pizze",
+   "<b>Sale appartate</b> per le occasioni speciali"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza",
+    "Pizza nel forno a legna",
+    "Cotta rigorosamente a legna, come da tradizione."
+   ],
+   [
+    "La brace",
+    "Carni e grigliate miste",
+    "Carni selezionate, alla brace."
+   ],
+   [
+    "Una pasta",
+    "Paste fatte in casa",
+    "Con sughi tradizionali romagnoli."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "Con amici",
+    "Una pizzata tutti insieme: qui è ideale."
+   ],
+   [
+    "In famiglia",
+    "Una sala dove sentirsi a casa, come nel 1969."
+   ],
+   [
+    "Per una cerimonia",
+    "Ci sono sale appartate, anche per piccoli matrimoni."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina e dalla sala",
+ "gal_title": "Piatti e atmosfera",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "locale",
+   "Il locale"
+  ]
+ ],
+ "gallery": [
+  [
+   "grigliata.jpg",
+   "Grigliata",
+   "piatti",
+   "Grigliata mista alla brace"
+  ],
+  [
+   "ravioli.jpg",
+   "Pasta fatta in casa",
+   "piatti",
+   "Ravioli fatti a mano"
+  ],
+  [
+   "forno.jpg",
+   "Il forno a legna",
+   "locale",
+   "Il pizzaiolo davanti al forno a legna"
+  ],
+  [
+   "sala.jpg",
+   "La sala",
+   "locale",
+   "La sala del ristorante"
+  ],
+  [
+   "notte.jpg",
+   "Di sera",
+   "locale",
+   "Il ristorante illuminato di sera"
+  ],
+  [
+   "brindisi.jpg",
+   "Un brindisi",
+   "locale",
+   "Un brindisi al ristorante"
+  ],
+  [
+   "epoca.jpg",
+   "Foto d'epoca",
+   "locale",
+   "Foto d'epoca appesa nel ristorante"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "",
+ "visit_title": "A San Giovanni in Marignano",
+ "visit_img": "notte.jpg",
+ "info": [
+  "<b>Via Castelvecchio 320</b>, 47842 San Giovanni in Marignano (RN)",
+  "<b>Tel. 0541 955030</b> · Cell. 349 496 9680",
+  "ristoranteusignolo@gmail.com",
+  "Lunedì, mercoledì, giovedì, venerdì e sabato 19:00-23:30 · Domenica 12:00-14:30 e 19:00-23:30 · Martedì chiuso"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+Pizzeria+L%27Usignolo+Via+Castelvecchio+320+San+Giovanni+in+Marignano"
+  ],
+  [
+   "Sito attuale",
+   "https://ristoranteusignolo.wixsite.com/website"
+  ]
+ ],
+ "tel_href": "390541955030",
+ "copy_number": "0541 955030"
+}
