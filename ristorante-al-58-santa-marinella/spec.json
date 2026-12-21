@@ -1,0 +1,234 @@
+{
+ "hero": "vista-mare.jpg",
+ "slug": "ristorante-al-58-santa-marinella",
+ "name": "Ristorante Al 58",
+ "short": "Al 58",
+ "wa": "393929513522",
+ "fonts": [
+  "Playfair Display",
+  "Source Sans 3"
+ ],
+ "colors": {
+  "bg": "#f7f4ee",
+  "ink": "#14233f",
+  "mute": "#5a667a",
+  "line": "#e1ddd2",
+  "c": "#1f4e9c",
+  "c2": "#2f67bd",
+  "a": "#c8352a",
+  "navy": "#0f1d36",
+  "sun": "#f2c779"
+ },
+ "nav": [
+  [
+   "locale",
+   "Il ristorante"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Santa Marinella (RM)",
+  "Sul mare, dal 1967",
+  "La cucina di casa al sapore di mare"
+ ],
+ "logo_img": null,
+ "logo_h": 44,
+ "logo_top": "Ristorante",
+ "logo_name": "Al 58",
+ "logo_sub": "Santa Marinella",
+ "eyebrow": "Via Aurelia, km 58 · Santa Marinella",
+ "h1": "La cucina di casa al sapore di mare",
+ "lead": "Una palafitta sul mare, dove da oltre 50 anni la famiglia ti accoglie a tavola con il pesce e la cucina di casa.",
+ "marquee": [
+  "Dal 1967",
+  "Palafitta sul mare",
+  "Cucina marinara",
+  "Spiaggia libera attrezzata",
+  "Al 58"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Cosa porti a tavola?",
+  "a": {
+   "tab": "I primi di mare",
+   "img": "canolicchi.jpg",
+   "text": "Pasta con i frutti di mare, ravioli con i gamberi, spaghetti alla granceola: la cucina marinara di casa.",
+   "btn": "Prenota su WhatsApp"
+  },
+  "b": {
+   "tab": "La sala",
+   "img": "sala.jpg",
+   "text": "Una palafitta con le finestre sul mare: si mangia con il blu davanti.",
+   "btn": "Prenota su WhatsApp"
+  }
+ },
+ "about": {
+  "img": "facciata.jpg",
+  "alt": "La palafitta del ristorante Al 58",
+  "eyebrow": "La nostra storia",
+  "title": "Qui, da oltre 50 anni",
+  "text": "Costruita tanti anni fa, all'altezza del cinquantottesimo chilometro della Via Aurelia, da nonno Domenico detto «Chicco», la palafitta conserva il fascino della semplice essenzialità marinara. Nata nel 1967 come piccolo stabilimento balneare e chiosco-bar, con le generazioni è diventata un ristorantino marinaro: il fiore all'occhiello dell'attività.",
+  "facts": [
+   "Dal <b>1967</b>, con tre generazioni",
+   "<b>Palafitta</b> sul mare, al km 58 dell'Aurelia",
+   "<b>Spiaggia libera attrezzata</b> in estate"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un primo di mare",
+    "Frutti di mare",
+    "Pasta con cozze e canolicchi, ravioli con i gamberi."
+   ],
+   [
+    "La granceola",
+    "Spaghetti alla granceola",
+    "Un classico di mare, da gustare con calma."
+   ],
+   [
+    "Un tavolo con vista",
+    "La sala sul mare",
+    "Le finestre sul mare, a pranzo o a cena."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Un tavolo vicino alla finestra, con il mare davanti."
+   ],
+   [
+    "Con amici",
+    "Una tavolata e piatti da dividere."
+   ],
+   [
+    "In famiglia",
+    "La cucina di casa, come a casa dei nonni."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal nostro mare",
+ "gal_title": "Piatti, sala e spiaggia",
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "locale",
+   "Il locale"
+  ]
+ ],
+ "gallery": [
+  [
+   "canolicchi.jpg",
+   "Cozze e canolicchi",
+   "piatti",
+   "Pasta con cozze e canolicchi"
+  ],
+  [
+   "ravioli.jpg",
+   "Ravioli ai gamberi",
+   "piatti",
+   "Ravioli con i gamberi"
+  ],
+  [
+   "granceola.jpg",
+   "Granceola",
+   "piatti",
+   "Spaghetti alla granceola"
+  ],
+  [
+   "vista-mare.jpg",
+   "Vista mare",
+   "locale",
+   "Sala con vista sul mare"
+  ],
+  [
+   "sala.jpg",
+   "La sala",
+   "locale",
+   "La sala del ristorante"
+  ],
+  [
+   "sala2.jpg",
+   "I tavoli",
+   "locale",
+   "I tavoli apparecchiati"
+  ],
+  [
+   "sala3.jpg",
+   "La palafitta dentro",
+   "locale",
+   "Interno della palafitta"
+  ],
+  [
+   "parete.jpg",
+   "Ricordi di mare",
+   "locale",
+   "Parete con ricordi marinari"
+  ],
+  [
+   "facciata.jpg",
+   "La palafitta",
+   "locale",
+   "La palafitta sulla spiaggia"
+  ],
+  [
+   "palafitta.jpg",
+   "Sulla spiaggia",
+   "locale",
+   "La palafitta vista dalla spiaggia"
+  ],
+  [
+   "tramonto.jpg",
+   "Tramonto",
+   "locale",
+   "Tramonto dalla finestra"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://menu58.webnode.it",
+ "menu_sub": "Il menù del ristorante.",
+ "menu_btn": "Apri il menù",
+ "visit_title": "Sul mare, a Santa Marinella",
+ "visit_img": "facciata.jpg",
+ "info": [
+  "<b>Via Aurelia, km 58</b>, Santa Marinella (RM)",
+  "<b>Cell. 392 951 3522</b> · prenotazioni su WhatsApp (in forma scritta)",
+  "valerio.dandrea@me.com",
+  "Ristorante aperto da marzo a novembre · due turni a pranzo e a cena, su prenotazione"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+Al+58+Santa+Marinella"
+  ],
+  [
+   "Sito attuale",
+   "https://risto58.webnode.it/"
+  ]
+ ],
+ "tel_href": "393929513522",
+ "copy_number": "392 951 3522"
+}
