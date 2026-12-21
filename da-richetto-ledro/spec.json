@@ -1,0 +1,252 @@
+{
+ "hero": "esterno.jpg",
+ "slug": "da-richetto-ledro",
+ "name": "Ristorante da Richetto",
+ "short": "Da Richetto",
+ "wa": "393939534049",
+ "fonts": [
+  "Cormorant Garamond",
+  "Work Sans"
+ ],
+ "colors": {
+  "bg": "#f8f3ea",
+  "ink": "#2a2420",
+  "mute": "#665a50",
+  "line": "#e6dccb",
+  "c": "#7d1f3d",
+  "c2": "#9b2f50",
+  "a": "#3f6b4a",
+  "navy": "#241c18",
+  "sun": "#f0c987"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il rifugio"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Ledro (TN)",
+  "1600 metri di altitudine",
+  "Gestione familiare da oltre 40 anni"
+ ],
+ "logo_img": null,
+ "logo_top": "Ristorante",
+ "logo_name": "da Richetto",
+ "logo_sub": "Tremalzo · Ledro",
+ "eyebrow": "Strada per Tremalzo · Ledro",
+ "h1": "A 1600 metri, con il panorama a tavola",
+ "lead": "Cucina tipica regionale e nazionale, funghi raccolti sul posto e una gestione di famiglia da oltre quarant'anni.",
+ "marquee": [
+  "1600 metri",
+  "Funghi raccolti sul posto",
+  "Cucina tipica",
+  "Gestione familiare",
+  "Ledro"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Funghi o piatti della tradizione?",
+  "a": {
+   "tab": "I funghi",
+   "img": "cesto.jpg",
+   "text": "I funghi serviti sono esclusivamente raccolti sul posto: ottimi, e a due passi dal piatto.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "La cucina",
+   "img": "piatto1.jpg",
+   "text": "Cucina tipica regionale e nazionale, con piatti semplici e leggeri anche per escursionisti e biker.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "inverno.jpg",
+  "alt": "Il ristorante illuminato nella neve",
+  "eyebrow": "Il rifugio",
+  "title": "Un ristorante di famiglia, in alta quota",
+  "text": "Il ristorante è a 1600 metri di altitudine, con un ottimo panorama. La gestione è familiare da oltre quarant'anni. Ottima anche la sosta per escursionisti e biker, con piatti semplici e leggeri.",
+  "facts": [
+   "<b>1600 metri</b> di altitudine",
+   "Gestione <b>familiare</b> da oltre 40 anni",
+   "<b>Prenotazione</b> obbligatoria"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Dei funghi",
+    "Funghi raccolti sul posto",
+    "Serviti solo quelli raccolti qui, in montagna."
+   ],
+   [
+    "Un piatto della tradizione",
+    "Cucina tipica",
+    "Cucina regionale e nazionale, con i piatti del giorno."
+   ],
+   [
+    "Un dolce",
+    "Il finale giusto",
+    "Dolci fatti per chiudere in bellezza una giornata in quota."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Un tavolo con il panorama, per due."
+   ],
+   [
+    "Con amici o in bici",
+    "Ci sono anche i menù pensati per escursionisti e biker."
+   ],
+   [
+    "In famiglia",
+    "Prenota in anticipo: la prenotazione è obbligatoria."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina e dalla montagna",
+ "gal_title": "Piatti e panorami",
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "montagna",
+   "Montagna"
+  ]
+ ],
+ "gallery": [
+  [
+   "piatto1.jpg",
+   "Primo piatto",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "piatto2.jpg",
+   "Primo piatto",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "piatto3.jpg",
+   "Dal menù",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "piatto4.jpg",
+   "Dal menù",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "piatto5.jpg",
+   "Secondo piatto",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "piatto6.jpg",
+   "Secondo piatto",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "piatto7.jpg",
+   "Secondo piatto",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "dolce1.jpg",
+   "Dolce",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "dolce2.jpg",
+   "Dolce",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "dolce3.jpg",
+   "Dolce",
+   "piatti",
+   "Piatto del ristorante"
+  ],
+  [
+   "funghi.jpg",
+   "Porcini",
+   "montagna",
+   "Porcini nel bosco"
+  ],
+  [
+   "fiori.jpg",
+   "In fiore",
+   "montagna",
+   "Prato fiorito in montagna"
+  ],
+  [
+   "panorama.jpg",
+   "Il panorama",
+   "montagna",
+   "Panorama dal ristorante"
+  ],
+  [
+   "inverno.jpg",
+   "In inverno",
+   "montagna",
+   "Il ristorante nella neve"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://darichetto.wixsite.com/ristorantedarichetto/menus",
+ "menu_sub": "Menù del ristorante, del biker e dell'escursionista. Hai un'allergia? Chiedi al personale.",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Tremalzo, sopra Ledro",
+ "visit_img": "esterno.jpg",
+ "info": [
+  "<b>Strada per Tremalzo 13/F</b>, 38067 Ledro (TN)",
+  "<b>Tel. 0464 598131</b> · Cell. 393 953 4049",
+  "da.richetto@gmail.com",
+  "Dalle 10:00 alle 21:00, mercoledì chiuso · Prenotazione obbligatoria",
+  "Aperto da giugno al 25 ottobre; dal 1° dicembre al 30 maggio domeniche e festivi, Natale e Pasqua"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+da+Richetto+Strada+per+Tremalzo+13+Ledro"
+  ],
+  [
+   "Sito attuale",
+   "https://darichetto.wixsite.com/ristorantedarichetto"
+  ]
+ ],
+ "tel_href": "390464598131",
+ "copy_number": "0464 598131"
+}
