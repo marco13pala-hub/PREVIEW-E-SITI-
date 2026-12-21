@@ -1,0 +1,234 @@
+{
+ "hero": "hero.jpg",
+ "slug": "agriturismo-cenzon-grantorto",
+ "name": "Agriturismo Cenzon",
+ "short": "Cenzon",
+ "wa": "393478777315",
+ "fonts": [
+  "Fraunces",
+  "Nunito"
+ ],
+ "colors": {
+  "bg": "#f7f3e9",
+  "ink": "#241a14",
+  "mute": "#6a5d50",
+  "line": "#e6dcc8",
+  "c": "#7d2b27",
+  "c2": "#9b3a34",
+  "a": "#6b8f3a",
+  "navy": "#2a1d16",
+  "sun": "#e9c46a"
+ },
+ "nav": [
+  [
+   "locale",
+   "L'agriturismo"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Grantorto (PD)",
+  "Agriturismo",
+  "Chiocciole di nostra produzione"
+ ],
+ "logo_img": null,
+ "logo_h": 40,
+ "logo_top": "Agriturismo",
+ "logo_name": "Cenzon",
+ "logo_sub": "Grantorto (PD)",
+ "eyebrow": "Via Dante Alighieri 14 · Grantorto",
+ "h1": "Dal campo al piatto, con le nostre chiocciole",
+ "lead": "Agriturismo a Grantorto: chiocciole allevate in casa e piatti tipici veneti, su prenotazione, con le verdure del nostro orto.",
+ "marquee": [
+  "Agriturismo",
+  "Chiocciole",
+  "Cucina veneta",
+  "Orto",
+  "Grantorto"
+ ],
+ "toggle": {
+  "eyebrow": "Il nostro menù",
+  "title": "Chiocciole o altro?",
+  "a": {
+   "tab": "Le chiocciole",
+   "img": "lumache1.jpg",
+   "text": "Fagottino, spiedino, fritte, con le fettuccine o il risotto: la nostra specialità in tanti modi.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "L'orto e i vitelli",
+   "img": "tavolata.jpg",
+   "text": "Un menù alternativo con verdure di stagione dell'orto, carne dei nostri vitelli, pasta e gnocchi fatti in casa.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "ingresso.jpg",
+  "alt": "L'ingresso dell'Agriturismo Cenzon",
+  "eyebrow": "A conduzione familiare",
+  "title": "Giuseppe ed Elisanna, da più di 20 anni",
+  "text": "All'Agriturismo Cenzon, a conduzione familiare, Giuseppe Cenzon e la moglie Elisanna allevano con metodi naturali le chiocciole che portano in tavola secondo la tradizione veneta. Vincitori della \"Lumaca d'oro 2004\" come miglior allevamento d'Italia.",
+  "facts": [
+   "<b>40.000</b> chiocciole in <b>2.000 m²</b> di allevamento",
+   "Premio <b>Lumaca d'oro 2004</b>",
+   "<b>Certificato di Eccellenza</b> Tripadvisor 2019"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va da noi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "La specialità",
+    "Le chiocciole",
+    "Fagottino, spiedino, fritte, alla Bourguignonne o in umido."
+   ],
+   [
+    "Qualcosa dell'orto",
+    "Verdure di stagione",
+    "Un menù con le verdure del nostro orto."
+   ],
+   [
+    "La carne",
+    "I nostri vitelli",
+    "Carne dei nostri vitelli, con pasta e gnocchi fatti in casa."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Un antipasto di chiocciole da dividere e un primo con il sugo di lumache."
+   ],
+   [
+    "In famiglia",
+    "Una tavolata con il menù completo."
+   ],
+   [
+    "Con amici",
+    "Un pranzo della domenica o una cena del venerdì e del sabato."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra azienda",
+ "gal_title": "Tavola, animali e campagna",
+ "cats": [
+  [
+   "tavola",
+   "In tavola"
+  ],
+  [
+   "azienda",
+   "L'azienda"
+  ]
+ ],
+ "gallery": [
+  [
+   "lumache2.jpg",
+   "Le chiocciole",
+   "azienda",
+   "Le chiocciole allevate all'agriturismo"
+  ],
+  [
+   "lumache3.jpg",
+   "In allevamento",
+   "azienda",
+   "Una chiocciola in allevamento"
+  ],
+  [
+   "piatti1.jpg",
+   "I nostri piatti",
+   "tavola",
+   "Piatti dell'agriturismo"
+  ],
+  [
+   "piatti2.jpg",
+   "Dalla cucina",
+   "tavola",
+   "Piatti dell'agriturismo"
+  ],
+  [
+   "sala1.jpg",
+   "La sala",
+   "tavola",
+   "La sala da pranzo apparecchiata"
+  ],
+  [
+   "sala2.jpg",
+   "La sala",
+   "tavola",
+   "Tavoli apparecchiati"
+  ],
+  [
+   "tavolata.jpg",
+   "La tavolata",
+   "tavola",
+   "Una lunga tavolata apparecchiata"
+  ],
+  [
+   "vitello.jpg",
+   "I vitelli",
+   "azienda",
+   "Un vitello nella fattoria"
+  ],
+  [
+   "capra.jpg",
+   "La fattoria",
+   "azienda",
+   "Una capretta nella fattoria"
+  ],
+  [
+   "vigna.jpg",
+   "La vigna",
+   "azienda",
+   "Grappoli d'uva in vigna"
+  ],
+  [
+   "famiglia.jpg",
+   "In cucina",
+   "tavola",
+   "Ospiti e titolari in sala"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "",
+ "visit_title": "A Grantorto, in provincia di Padova",
+ "visit_img": "ingresso.jpg",
+ "info": [
+  "<b>Via Dante Alighieri 14</b>, 35010 Grantorto (PD)",
+  "<b>Tel. 049 596 0253</b> · cell. 347 877 7315",
+  "cenzongiuseppe@libero.it",
+  "Venerdì e sabato 20-24 · domenica 12-16 · su prenotazione"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Agriturismo+Cenzon+Via+Dante+Alighieri+14+Grantorto"
+  ],
+  [
+   "Sito attuale",
+   "https://agriturismocenzon.wordpress.com/"
+  ]
+ ],
+ "tel_href": "393478777315",
+ "copy_number": "347 877 7315"
+}

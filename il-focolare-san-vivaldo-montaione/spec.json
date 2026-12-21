@@ -1,0 +1,204 @@
+{
+ "hero": "hero.jpg",
+ "slug": "il-focolare-san-vivaldo-montaione",
+ "name": "Ristorante Il Focolare",
+ "short": "Il Focolare",
+ "wa": "393751007718",
+ "fonts": [
+  "Cormorant Garamond",
+  "Jost"
+ ],
+ "colors": {
+  "bg": "#fbf6ec",
+  "ink": "#2a1a12",
+  "mute": "#6e5a4a",
+  "line": "#eadfca",
+  "c": "#9a4a24",
+  "c2": "#b55d33",
+  "a": "#d6a23e",
+  "navy": "#2d1a10",
+  "sun": "#f0cb7c"
+ },
+ "nav": [
+  [
+   "locale",
+   "Il ristorante"
+  ],
+  [
+   "storia",
+   "Il luogo"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "San Vivaldo, Montaione (FI)",
+  "Cucina toscana",
+  "Accanto al convento"
+ ],
+ "logo_img": null,
+ "logo_h": 40,
+ "logo_top": "Ristorante",
+ "logo_name": "Il Focolare",
+ "logo_sub": "San Vivaldo",
+ "eyebrow": "Via San Vivaldo 7 · Montaione",
+ "h1": "I sapori della cucina toscana, accanto al convento di San Vivaldo",
+ "lead": "Tra le colline toscane, piatti tradizionali, buon vino e un grande focolare acceso d'inverno nella sala principale.",
+ "marquee": [
+  "Cucina toscana",
+  "Colline",
+  "San Vivaldo",
+  "Focolare",
+  "Montaione"
+ ],
+ "toggle": {
+  "eyebrow": "Il ristorante",
+  "title": "Dentro o all'aperto?",
+  "a": {
+   "tab": "La sala",
+   "img": "sala1.jpg",
+   "text": "Interni rustici, colori caldi e il grande focolare acceso d'inverno nella sala principale.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "All'aperto",
+   "img": "terrazza.jpg",
+   "text": "Tavoli all'aperto nel verde, per una serata fra colline e passeggiate.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "convento.jpg",
+  "alt": "Il convento di San Vivaldo visto dall'alto",
+  "eyebrow": "Il luogo",
+  "title": "Immerso nel verde delle colline",
+  "text": "Il Ristorante Il Focolare è accanto al Convento di San Vivaldo, nel Comune di Montaione. Immerso tra le colline, offre piatti tradizionali di cucina toscana e ottimi vini, in un'atmosfera che richiama tempi passati, con personale gentile e accogliente.",
+  "facts": [
+   "Accanto al <b>Convento di San Vivaldo</b>",
+   "Piatti tradizionali di <b>cucina toscana</b>",
+   "Il <b>grande focolare</b> acceso d'inverno"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va da noi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un piatto di tradizione",
+    "Cucina toscana",
+    "Piatti tradizionali della cucina toscana."
+   ],
+   [
+    "Un buon bicchiere",
+    "Ottimi vini",
+    "Buon cibo e ottimi vini in un'atmosfera d'altri tempi."
+   ],
+   [
+    "Una serata speciale",
+    "Accanto al focolare",
+    "Il grande focolare acceso d'inverno nella sala principale."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Una serata speciale nella sala rustica."
+   ],
+   [
+    "In famiglia",
+    "Un pranzo del fine settimana, con una passeggiata nel verde."
+   ],
+   [
+    "Con amici",
+    "Una tavolata e una serata fra le colline."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal nostro locale",
+ "gal_title": "Il ristorante",
+ "cats": [
+  [
+   "sale",
+   "Le sale"
+  ],
+  [
+   "fuori",
+   "Fuori"
+  ]
+ ],
+ "gallery": [
+  [
+   "hero.jpg",
+   "La sala a volte",
+   "sale",
+   "La sala principale con le volte in mattoni"
+  ],
+  [
+   "bar.jpg",
+   "Il bancone",
+   "sale",
+   "Il bancone del ristorante"
+  ],
+  [
+   "sala1.jpg",
+   "Il focolare",
+   "sale",
+   "La sala con il grande camino"
+  ],
+  [
+   "sala2.jpg",
+   "La sala",
+   "sale",
+   "Una sala con i tavoli apparecchiati"
+  ],
+  [
+   "terrazza.jpg",
+   "All'aperto",
+   "fuori",
+   "I tavoli all'aperto"
+  ],
+  [
+   "convento.jpg",
+   "San Vivaldo",
+   "fuori",
+   "Il convento di San Vivaldo visto dall'alto"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "",
+ "visit_title": "A San Vivaldo, Montaione",
+ "visit_img": "terrazza.jpg",
+ "info": [
+  "<b>Via San Vivaldo 7</b>, 50050 San Vivaldo - Montaione (FI)",
+  "<b>Tel. 0571 698435</b>",
+  "ristoranteilfocolare@virgilio.it",
+  "Estate (15/04-30/10): lun-ven 18.30-22.30, sab-dom 11.30-14.30 e 18.30-22 · Inverno (1/11-14/04): sab-dom 11.30-14.30 e 18.30-22"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+Il+Focolare+Via+San+Vivaldo+7+Montaione"
+  ],
+  [
+   "Sito attuale",
+   "https://ristoranteilfocolare.wordpress.com/"
+  ]
+ ],
+ "tel_href": "390571698435",
+ "copy_number": "0571 698435"
+}

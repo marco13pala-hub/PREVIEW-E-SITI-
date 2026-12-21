@@ -1,0 +1,204 @@
+{
+ "hero": "hero.jpg",
+ "slug": "pignata-e-cucchiara-isola-del-liri",
+ "name": "Osteria Pignata e Cucchiara",
+ "short": "Pignata e Cucchiara",
+ "wa": "393283337122",
+ "fonts": [
+  "Playfair Display",
+  "Lato"
+ ],
+ "colors": {
+  "bg": "#fbf5ea",
+  "ink": "#2b1b12",
+  "mute": "#6f5a4a",
+  "line": "#ecdfc9",
+  "c": "#b5471f",
+  "c2": "#cf5c30",
+  "a": "#e0a03a",
+  "navy": "#2f1c10",
+  "sun": "#f2c776"
+ },
+ "nav": [
+  [
+   "locale",
+   "L'osteria"
+  ],
+  [
+   "storia",
+   "Chi siamo"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Isola del Liri (FR)",
+  "Osteria",
+  "Vicino alla cascata"
+ ],
+ "logo_img": "insegna.jpg",
+ "logo_h": 44,
+ "logo_top": "",
+ "logo_name": "",
+ "logo_sub": "",
+ "eyebrow": "Via Po 34 · Isola del Liri",
+ "h1": "Autentica cucina italiana, un sorriso in ogni piatto",
+ "lead": "A due passi dalla cascata di Isola del Liri: piatti della tradizione rivisitati con un tocco di creatività, e un'osteria nata dal sogno di due ragazzi.",
+ "marquee": [
+  "Osteria",
+  "Tradizione",
+  "Cascata",
+  "Ciociaria",
+  "Isola del Liri"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra tavola",
+  "title": "Pranzo o cena?",
+  "a": {
+   "tab": "A pranzo",
+   "img": "sala.jpg",
+   "text": "Ogni martedì un nuovo menù fisso, valido per i pranzi dal martedì al venerdì: un primo, un secondo e un contorno.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "La carne",
+   "img": "bar.jpg",
+   "text": "Bistecca T-bone, tagliata di manzo, entrecôte e maiale alla griglia.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "titolari.jpg",
+  "alt": "I titolari dell'Osteria Pignata e Cucchiara al bancone",
+  "eyebrow": "Chi siamo",
+  "title": "Un sogno chiuso in un cassetto",
+  "text": "L'osteria nasce dalla passione e dalla volontà di due ragazzi, Rino e Mirco, che hanno dato tutte le energie per realizzare un sogno chiuso in un cassetto per troppo tempo. A loro si aggiunge l'esperienza di una delle chef più apprezzate della zona, Lorella Boni.",
+  "facts": [
+   "A pochi passi dalla <b>cascata</b>",
+   "<b>Degustazione</b> di formaggi, salumi e vini locali",
+   "Chef <b>Lorella Boni</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un piatto di tradizione",
+    "La cucina italiana",
+    "Piatti della tradizione rivisitati con creatività."
+   ],
+   [
+    "La carne",
+    "Alla griglia",
+    "T-bone, tagliata, entrecôte o maiale alla griglia."
+   ],
+   [
+    "Qualcosa da assaggiare",
+    "La degustazione",
+    "Formaggi, salumi e vini tipici locali."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Una degustazione da dividere, con un buon vino."
+   ],
+   [
+    "Con amici",
+    "Una bella tavolata con la carne alla griglia."
+   ],
+   [
+    "Con i colleghi",
+    "Il menù fisso del pranzo, dal martedì al venerdì."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal nostro locale",
+ "gal_title": "L'osteria",
+ "cats": [
+  [
+   "locale",
+   "Il locale"
+  ],
+  [
+   "persone",
+   "Noi"
+  ]
+ ],
+ "gallery": [
+  [
+   "sala.jpg",
+   "La sala",
+   "locale",
+   "La sala dell'osteria"
+  ],
+  [
+   "bar.jpg",
+   "Il bancone",
+   "locale",
+   "Il bancone dell'osteria"
+  ],
+  [
+   "vini.jpg",
+   "La cantina",
+   "locale",
+   "Lo scaffale dei vini"
+  ],
+  [
+   "insegna.jpg",
+   "L'insegna",
+   "locale",
+   "L'insegna dell'osteria"
+  ],
+  [
+   "titolare.jpg",
+   "Dietro il bancone",
+   "persone",
+   "Un titolare dell'osteria"
+  ],
+  [
+   "titolari.jpg",
+   "Rino e Mirco",
+   "persone",
+   "I titolari al bancone"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://www.menudigitale.io/pvyxg",
+ "menu_sub": "Il menù dell'osteria.",
+ "menu_btn": "Apri il menù",
+ "visit_title": "In Via Po, a Isola del Liri",
+ "visit_img": "sala.jpg",
+ "info": [
+  "<b>Via Po 34</b>, 03036 Isola del Liri (FR)",
+  "<b>Tel. 328 333 7122</b>",
+  "pignataecucchiara@gmail.com",
+  "Martedì-giovedì e domenica a pranzo · venerdì e sabato pranzo e cena · lunedì riposo"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Osteria+Pignata+e+Cucchiara+Via+Po+34+Isola+del+Liri"
+  ],
+  [
+   "Sito attuale",
+   "https://osteria-pignata-e-cucchiara-5.webnode.it/"
+  ]
+ ],
+ "tel_href": "393283337122",
+ "copy_number": "328 333 7122"
+}
