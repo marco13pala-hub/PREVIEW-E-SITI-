@@ -1,3 +1,8 @@
 s_m.png
 s_d.png
 m_sheet.png
+
+__pycache__/
+node_modules/
+package-lock.json
+.wrangler/

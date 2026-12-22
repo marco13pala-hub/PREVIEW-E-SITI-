@@ -4,10 +4,48 @@
  "name": "Osteria della Cadrega",
  "short": "Cadrega",
  "wa": "393714461511",
- "fonts": ["DM Serif Display", "Karla"],
- "colors": {"bg":"#faf4ec","ink":"#2b211c","mute":"#6b5b50","line":"#e8dccb","c":"#8a2a1f","c2":"#a8402f","a":"#4b6b43","navy":"#2a1d18","sun":"#f2c98a"},
- "nav": [["locale","La cucina"],["storia","L'osteria"],["serata","Cosa ti va"],["foto","Foto"],["vieni","Dove siamo"]],
- "chips": ["Ternate (VA)", "A pochi passi dal lago di Comabbio", "Giardino e parcheggio privato"],
+ "fonts": [
+  "DM Serif Display",
+  "Karla"
+ ],
+ "colors": {
+  "bg": "#faf4ec",
+  "ink": "#2b211c",
+  "mute": "#6b5b50",
+  "line": "#e8dccb",
+  "c": "#8a2a1f",
+  "c2": "#a8402f",
+  "a": "#4b6b43",
+  "navy": "#2a1d18",
+  "sun": "#f2c98a"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "L'osteria"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Ternate (VA)",
+  "A pochi passi dal lago di Comabbio",
+  "Giardino e parcheggio privato"
+ ],
  "logo_img": null,
  "logo_top": "Osteria della",
  "logo_name": "Cadrega",
@@ -15,12 +53,28 @@
  "eyebrow": "Via Motta 27 · Ternate",
  "h1": "Non c'è amore più sincero di quello per il cibo",
  "lead": "Cucina tradizionale con rivisitazioni in chiave moderna, un menù che cambia con la stagione e un grande giardino a due passi dal lago.",
- "marquee": ["Cucina tradizionale","Menù di stagione","Giardino","Lago di Comabbio","Ternate"],
+ "marquee": [
+  "Cucina tradizionale",
+  "Menù di stagione",
+  "Giardino",
+  "Lago di Comabbio",
+  "Ternate"
+ ],
  "toggle": {
   "eyebrow": "La nostra cucina",
   "title": "Un tagliere o un piatto caldo?",
-  "a": {"tab":"Taglieri","img":"tagliere.jpg","text":"Salumi e gnocco fritto, formaggi di montagna: da dividere in compagnia.","btn":"Prenota un tavolo"},
-  "b": {"tab":"I piatti","img":"risotto.jpg","text":"Dal riso ai funghi porcini e lardo ai secondi cotti a bassa temperatura: il menù segue la stagione.","btn":"Prenota un tavolo"}
+  "a": {
+   "tab": "Taglieri",
+   "img": "tagliere.jpg",
+   "text": "Salumi e gnocco fritto, formaggi di montagna: da dividere in compagnia.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I piatti",
+   "img": "risotto.jpg",
+   "text": "Dal riso ai funghi porcini e lardo ai secondi cotti a bassa temperatura: il menù segue la stagione.",
+   "btn": "Prenota un tavolo"
+  }
  },
  "about": {
   "img": "formaggi.jpg",
@@ -28,34 +82,103 @@
   "eyebrow": "L'osteria",
   "title": "Un posto intimo, con giardino",
   "text": "Un locale intimo con ampio parcheggio privato, un grande giardino e posti a sedere anche all'esterno, a pochi passi dal lago di Comabbio e dalla pista ciclabile. Cerchi un menù particolare? Si può studiare insieme.",
-  "facts": ["Ampio <b>parcheggio</b> privato","Grande <b>giardino</b> e posti all'aperto","Menù <b>personalizzato</b> su richiesta"]
+  "facts": [
+   "Ampio <b>parcheggio</b> privato",
+   "Grande <b>giardino</b> e posti all'aperto",
+   "Menù <b>personalizzato</b> su richiesta"
+  ]
  },
  "quiz": {
   "title": "Cosa ti va oggi?",
   "q1": "Cosa desideri?",
   "o1": [
-   ["Un tagliere","Il Gran Tagliere","Salumi e gnocco fritto da dividere."],
-   ["Un primo","Dal menù","Risotto ai funghi porcini e lardo, tagliatelle al ragù di cinghiale e altri primi."],
-   ["Un secondo","Carne cotta con calma","Guancia di manzo brasata, costine, tagliata di manzo piemontese."]
+   [
+    "Un tagliere",
+    "Il Gran Tagliere",
+    "Salumi e gnocco fritto da dividere."
+   ],
+   [
+    "Un primo",
+    "Dal menù",
+    "Risotto ai funghi porcini e lardo, tagliatelle al ragù di cinghiale e altri primi."
+   ],
+   [
+    "Un secondo",
+    "Carne cotta con calma",
+    "Guancia di manzo brasata, costine, tagliata di manzo piemontese."
+   ]
   ],
   "q2": "Con chi sei?",
   "o2": [
-   ["In coppia","Un posto intimo, per una serata in due."],
-   ["Con amici","Un tagliere al centro e il giardino per restare a lungo."],
-   ["In bici dal lago","Siamo a pochi passi dalla pista ciclabile."]
+   [
+    "In coppia",
+    "Un posto intimo, per una serata in due."
+   ],
+   [
+    "Con amici",
+    "Un tagliere al centro e il giardino per restare a lungo."
+   ],
+   [
+    "In bici dal lago",
+    "Siamo a pochi passi dalla pista ciclabile."
+   ]
   ]
  },
  "gal_eyebrow": "Dalla nostra cucina",
  "gal_title": "I nostri piatti",
- "cats": [["piatti","Piatti"],["taglieri","Taglieri"]],
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "taglieri",
+   "Taglieri"
+  ]
+ ],
  "gallery": [
-  ["maialino.jpg","Secondo piatto","piatti","Piatto dell'osteria"],
-  ["filetto.jpg","Dal menù","piatti","Filetto con salsa"],
-  ["risotto.jpg","Risotto","piatti","Risotto con funghi"],
-  ["pasta.jpg","Primo piatto","piatti","Pasta con scaglie di formaggio"],
-  ["cavolo.jpg","Contorno","piatti","Cavolo rosso in insalata"],
-  ["tagliere.jpg","Gran Tagliere","taglieri","Salumi e gnocco fritto"],
-  ["formaggi.jpg","Formaggi di montagna","taglieri","Tagliere di formaggi"]
+  [
+   "maialino.jpg",
+   "Secondo piatto",
+   "piatti",
+   "Piatto dell'osteria"
+  ],
+  [
+   "filetto.jpg",
+   "Dal menù",
+   "piatti",
+   "Filetto con salsa"
+  ],
+  [
+   "risotto.jpg",
+   "Risotto",
+   "piatti",
+   "Risotto con funghi"
+  ],
+  [
+   "pasta.jpg",
+   "Primo piatto",
+   "piatti",
+   "Pasta con scaglie di formaggio"
+  ],
+  [
+   "cavolo.jpg",
+   "Contorno",
+   "piatti",
+   "Cavolo rosso in insalata"
+  ],
+  [
+   "tagliere.jpg",
+   "Gran Tagliere",
+   "taglieri",
+   "Salumi e gnocco fritto"
+  ],
+  [
+   "formaggi.jpg",
+   "Formaggi di montagna",
+   "taglieri",
+   "Tagliere di formaggi"
+  ]
  ],
  "gal_dummy": 0,
  "reviews": [],
@@ -65,8 +188,23 @@
  "menu_btn": "Apri il menù",
  "visit_title": "A Ternate, vicino al lago",
  "visit_img": "formaggi.jpg",
- "info": ["<b>Via Motta 27</b>, 21020 Ternate (VA)","<b>Tel. e WhatsApp 371 446 1511</b>","anticaosteriac@gmail.com"],
- "links": [["Indicazioni","https://www.google.com/maps/dir/?api=1&destination=Osteria+della+Cadrega+Via+Motta+27+Ternate"],["Sito attuale","https://anticaosteriac.wixsite.com/ilmiosito-1"]],
+ "info": [
+  "<b>Via Motta 27</b>, 21020 Ternate (VA)",
+  "<b>Tel. e WhatsApp 371 446 1511</b>",
+  "anticaosteriac@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Osteria+della+Cadrega+Via+Motta+27+Ternate"
+  ],
+  [
+   "Sito attuale",
+   "https://anticaosteriac.wixsite.com/ilmiosito-1"
+  ]
+ ],
  "tel_href": "393714461511",
- "copy_number": "371 446 1511"
+ "copy_number": "371 446 1511",
+ "settore": "ristorante",
+ "precedente": true
 }

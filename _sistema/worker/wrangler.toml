@@ -1,0 +1,10 @@
+name = "webora-statistiche"
+main = "index.js"
+compatibility_date = "2026-12-01"
+[vars]
+ORIGINE = "https://marco13pala-hub.github.io"
+[[d1_databases]]
+binding = "DB"
+database_name = "webora"
+database_id = "DA-INSERIRE-DOPO-wrangler-d1-create"
+# Il segreto CHIAVE_LETTURA non va scritto qui: npx wrangler secret put CHIAVE_LETTURA

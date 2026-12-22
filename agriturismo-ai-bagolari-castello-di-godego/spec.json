@@ -4,10 +4,48 @@
  "name": "Agriturismo Ai Bagolari",
  "short": "Ai Bagolari",
  "wa": "393396647569",
- "fonts": ["Fraunces", "Nunito Sans"],
- "colors": {"bg":"#fbf6ec","ink":"#2a2418","mute":"#645a45","line":"#e9dfc8","c":"#a3442a","c2":"#bd5a3c","a":"#5b7a3a","navy":"#2b2a17","sun":"#f1cf7a"},
- "nav": [["locale","La cucina"],["storia","L'agriturismo"],["serata","Cosa ti va"],["foto","Foto"],["vieni","Dove siamo"]],
- "chips": ["Castello di Godego (TV)", "Dal 2000, dal campo al piatto", "Prodotti a km zero"],
+ "fonts": [
+  "Fraunces",
+  "Nunito Sans"
+ ],
+ "colors": {
+  "bg": "#fbf6ec",
+  "ink": "#2a2418",
+  "mute": "#645a45",
+  "line": "#e9dfc8",
+  "c": "#a3442a",
+  "c2": "#bd5a3c",
+  "a": "#5b7a3a",
+  "navy": "#2b2a17",
+  "sun": "#f1cf7a"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "L'agriturismo"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Castello di Godego (TV)",
+  "Dal 2000, dal campo al piatto",
+  "Prodotti a km zero"
+ ],
  "logo_img": null,
  "logo_top": "Agriturismo",
  "logo_name": "Ai Bagolari",
@@ -15,12 +53,29 @@
  "eyebrow": "Via Masaccio 26 · Castello di Godego",
  "h1": "Dal campo al piatto, da 25 anni",
  "lead": "Semplice, genuino, a km zero: la cucina delle sorelle Daniela e Nadia Dussin parte da quello che coltivano e allevano.",
- "marquee": ["Dal campo al piatto","Km zero","Salumi di casa","Lumache","Asparagi","Dal 2000"],
+ "marquee": [
+  "Dal campo al piatto",
+  "Km zero",
+  "Salumi di casa",
+  "Lumache",
+  "Asparagi",
+  "Dal 2000"
+ ],
  "toggle": {
   "eyebrow": "La nostra cucina",
   "title": "Dalla tradizione o dall'orto?",
-  "a": {"tab":"Tradizione","img":"tagliatelle.jpg","text":"Le ricette partono dalla tradizione di famiglia: salumi fatti in casa, tagliatelle, polenta e piatti di stagione.","btn":"Prenota un tavolo"},
-  "b": {"tab":"Orto e fattoria","img":"asparagi.jpg","text":"Asparagi, erbe di campo, lumache allevate in azienda: il menù segue ciò che la fattoria dà nella stagione.","btn":"Prenota un tavolo"}
+  "a": {
+   "tab": "Tradizione",
+   "img": "tagliatelle.jpg",
+   "text": "Le ricette partono dalla tradizione di famiglia: salumi fatti in casa, tagliatelle, polenta e piatti di stagione.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Orto e fattoria",
+   "img": "asparagi.jpg",
+   "text": "Asparagi, erbe di campo, lumache allevate in azienda: il menù segue ciò che la fattoria dà nella stagione.",
+   "btn": "Prenota un tavolo"
+  }
  },
  "about": {
   "img": "sala.jpg",
@@ -28,46 +83,179 @@
   "eyebrow": "L'agriturismo",
   "title": "Una fattoria che apre la sua tavola",
   "text": "L'agriturismo nasce nel 2000 per mano delle sorelle Daniela e Nadia Dussin, accanto all'azienda agricola di famiglia. Il menù alla carta spazia dai piatti più tradizionali alle proposte vegetariane e vegan, e l'ampia sala ospita anche cene aziendali e feste di famiglia.",
-  "facts": ["Dal <b>2000</b>, gestione di famiglia","Ampia <b>sala</b> per cerimonie e ricorrenze","Proposte <b>vegetariane</b> e vegan"]
+  "facts": [
+   "Dal <b>2000</b>, gestione di famiglia",
+   "Ampia <b>sala</b> per cerimonie e ricorrenze",
+   "Proposte <b>vegetariane</b> e vegan"
+  ]
  },
  "quiz": {
   "title": "Cosa ti va oggi?",
   "q1": "Cosa desideri?",
   "o1": [
-   ["Salumi e tradizione","Dal maiale di casa","Salumi, tagliatelle, polenta: i sapori di famiglia."],
-   ["Qualcosa di vegetariano","Dall'orto","Asparagi, erbe di campo e verdure di stagione."],
-   ["Qualcosa di particolare","Le lumache","Allevate in azienda, a ciclo biologico completo."]
+   [
+    "Salumi e tradizione",
+    "Dal maiale di casa",
+    "Salumi, tagliatelle, polenta: i sapori di famiglia."
+   ],
+   [
+    "Qualcosa di vegetariano",
+    "Dall'orto",
+    "Asparagi, erbe di campo e verdure di stagione."
+   ],
+   [
+    "Qualcosa di particolare",
+    "Le lumache",
+    "Allevate in azienda, a ciclo biologico completo."
+   ]
   ],
   "q2": "Con chi sei?",
   "o2": [
-   ["In coppia","Una cena a lume di candela nel giardino illuminato."],
-   ["In famiglia","Una sala ampia per ritrovarsi tutti insieme."],
-   ["Per una festa","Menù pensati insieme per battesimi, comunioni e anniversari."]
+   [
+    "In coppia",
+    "Una cena a lume di candela nel giardino illuminato."
+   ],
+   [
+    "In famiglia",
+    "Una sala ampia per ritrovarsi tutti insieme."
+   ],
+   [
+    "Per una festa",
+    "Menù pensati insieme per battesimi, comunioni e anniversari."
+   ]
   ]
  },
  "gal_eyebrow": "Dalla nostra cucina e dalla fattoria",
  "gal_title": "Piatti e campagna",
- "cats": [["piatti","Piatti"],["fattoria","Fattoria"],["locale","Il locale"]],
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "fattoria",
+   "Fattoria"
+  ],
+  [
+   "locale",
+   "Il locale"
+  ]
+ ],
  "gallery": [
-  ["tagliatelle.jpg","Primo piatto","piatti","Tagliatelle al ragù"],
-  ["gnocchi.jpg","Primo piatto","piatti","Gnocchi verdi"],
-  ["gnocchi-mano.jpg","Fatti a mano","piatti","Gnocchi preparati a mano"],
-  ["polenta.jpg","Secondo piatto","piatti","Polenta con funghi"],
-  ["tagliata.jpg","Secondo piatto","piatti","Tagliata"],
-  ["lumache.jpg","Le lumache","piatti","Lumache in tegame"],
-  ["asparagi.jpg","Asparagi gratinati","piatti","Asparagi gratinati"],
-  ["tagliere.jpg","Tagliere","piatti","Tagliere di salumi"],
-  ["torta.jpg","Torta di erbe","piatti","Torta salata di erbe"],
-  ["dolci.jpg","Dolci","piatti","Dolci della casa"],
-  ["salumi.jpg","I salumi","fattoria","Salumi in stagionatura"],
-  ["allevatore.jpg","Le lumache","fattoria","L'allevamento di lumache"],
-  ["galline.jpg","Le galline","fattoria","Galline in libertà"],
-  ["asparago.jpg","L'asparago","fattoria","Asparago al tramonto"],
-  ["erbe.jpg","Erbe di campo","fattoria","Erbe di campo"],
-  ["sala.jpg","La sala","locale","La sala dell'agriturismo"],
-  ["giardino.jpg","Il giardino","locale","Tavoli nel giardino"],
-  ["esterno-sera.jpg","Di sera","locale","Il giardino illuminato"],
-  ["tavola.jpg","La tavola","locale","Tavola apparecchiata"]
+  [
+   "tagliatelle.jpg",
+   "Primo piatto",
+   "piatti",
+   "Tagliatelle al ragù"
+  ],
+  [
+   "gnocchi.jpg",
+   "Primo piatto",
+   "piatti",
+   "Gnocchi verdi"
+  ],
+  [
+   "gnocchi-mano.jpg",
+   "Fatti a mano",
+   "piatti",
+   "Gnocchi preparati a mano"
+  ],
+  [
+   "polenta.jpg",
+   "Secondo piatto",
+   "piatti",
+   "Polenta con funghi"
+  ],
+  [
+   "tagliata.jpg",
+   "Secondo piatto",
+   "piatti",
+   "Tagliata"
+  ],
+  [
+   "lumache.jpg",
+   "Le lumache",
+   "piatti",
+   "Lumache in tegame"
+  ],
+  [
+   "asparagi.jpg",
+   "Asparagi gratinati",
+   "piatti",
+   "Asparagi gratinati"
+  ],
+  [
+   "tagliere.jpg",
+   "Tagliere",
+   "piatti",
+   "Tagliere di salumi"
+  ],
+  [
+   "torta.jpg",
+   "Torta di erbe",
+   "piatti",
+   "Torta salata di erbe"
+  ],
+  [
+   "dolci.jpg",
+   "Dolci",
+   "piatti",
+   "Dolci della casa"
+  ],
+  [
+   "salumi.jpg",
+   "I salumi",
+   "fattoria",
+   "Salumi in stagionatura"
+  ],
+  [
+   "allevatore.jpg",
+   "Le lumache",
+   "fattoria",
+   "L'allevamento di lumache"
+  ],
+  [
+   "galline.jpg",
+   "Le galline",
+   "fattoria",
+   "Galline in libertà"
+  ],
+  [
+   "asparago.jpg",
+   "L'asparago",
+   "fattoria",
+   "Asparago al tramonto"
+  ],
+  [
+   "erbe.jpg",
+   "Erbe di campo",
+   "fattoria",
+   "Erbe di campo"
+  ],
+  [
+   "sala.jpg",
+   "La sala",
+   "locale",
+   "La sala dell'agriturismo"
+  ],
+  [
+   "giardino.jpg",
+   "Il giardino",
+   "locale",
+   "Tavoli nel giardino"
+  ],
+  [
+   "esterno-sera.jpg",
+   "Di sera",
+   "locale",
+   "Il giardino illuminato"
+  ],
+  [
+   "tavola.jpg",
+   "La tavola",
+   "locale",
+   "Tavola apparecchiata"
+  ]
  ],
  "gal_dummy": 0,
  "reviews": [],
@@ -77,8 +265,25 @@
  "menu_btn": "Apri il menù",
  "visit_title": "A Castello di Godego",
  "visit_img": "giardino.jpg",
- "info": ["<b>Via Masaccio 26</b>, 31030 Castello di Godego (TV)","<b>Tel. 0423 469547</b> · Cell. 339 664 7569","agriturismoaibagolari@gmail.com","Aperti venerdì sera, sabato sera e domenica a pranzo · Prenotazione consigliata","Chiuso dal 25/12 all'8/01"],
- "links": [["Indicazioni","https://www.google.com/maps/dir/?api=1&destination=Agriturismo+Ai+Bagolari+Via+Masaccio+26+Castello+di+Godego"],["Sito attuale","https://agriturismoaibagol.wixsite.com/aibagolari"]],
+ "info": [
+  "<b>Via Masaccio 26</b>, 31030 Castello di Godego (TV)",
+  "<b>Tel. 0423 469547</b> · Cell. 339 664 7569",
+  "agriturismoaibagolari@gmail.com",
+  "Aperti venerdì sera, sabato sera e domenica a pranzo · Prenotazione consigliata",
+  "Chiuso dal 25/12 all'8/01"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Agriturismo+Ai+Bagolari+Via+Masaccio+26+Castello+di+Godego"
+  ],
+  [
+   "Sito attuale",
+   "https://agriturismoaibagol.wixsite.com/aibagolari"
+  ]
+ ],
  "tel_href": "390423469547",
- "copy_number": "0423 469547"
+ "copy_number": "0423 469547",
+ "settore": "agriturismo",
+ "precedente": true
 }

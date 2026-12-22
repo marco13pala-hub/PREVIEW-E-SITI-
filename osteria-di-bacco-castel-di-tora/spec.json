@@ -4,10 +4,48 @@
  "name": "Home Restaurant L'Osteria di Bacco",
  "short": "L'Osteria di Bacco",
  "wa": "393351251567",
- "fonts": ["Fraunces", "Nunito Sans"],
- "colors": {"bg":"#faf6ec","ink":"#1d2a3a","mute":"#5d6877","line":"#e6dfcd","c":"#244f7e","c2":"#2f6aa3","a":"#c8861b","navy":"#16273a","sun":"#f2c46b"},
- "nav": [["locale","Il locale"],["storia","Il borgo"],["serata","Cosa ti va"],["foto","Foto"],["vieni","Dove siamo"]],
- "chips": ["Castel di Tora (RI)", "Nel centro storico, sul lago", "Aperti tutti i giorni"],
+ "fonts": [
+  "Fraunces",
+  "Nunito Sans"
+ ],
+ "colors": {
+  "bg": "#faf6ec",
+  "ink": "#1d2a3a",
+  "mute": "#5d6877",
+  "line": "#e6dfcd",
+  "c": "#244f7e",
+  "c2": "#2f6aa3",
+  "a": "#c8861b",
+  "navy": "#16273a",
+  "sun": "#f2c46b"
+ },
+ "nav": [
+  [
+   "locale",
+   "Il locale"
+  ],
+  [
+   "storia",
+   "Il borgo"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Castel di Tora (RI)",
+  "Nel centro storico, sul lago",
+  "Aperti tutti i giorni"
+ ],
  "logo_img": null,
  "logo_h": 44,
  "logo_top": "Home Restaurant",
@@ -16,12 +54,28 @@
  "eyebrow": "Via Umberto I, 33 · Castel di Tora",
  "h1": "A tavola sul lago, nel cuore del borgo",
  "lead": "Un home restaurant nel centro storico di Castel di Tora: un panorama fantastico e piatti deliziosi, a pranzo e a cena.",
- "marquee": ["Home restaurant","Centro storico","Carbonara","Cotolette di abbacchio","Castel di Tora"],
+ "marquee": [
+  "Home restaurant",
+  "Centro storico",
+  "Carbonara",
+  "Cotolette di abbacchio",
+  "Castel di Tora"
+ ],
  "toggle": {
   "eyebrow": "La nostra tavola",
   "title": "Antipasto o primo?",
-  "a": {"tab":"Gli antipasti","img":"antipasto.jpg","text":"Salumi e formaggi, formaggi e verdure, uova con tartufo: si comincia in compagnia.","btn":"Prenota un tavolo"},
-  "b": {"tab":"I primi","img":"carbonara.jpg","text":"Tonnarelli alla carbonara, casarecce alla norcina: piatti di casa serviti con vista.","btn":"Prenota un tavolo"}
+  "a": {
+   "tab": "Gli antipasti",
+   "img": "antipasto.jpg",
+   "text": "Salumi e formaggi, formaggi e verdure, uova con tartufo: si comincia in compagnia.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I primi",
+   "img": "carbonara.jpg",
+   "text": "Tonnarelli alla carbonara, casarecce alla norcina: piatti di casa serviti con vista.",
+   "btn": "Prenota un tavolo"
+  }
  },
  "about": {
   "img": "lago.jpg",
@@ -29,37 +83,121 @@
   "eyebrow": "Il borgo",
   "title": "Esattamente nel centro storico",
   "text": "L'Osteria di Bacco si trova nel centro storico di Castel di Tora e offre un panorama fantastico e piatti deliziosi. Vieni a pranzo o a cena con noi: ti aspettiamo ogni giorno.",
-  "facts": ["Nel <b>centro storico</b> di Castel di Tora","<b>Panorama</b> sul lago dalla terrazza","Aperti <b>tutti i giorni</b>, dalle 10 alle 22"]
+  "facts": [
+   "Nel <b>centro storico</b> di Castel di Tora",
+   "<b>Panorama</b> sul lago dalla terrazza",
+   "Aperti <b>tutti i giorni</b>, dalle 10 alle 22"
+  ]
  },
  "quiz": {
   "title": "Cosa ti va oggi?",
   "q1": "Cosa desideri?",
   "o1": [
-   ["Un antipasto","Salumi e formaggi","Antipasto di salumi e formaggi, formaggi e verdure, uova con tartufo."],
-   ["Un primo","Pasta di casa","Tonnarelli alla carbonara e casarecce alla norcina."],
-   ["Un secondo","Cotolette di abbacchio","Cotolette di abbacchio panate, straccetti con rucola e parmigiano."]
+   [
+    "Un antipasto",
+    "Salumi e formaggi",
+    "Antipasto di salumi e formaggi, formaggi e verdure, uova con tartufo."
+   ],
+   [
+    "Un primo",
+    "Pasta di casa",
+    "Tonnarelli alla carbonara e casarecce alla norcina."
+   ],
+   [
+    "Un secondo",
+    "Cotolette di abbacchio",
+    "Cotolette di abbacchio panate, straccetti con rucola e parmigiano."
+   ]
   ],
   "q2": "Con chi sei?",
   "o2": [
-   ["In coppia","Un calice di vino e il lago davanti a voi."],
-   ["Con amici","Una tavolata sulla terrazza, tutti insieme."],
-   ["In famiglia","Un pranzo lungo, nel cuore del borgo."]
+   [
+    "In coppia",
+    "Un calice di vino e il lago davanti a voi."
+   ],
+   [
+    "Con amici",
+    "Una tavolata sulla terrazza, tutti insieme."
+   ],
+   [
+    "In famiglia",
+    "Un pranzo lungo, nel cuore del borgo."
+   ]
   ]
  },
  "gal_eyebrow": "Dalla nostra cucina",
  "gal_title": "Piatti e panorama",
- "cats": [["piatti","Piatti"],["locale","Il locale"]],
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "locale",
+   "Il locale"
+  ]
+ ],
  "gallery": [
-  ["antipasto.jpg","Antipasto di salumi e formaggi","piatti","Antipasto di salumi e formaggi"],
-  ["formaggi.jpg","Formaggi e verdure","piatti","Antipasto di formaggi e verdure"],
-  ["carbonara.jpg","Tonnarelli alla carbonara","piatti","Tonnarelli alla carbonara"],
-  ["ravioli.jpg","Ravioli","piatti","Un piatto di ravioli"],
-  ["abbacchio.jpg","Cotolette di abbacchio","piatti","Cotolette di abbacchio panate"],
-  ["valeriana.jpg","Valeriana, noci e parmigiano","piatti","Insalata di valeriana, noci e parmigiano"],
-  ["terrazza.jpg","La terrazza","locale","Tavola apparecchiata sulla terrazza con vista lago"],
-  ["vino.jpg","Un calice","locale","Bottiglia di vino sul tavolo"],
-  ["lago.jpg","Il lago","locale","Il lago e il borgo"],
-  ["portone.jpg","L'ingresso","locale","Il portone nel borgo"]
+  [
+   "antipasto.jpg",
+   "Antipasto di salumi e formaggi",
+   "piatti",
+   "Antipasto di salumi e formaggi"
+  ],
+  [
+   "formaggi.jpg",
+   "Formaggi e verdure",
+   "piatti",
+   "Antipasto di formaggi e verdure"
+  ],
+  [
+   "carbonara.jpg",
+   "Tonnarelli alla carbonara",
+   "piatti",
+   "Tonnarelli alla carbonara"
+  ],
+  [
+   "ravioli.jpg",
+   "Ravioli",
+   "piatti",
+   "Un piatto di ravioli"
+  ],
+  [
+   "abbacchio.jpg",
+   "Cotolette di abbacchio",
+   "piatti",
+   "Cotolette di abbacchio panate"
+  ],
+  [
+   "valeriana.jpg",
+   "Valeriana, noci e parmigiano",
+   "piatti",
+   "Insalata di valeriana, noci e parmigiano"
+  ],
+  [
+   "terrazza.jpg",
+   "La terrazza",
+   "locale",
+   "Tavola apparecchiata sulla terrazza con vista lago"
+  ],
+  [
+   "vino.jpg",
+   "Un calice",
+   "locale",
+   "Bottiglia di vino sul tavolo"
+  ],
+  [
+   "lago.jpg",
+   "Il lago",
+   "locale",
+   "Il lago e il borgo"
+  ],
+  [
+   "portone.jpg",
+   "L'ingresso",
+   "locale",
+   "Il portone nel borgo"
+  ]
  ],
  "gal_dummy": 0,
  "reviews": [],
@@ -67,8 +205,24 @@
  "menu_url": null,
  "visit_title": "Via Umberto I, a Castel di Tora",
  "visit_img": "portone.jpg",
- "info": ["<b>Via Umberto I, 33</b>, 02020 Castel di Tora (RI)","<b>Tel. 335 125 1567</b> (anche per occasioni private e catering)","hrosteriadibaccocdt@gmail.com","Aperti tutti i giorni · 10:00-22:00"],
- "links": [["Indicazioni","https://www.google.com/maps/dir/?api=1&destination=Via+Umberto+I+33+Castel+di+Tora"],["Sito attuale","https://hrosteriadibaccocd.wixsite.com/osteria"]],
+ "info": [
+  "<b>Via Umberto I, 33</b>, 02020 Castel di Tora (RI)",
+  "<b>Tel. 335 125 1567</b> (anche per occasioni private e catering)",
+  "hrosteriadibaccocdt@gmail.com",
+  "Aperti tutti i giorni · 10:00-22:00"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Umberto+I+33+Castel+di+Tora"
+  ],
+  [
+   "Sito attuale",
+   "https://hrosteriadibaccocd.wixsite.com/osteria"
+  ]
+ ],
  "tel_href": "393351251567",
- "copy_number": "335 125 1567"
+ "copy_number": "335 125 1567",
+ "settore": "ristorante",
+ "precedente": true
 }

@@ -4,10 +4,48 @@
  "name": "Braciamo Braceria e Macelleria",
  "short": "Braciamo",
  "wa": "393453552532",
- "fonts": ["Archivo Black", "Inter"],
- "colors": {"bg":"#f7f3ee","ink":"#17120f","mute":"#6a5f57","line":"#e4dcd2","c":"#8c1d18","c2":"#b02a22","a":"#d28a2a","navy":"#1a1311","sun":"#f0c27a"},
- "nav": [["locale","La braceria"],["storia","La carne"],["serata","Cosa ti va"],["foto","Foto"],["vieni","Dove siamo"]],
- "chips": ["Cerignola (FG)", "Braceria e macelleria", "Costate frollate dry aged"],
+ "fonts": [
+  "Archivo Black",
+  "Inter"
+ ],
+ "colors": {
+  "bg": "#f7f3ee",
+  "ink": "#17120f",
+  "mute": "#6a5f57",
+  "line": "#e4dcd2",
+  "c": "#8c1d18",
+  "c2": "#b02a22",
+  "a": "#d28a2a",
+  "navy": "#1a1311",
+  "sun": "#f0c27a"
+ },
+ "nav": [
+  [
+   "locale",
+   "La braceria"
+  ],
+  [
+   "storia",
+   "La carne"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Cerignola (FG)",
+  "Braceria e macelleria",
+  "Costate frollate dry aged"
+ ],
  "logo_img": "logo.jpg",
  "logo_h": 40,
  "logo_top": "",
@@ -16,12 +54,28 @@
  "eyebrow": "Via Mestre 16 · Cerignola",
  "h1": "La carne che non si dimentica",
  "lead": "Braceria e macelleria a Cerignola: costate frollate dry aged, spiedini e piatti alla brace, da gustare a cena.",
- "marquee": ["Braceria","Macelleria","Dry aged","Costate frollate","Cerignola"],
+ "marquee": [
+  "Braceria",
+  "Macelleria",
+  "Dry aged",
+  "Costate frollate",
+  "Cerignola"
+ ],
  "toggle": {
   "eyebrow": "La nostra brace",
   "title": "Carne o altro?",
-  "a": {"tab":"Alla brace","img":"bistecca.jpg","text":"Selezioni di costate frollate dry aged, tagliate e servite al momento.","btn":"Prenota un tavolo"},
-  "b": {"tab":"Gli spiedini","img":"spiedini.jpg","text":"Spiedini alla brace, da condividere a centro tavola.","btn":"Prenota un tavolo"}
+  "a": {
+   "tab": "Alla brace",
+   "img": "bistecca.jpg",
+   "text": "Selezioni di costate frollate dry aged, tagliate e servite al momento.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Gli spiedini",
+   "img": "spiedini.jpg",
+   "text": "Spiedini alla brace, da condividere a centro tavola.",
+   "btn": "Prenota un tavolo"
+  }
  },
  "about": {
   "img": "facciata.jpg",
@@ -29,34 +83,103 @@
   "eyebrow": "Braceria e macelleria",
   "title": "Dalla macelleria alla tavola",
   "text": "Braciamo è insieme braceria e macelleria: la carne si sceglie, si frolla e si porta in tavola cotta alla brace. Ti aspettiamo a Cerignola, in Via Mestre, da mercoledì a sabato sera.",
-  "facts": ["<b>Braceria</b> e <b>macelleria</b> insieme","Costate <b>frollate dry aged</b>","Aperti <b>mercoledì-sabato</b> la sera"]
+  "facts": [
+   "<b>Braceria</b> e <b>macelleria</b> insieme",
+   "Costate <b>frollate dry aged</b>",
+   "Aperti <b>mercoledì-sabato</b> la sera"
+  ]
  },
  "quiz": {
   "title": "Cosa ti va stasera?",
   "q1": "Cosa desideri?",
   "o1": [
-   ["La carne","Una costata","Selezione di costate frollate dry aged."],
-   ["Qualcosa da dividere","Gli spiedini","Spiedini alla brace per tutta la tavola."],
-   ["Qualcosa di fresco","Tartare e carpaccio","Tartare, carpaccio e verdure alla griglia."]
+   [
+    "La carne",
+    "Una costata",
+    "Selezione di costate frollate dry aged."
+   ],
+   [
+    "Qualcosa da dividere",
+    "Gli spiedini",
+    "Spiedini alla brace per tutta la tavola."
+   ],
+   [
+    "Qualcosa di fresco",
+    "Tartare e carpaccio",
+    "Tartare, carpaccio e verdure alla griglia."
+   ]
   ],
   "q2": "Con chi sei?",
   "o2": [
-   ["In coppia","Una tartare da dividere e una costata alla brace."],
-   ["Con amici","Spiedini al centro e una bella tavolata."],
-   ["In famiglia","Scegli il taglio direttamente dalla macelleria."]
+   [
+    "In coppia",
+    "Una tartare da dividere e una costata alla brace."
+   ],
+   [
+    "Con amici",
+    "Spiedini al centro e una bella tavolata."
+   ],
+   [
+    "In famiglia",
+    "Scegli il taglio direttamente dalla macelleria."
+   ]
   ]
  },
  "gal_eyebrow": "Dalla nostra brace",
  "gal_title": "Piatti e locale",
- "cats": [["piatti","Piatti"],["locale","Il locale"]],
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "locale",
+   "Il locale"
+  ]
+ ],
  "gallery": [
-  ["bistecca.jpg","La bistecca","piatti","Bistecca alla brace tagliata"],
-  ["spiedini.jpg","Gli spiedini","piatti","Spiedini alla brace"],
-  ["tartare.jpg","La tartare","piatti","Tartare servita nel piatto"],
-  ["carpaccio.jpg","Il carpaccio","piatti","Carpaccio con rucola e frutta secca"],
-  ["verdure.jpg","Verdure grigliate","piatti","Verdure alla griglia"],
-  ["burger.jpg","L'hamburger","piatti","Hamburger con patate"],
-  ["facciata.jpg","L'ingresso","locale","L'ingresso di Braciamo la sera"]
+  [
+   "bistecca.jpg",
+   "La bistecca",
+   "piatti",
+   "Bistecca alla brace tagliata"
+  ],
+  [
+   "spiedini.jpg",
+   "Gli spiedini",
+   "piatti",
+   "Spiedini alla brace"
+  ],
+  [
+   "tartare.jpg",
+   "La tartare",
+   "piatti",
+   "Tartare servita nel piatto"
+  ],
+  [
+   "carpaccio.jpg",
+   "Il carpaccio",
+   "piatti",
+   "Carpaccio con rucola e frutta secca"
+  ],
+  [
+   "verdure.jpg",
+   "Verdure grigliate",
+   "piatti",
+   "Verdure alla griglia"
+  ],
+  [
+   "burger.jpg",
+   "L'hamburger",
+   "piatti",
+   "Hamburger con patate"
+  ],
+  [
+   "facciata.jpg",
+   "L'ingresso",
+   "locale",
+   "L'ingresso di Braciamo la sera"
+  ]
  ],
  "gal_dummy": 0,
  "reviews": [],
@@ -66,8 +189,24 @@
  "menu_btn": "Apri il menù",
  "visit_title": "In Via Mestre, a Cerignola",
  "visit_img": "facciata.jpg",
- "info": ["<b>Via Mestre 16</b>, 71042 Cerignola (FG)","<b>Tel. 345 355 2532</b> · Braceria 0885 602930","braciamo@libero.it","Mercoledì-sabato, la sera · si accettano prenotazioni"],
- "links": [["Indicazioni","https://www.google.com/maps/dir/?api=1&destination=Braciamo+Via+Mestre+16+Cerignola"],["Sito attuale","https://braciamo.webnode.it/"]],
+ "info": [
+  "<b>Via Mestre 16</b>, 71042 Cerignola (FG)",
+  "<b>Tel. 345 355 2532</b> · Braceria 0885 602930",
+  "braciamo@libero.it",
+  "Mercoledì-sabato, la sera · si accettano prenotazioni"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Braciamo+Via+Mestre+16+Cerignola"
+  ],
+  [
+   "Sito attuale",
+   "https://braciamo.webnode.it/"
+  ]
+ ],
  "tel_href": "393453552532",
- "copy_number": "345 355 2532"
+ "copy_number": "345 355 2532",
+ "settore": "ristorante",
+ "precedente": true
 }
