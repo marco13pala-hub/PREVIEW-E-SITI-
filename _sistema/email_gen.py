@@ -5,7 +5,7 @@ import hashlib, html, json, os, re, sys
 QUI = os.path.dirname(os.path.abspath(__file__))
 VARIANTI = ("A", "B", "C", "D")
 OBBLIGATORI = ("azienda", "email", "citta", "settore", "slug", "dettaglio")
-# cosa valorizzare per settore (testo della variante B)
+# settori ammessi
 VALORE = {"ristorante": "la cucina, l'atmosfera e l'identità del locale",
           "pizzeria": "le pizze, il locale e la sua identità",
           "agriturismo": "la tavola, il luogo e la vostra storia",
@@ -45,28 +45,28 @@ def assegna_variante(rec, contatti):
     return min(VARIANTI, key=lambda v: (uso[v], tot[v], caso(v)))
 
 def _corpo(v, r, url):
-    n = r["azienda"]
+    n = r["azienda"]; det = r["dettaglio"].strip().rstrip(".")  # con l'articolo davanti
     if v == "A":
         return ("%s, ho preparato il vostro sito web" % n, ["Buongiorno,",
             "ho scoperto %s e ho deciso di fare qualcosa di diverso dal solito." % n,
-            "Ho realizzato un'anteprima di come potrebbe apparire il vostro sito web, progettata appositamente per la vostra attività.",
+            "Ho notato %s, e ho realizzato un'anteprima di come potrebbe apparire il vostro sito web." % det,
             "Non si tratta di un esempio generico: potete vedere direttamente il risultato che ho preparato per voi.",
             "Ecco il link:", url, "Mi farebbe piacere sapere cosa ne pensate.", "Un saluto,"])
     if v == "B":
         return ("%s: guardate cosa ho realizzato" % n, ["Buongiorno,",
             "ho preparato una sorpresa per %s." % n,
-            "Ho realizzato una prima versione del vostro sito web, cercando di valorizzare %s." % VALORE[settore(r["settore"])],
+            "Ho realizzato una prima versione del vostro sito web, cercando di valorizzare %s." % det,
             "Potete visualizzarla direttamente qui:", url,
             "L'ho preparata appositamente per voi e mi piacerebbe sapere se vi piace il risultato.", "A presto,"])
     if v == "C":
         return ("Posso mostrarvi il sito che ho preparato per voi?", ["Buongiorno,", "sono Marco di WEBORA.",
             "Ho preparato un'anteprima di un possibile nuovo sito web per %s." % n,
             "È già pronta e potete esplorarla direttamente da qui:", url,
-            "Ho cercato di creare qualcosa che rispecchiasse la vostra attività, anziché inviarvi una proposta generica.",
+            "Ho cercato di raccontare %s, anziché inviarvi una proposta generica." % det,
             "Cosa ne pensate?"])
     return ("Un'idea digitale per %s" % n, ["Buongiorno,",
         "guardando %s ho avuto un'idea che ho deciso di sviluppare concretamente." % n,
-        "Ho creato una prima anteprima del vostro sito web, prendendo come riferimento %s." % r["dettaglio"].strip().rstrip("."),
+        "Ho creato una prima anteprima del vostro sito web, prendendo come riferimento %s." % det,
         "Potete vederla qui:", url, "Mi piacerebbe sapere se questa direzione vi convince.", "Un saluto,"])
 
 def genera(rec, contatti=(), cfg=None):
@@ -90,7 +90,7 @@ def genera(rec, contatti=(), cfg=None):
     testo.append("\n".join(cfg["firma"])); ht.append("<p>%s</p>" % "<br>".join(cfg["firma"]))
     body = "\n\n".join(testo) + "\n\n\n\n" + "\n".join(piede)
     hb = "".join(ht) + "<p><br></p><p>%s</p>" % "<br>".join(html.escape(x, quote=False) for x in piede)
-    out = {"to": [rec["email"].strip()], "subject": oggetto, "body": body, "htmlBody": hb, "variante": v, "link": url}
+    out = {"to": [rec["email"].strip()], "subject": oggetto, "body": body, "htmlBody": hb, "variante": v, "testo": cfg.get("versione_testi", 1), "link": url}
     controlla(out, rec, cfg)
     return out
 

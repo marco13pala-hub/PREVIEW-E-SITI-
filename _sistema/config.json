@@ -16,5 +16,6 @@
   "campione_minimo_per_variante": 100,
   "foto_minime": 5,
   "foto_max_kb": 400,
-  "richiedi_base_giuridica": false
+  "richiedi_base_giuridica": false,
+  "versione_testi": 2
 }

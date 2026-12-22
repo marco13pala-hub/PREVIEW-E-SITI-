@@ -10,7 +10,7 @@ class Email(unittest.TestCase):
         for v in "ABCD":
             m = eg.genera(rec(variante=v)); self.assertEqual(m["variante"], v)
             self.assertIn("/trattoria-prova/", m["body"]); self.assertIn('href="%s"' % m["link"], m["htmlBody"]); self.assertNotIn("€", m["body"])
-        self.assertIn("la pasta fatta in casa", eg.genera(rec(variante="D"))["body"])
+            self.assertIn("la pasta fatta in casa", m["body"])
     def test_blocca_errori(self):
         for k in ({"azienda": ""}, {"dettaglio": None}, {"slug": ""}, {"email": "a@b.it, c@d.it"}, {"email": "noreply@x.it"}, {"settore": "carrozzeria"}, {"azienda": "[Nome attività]"},
                   {"variante": "D", "dettaglio": "lo sconto del locale"}, {"variante": "D", "dettaglio": "https://altro.it/x"}):
