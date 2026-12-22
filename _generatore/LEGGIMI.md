@@ -16,6 +16,8 @@ Campi già esistenti: name, short, slug, wa (39 e cifre), tel_href, copy_number,
 
 Foto: metti solo i jpg. Le versioni leggere WebP (480, 800, 1200 px), il colore di sfondo e i nuovi tentativi se una foto non carica li aggiunge da solo `_sistema/foto.py`.
 
+Telefono: menù a tendina, testata fissa e fascia che scorre li aggiunge da solo `_sistema/mobile.py`. `nav` deve contenere solo sezioni presenti nella pagina: il controllo le prova una per una.
+
 Regole
 - Solo dati e foto veri dell'attività. Mai inventare recensioni, orari, prezzi, servizi. Mai foto da archivio.
 - Nelle anteprime nuove ogni foto compare una volta sola: con ripetizioni la pubblicazione si ferma.

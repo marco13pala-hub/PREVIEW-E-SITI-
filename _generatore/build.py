@@ -147,7 +147,8 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
     out='<!doctype html>\n<html lang="it"><head><meta charset="utf-8"><script>document.documentElement.className+=" js";setTimeout(function(){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("in")})},3500)</script><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">%s<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"><noscript><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet"></noscript><style>%s%s</style></head>\n%s%s%s</script>%s\n</body></html>'%(testa,fam,fam,root,css_,body,script,js2,traccia)
     import sys as _s;_s.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','_sistema'))
     from foto import ottimizza
-    return ottimizza(out,SPECDIR)
+    from mobile import ritocca
+    return ritocca(ottimizza(out,SPECDIR))
 if __name__=='__main__':
     SPECDIR=os.path.dirname(os.path.abspath(sys.argv[1]));S=json.load(open(sys.argv[1]));o=build(S)
     d=os.path.dirname(os.path.abspath(sys.argv[1]));open(d+'/index.html','w',encoding='utf8').write(o);print('ok',len(o))

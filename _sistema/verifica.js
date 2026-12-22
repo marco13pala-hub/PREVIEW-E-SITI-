@@ -13,9 +13,15 @@ for(const [w,h] of [[360,740],[390,844],[820,1180],[1280,800]]){const p=await(aw
  if(r.h1!==1)err.push('titoli h1: '+r.h1);if(!r.descr||!r.titolo)err.push('titolo o descrizione mancanti');if(!r.demo)err.push('manca il codice anteprima');
  if(!r.cta.some(x=>x.includes('wa.me/393751007718')))err.push('manca il contatto WEBORA');if(r.vuoti)err.push('link vuoti');
  // interazioni: interruttore, quiz, galleria
- await p.click('#seg button[data-f=b]');if(await p.getAttribute('#seg','data-on')!=='b')err.push(w+'px interruttore fermo');
- await p.click('#qa .opts button');await p.click('#qa .opts button');if(!await p.$('#qa .res'))err.push(w+'px quiz senza risultato');
- await p.click('.tile:not(.hide)');if(!await p.$('.lb'))err.push(w+'px la foto non si apre');else await p.keyboard.press('Escape');
+ const clic=async q=>{await p.evaluate(q=>document.querySelector(q).scrollIntoView({block:'center',behavior:'instant'}),q);await p.waitForTimeout(600);await p.click(q,{timeout:10000})};await clic('#seg button[data-f=b]');if(await p.getAttribute('#seg','data-on')!=='b')err.push(w+'px interruttore fermo');
+ await clic('#qa .opts button');await clic('#qa .opts button');if(!await p.$('#qa .res'))err.push(w+'px quiz senza risultato');
+ await clic('.tile:not(.hide)');if(!await p.$('.lb'))err.push(w+'px la foto non si apre');else await p.keyboard.press('Escape');
+ // telefono: testata che segue, menù a tendina che porta alla sezione, fascia che scorre
+ await p.evaluate(()=>scrollTo(0,1500));await p.waitForTimeout(700);const y=await p.evaluate(()=>Math.round(document.querySelector('header').getBoundingClientRect().top));if(y!==0)err.push(w+'px la testata non segue lo scorrimento ('+y+')');
+ const mx=()=>p.evaluate(()=>new DOMMatrix(getComputedStyle(document.querySelector('.mq .t')).transform).e);const x1=await mx();await p.waitForTimeout(500);if(await mx()===x1)err.push(w+'px la fascia è ferma');
+ if(w<=820){const n=await p.$$eval('header .nav ul a',l=>l.length);for(let i=0;i<n;i++){await p.click('.mb');await p.waitForTimeout(300);const a=(await p.$$('header .nav ul a'))[i],id=(await a.getAttribute('href')).slice(1);if(!await a.isVisible()){err.push(w+'px menù chiuso');break}await a.click();
+  let d=999;for(let k=0;k<30&&Math.abs(d)>12;k++){await p.waitForTimeout(150);d=await p.evaluate(id=>{const e=document.getElementById(id);if(!e)return 9999;const f=Math.ceil(scrollY+innerHeight)>=document.documentElement.scrollHeight-2;return f?0:Math.round(e.getBoundingClientRect().top-document.querySelector('header').getBoundingClientRect().bottom)},id)}
+  if(Math.abs(d)>12)err.push(w+'px il menù non arriva a '+id+' ('+d+')');if(await p.evaluate(()=>document.querySelector('header').classList.contains('menu')))err.push(w+'px il menù resta aperto')}}
  if(shot&&(w===390||w===1280)){await p.evaluate(()=>scrollTo(0,0));await p.waitForTimeout(500);await p.screenshot({path:shot+'_'+w+'.png',fullPage:true})}
  await p.context().close()}
 await b.close();if(srv)srv.close();console.log(JSON.stringify([...new Set(err)]));process.exit(err.length?1:0)})().catch(e=>{console.log(JSON.stringify(['controllo non riuscito: '+e.message]));process.exit(1)});
