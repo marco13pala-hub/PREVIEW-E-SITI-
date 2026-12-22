@@ -1,0 +1,155 @@
+<title>EMAIL CLIENTI WEBORA</title>
+<meta name="claude:search" content="Pannello commerciale di WEBORA: imbuto dalle aziende analizzate ai clienti, andamento degli invii, confronto delle quattro varianti di email e CRM con stati, note, ricavi, filtri e storico di ogni attività.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#f5f4fb;--card:#fff;--fg:#1c1650;--muted:#6a668c;--line:#e2dff2;--acc:#4430e6;--accfg:#fff;--ok:#117a4b;--okbg:#dcf3e7;--warn:#8a5a00;--warnbg:#fbeecb;--bad:#b0243a;--badbg:#fbe0e4;--info:#3a2bc4;--infobg:#e8e5ff;--offbg:#ecebf1}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#100d26;--card:#191538;--fg:#ecebff;--muted:#a5a1cc;--line:#2e2960;--acc:#9c90ff;--accfg:#100d26;--ok:#6fe0a8;--okbg:#123a2a;--warn:#ffd373;--warnbg:#41310a;--bad:#ff98a6;--badbg:#47141f;--info:#c3bcff;--infobg:#2a2368;--offbg:#27244a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#100d26;--card:#191538;--fg:#ecebff;--muted:#a5a1cc;--line:#2e2960;--acc:#9c90ff;--accfg:#100d26;--ok:#6fe0a8;--okbg:#123a2a;--warn:#ffd373;--warnbg:#41310a;--bad:#ff98a6;--badbg:#47141f;--info:#c3bcff;--infobg:#2a2368;--offbg:#27244a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 Figtree,system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding-block:24px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1{font:700 28px/1.15 Sora,system-ui,sans-serif;margin:0}h2{font:600 19px/1.25 Sora,system-ui,sans-serif;margin:0 0 4px}
+header{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;align-items:end}
+.sub{color:var(--muted);font-size:14px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 14px;min-height:44px}
+button.p{background:var(--acc);border-color:var(--acc);color:var(--accfg);font-weight:600}
+input,select,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:9px 12px;min-height:44px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.avv{margin:14px 0 0;padding:11px 14px;border-radius:8px;background:var(--warnbg);color:var(--warn)}
+nav{display:flex;gap:4px;margin:20px 0 22px;border-bottom:1px solid var(--line)}
+nav button{border:0;border-bottom:3px solid transparent;border-radius:0;background:none;color:var(--muted);font-weight:600;padding:8px 12px}
+nav button[aria-selected=true]{color:var(--fg);border-color:var(--acc)}
+section.blk{margin:0 0 34px}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 24px;margin-bottom:34px}
+.kpi b{display:block;font:700 30px/1.1 Sora,system-ui,sans-serif}.kpi span{color:var(--muted);font-size:14px}
+.fun{display:grid;grid-template-columns:minmax(120px,190px) minmax(0,1fr) 48px;gap:8px 12px;align-items:center;margin-top:12px}
+.fun i{display:block;height:20px;background:var(--acc);border-radius:0 4px 4px 0;}.fun b{text-align:right;font-variant-numeric:tabular-nums}.fun em{font-style:normal;color:var(--muted);font-size:14px}
+.gra{position:relative;margin-top:12px}.gra svg{display:block;width:100%;height:190px}.tip{position:absolute;pointer-events:none;background:var(--fg);color:var(--bg);font-size:13px;padding:5px 9px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-115%)}
+.scorri{overflow-x:auto;margin-top:10px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap}th:first-child,td:first-child{text-align:left}th{color:var(--muted);font-weight:500;font-size:14px}
+.filtri{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px}@media(max-width:640px){.filtri{grid-template-columns:1fr 1fr}.filtri>:first-child{grid-column:1/-1}}
+.lista{display:flex;flex-direction:column;gap:6px;margin-top:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px}
+summary{list-style:none;cursor:pointer;padding:11px 14px;display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}summary::-webkit-details-marker{display:none}
+.chi{flex:1 1 230px}.chi b{display:block;overflow-wrap:anywhere}
+.pill{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:var(--offbg);color:var(--muted)}
+.pill.ok{background:var(--okbg);color:var(--ok)}.pill.warn{background:var(--warnbg);color:var(--warn)}.pill.bad{background:var(--badbg);color:var(--bad)}.pill.info{background:var(--infobg);color:var(--info)}
+.dentro{border-top:1px solid var(--line);padding:14px;display:grid;gap:18px}
+dl{margin:0;display:grid;grid-template-columns:minmax(90px,150px) 1fr;gap:4px 12px}dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}a{color:var(--acc)}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}.form label{display:grid;gap:4px;font-size:14px;color:var(--muted)}.form label input,.form label select,.form label textarea{font-size:16px;color:var(--fg)}.form .l{grid-column:1/-1}.az{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+ol.st{margin:4px 0 0;padding-left:20px}ol.st li{padding:2px 0}
+</style>
+<main>
+<header><div><h1>EMAIL WEBORA</h1><div class="sub" id="fresco">Carico il registro…</div></div><button id="agg" hidden>Aggiorna da Gmail</button></header>
+<div class="avv" id="blocco" hidden></div><div class="avv" id="avviso" hidden></div>
+<nav role="tablist"><button role="tab" data-v="pan">Panoramica</button><button role="tab" data-v="crm">Contatti</button><button role="tab" data-v="fare">Da fare</button></nav>
+<div id="pan">
+ <p class="sub" id="attesa"></p>
+ <div class="kpi" id="kpi"></div>
+ <section class="blk"><h2>Dove si fermano i contatti</h2><div class="sub" id="funnota"></div><div class="fun" id="fun"></div></section>
+ <section class="blk"><h2>Email inviate per giorno</h2><div class="sub">Ultimi 30 giorni</div><div class="gra" id="gra"></div></section>
+ <section class="blk"><h2>Le quattro email a confronto</h2><div class="sub" id="varnota"></div><div class="scorri"><table id="var"></table></div></section>
+ <section class="blk"><h2>Settori</h2><div class="scorri"><table id="set"></table></div></section>
+</div>
+<div id="crm" hidden>
+ <div class="filtri"><input id="cerca" type="search" placeholder="Cerca attività, città, email, note" aria-label="Cerca"><select id="fstato" aria-label="Stato"></select><select id="fsett" aria-label="Settore"></select></div>
+ <p class="sub" id="conta"></p><div class="lista" id="lista"></div><button id="altri" hidden>Mostra altri</button>
+</div>
+<div id="fare" hidden><p class="sub">Risposte da gestire, interessati e trattative aperte.</p><div class="lista" id="lfare"></div></div>
+<p class="sub">"Consegnata" vuol dire che dopo due giorni non è tornato alcun errore: Gmail non conferma altro. Le aperture non sono misurate. Le visite si contano solo con il servizio visite attivo.</p>
+</main>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const norm=a=>{const m=String(a||'').toLowerCase().match(/[^<\s"',]+@[^>\s"',]+/);if(!m)return'';const[l,d]=m[0].split('@');return(d==='gmail.com'?l.replace(/\./g,''):l)+'@'+d};
+const io=norm('weborastore.team@gmail.com');
+const STATI=['Nuova azienda','Da analizzare','Analizzata','Demo in generazione','Demo pronta','Contatto autorizzato','Email inviata','Email consegnata','Demo visitata','Interessato','Risposta ricevuta','Trattativa aperta','Cliente acquisito','Non interessato','Da ricontattare','Non contattare'];
+const COL={'Interessato':'ok','Trattativa aperta':'ok','Cliente acquisito':'ok','Demo visitata':'info','Risposta ricevuta':'warn','Da ricontattare':'warn','Non interessato':'bad','Non contattare':'bad','Email inviata':'info','Email consegnata':'info','Contatto autorizzato':'info'};
+let base=[],meta={},inv=null,live={sent:new Map(),inc:[],at:null},stato='attesa',db=null,mcp=null,busy=false,gmailErr='',vista='pan',quanti=40,aperti=new Set(),bozze=new Map(),esiti=new Map();
+const oggi=()=>new Date().toLocaleDateString('sv-SE');
+const gg=d=>{if(!d)return null;const x=new Date(String(d).slice(0,10)+'T00:00:00'),o=new Date(oggi()+'T00:00:00');return isNaN(x)?null:Math.round((o-x)/864e5)};
+const it=d=>{if(!d)return'';const x=new Date(String(d).length===10?d+'T00:00:00':d);return isNaN(x)?String(d):x.toLocaleDateString('it-IT',{day:'numeric',month:'short'})};
+const giorno=d=>{const x=new Date(d);return isNaN(x)?'':x.toLocaleDateString('sv-SE')};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const pc=(a,b)=>b?(100*a/b).toLocaleString('it-IT',{maximumFractionDigits:1})+'%':'–';
+const euro=n=>n.toLocaleString('it-IT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+const MANUALI=['Interessato','Trattativa aperta','Cliente acquisito','Non interessato','Da ricontattare','Non contattare','Contatto autorizzato'];
+function unisci(){
+ const m=new Map();base.forEach(c=>m.set(norm(c.email),{...c}));const byT=new Map();
+ live.sent.forEach((s,k)=>{let c=m.get(k);if(!c){c={email:s.email,azienda:s.email,nuovo:true};m.set(k,c)}if(!c.data_invio){c.data_invio=giorno(s.data);if(!c.consegna||c.consegna==='bozza')c.consegna='inviata'}c.thread=c.thread||s.thread;c.oggetto=c.oggetto||s.oggetto});
+ m.forEach(c=>{if(c.thread)byT.set(c.thread,c)});
+ live.inc.forEach(x=>{const dm=/mailer-daemon|postmaster/i.test(x.from),c=byT.get(x.thread)||(dm?null:m.get(norm(x.from)));if(!c)return;
+  if(dm){if(/delay|ritard/i.test(x.testo)){if(c.consegna==='inviata')c.consegna='ritardo'}else if(c.consegna!=='spam')c.consegna='rimbalzata'}
+  else if(!c.risposta){c.risposta='da_valutare';c.data_risposta=giorno(x.data);c.testo_risposta=x.testo}});
+ return[...m.values()].map(c=>{let s=c.stato||'';
+  if(!MANUALI.includes(s)){if(['rimbalzata','spam','scartata'].includes(c.consegna))s='Non contattare';else if(c.risposta)s=c.risposta==='positiva'?'Interessato':c.risposta==='negativa'?'Non interessato':'Risposta ricevuta';else if(c.visite>0)s='Demo visitata';else if(c.data_invio)s=c.consegna==='inviata'&&gg(c.data_invio)>=2?'Email consegnata':'Email inviata';else s=s||(c.link_anteprima?'Demo pronta':'Analizzata')}
+  c.st=s;c.resp=c.consegna==='rimbalzata'||c.consegna==='spam';return c})}
+function panoramica(T){
+ const pronto=stato==='ok';[...$('pan').children].forEach(x=>{if(x.id!=='attesa')x.hidden=!pronto});$('attesa').hidden=pronto;$('attesa').textContent=stato==='no'?'I numeri compaiono quando il registro è leggibile.':'Carico i numeri…';if(!pronto)return;
+ const I=T.filter(c=>c.data_invio),ok=I.filter(c=>!c.resp),mis=ok.filter(c=>typeof c.visite==='number'),vis=mis.filter(c=>c.visite>0),R=ok.filter(c=>c.risposta),P=ok.filter(c=>['Interessato','Trattativa aperta','Cliente acquisito'].includes(c.st)),K=T.filter(c=>c.st==='Cliente acquisito'),ric=K.reduce((s,c)=>s+(+c.valore||0),0),demo=T.filter(c=>c.link_anteprima);
+ $('kpi').textContent='';[[T.length,'aziende analizzate'],[demo.length,'anteprime pronte'],[I.length,'email inviate'],[pc(ok.length,I.length),'non respinte'],[pc(vis.length,mis.length),mis.length?'anteprime visitate':'visite: non ancora misurate'],[pc(R.length,ok.length),'risposte'],[K.length,'clienti'],[euro(ric),'ricavi']].forEach(([b,s])=>{const d=el('div');d.append(el('b','',b),el('span','',s));$('kpi').append(d)});
+ const F=[['Aziende analizzate',T.length],['Email inviate',I.length],['Non respinte',ok.length],['Anteprima visitata',mis.length?vis.length:null],['Risposta',R.length],['Interessati',P.length],['Clienti',K.length]];
+ $('fun').textContent='';F.forEach(([n,v])=>{const b=el('div');if(v==null)b.append(el('em','','non misurata: servizio visite da attivare'));else{const i=el('i');i.style.width=(T.length?100*v/T.length:0)+'%';b.append(i)}$('fun').append(el('span','',n),b,el('b','',v==null?'–':v))});
+ $('funnota').textContent=I.length&&!R.length?'Finora nessuna risposta su '+ok.length+' email non respinte.':'';
+ const g=[],per={};I.forEach(c=>per[c.data_invio]=(per[c.data_invio]||0)+1);for(let i=29;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=d.toLocaleDateString('sv-SE');g.push([k,per[k]||0])}grafico(g);
+ const V={A:'A · Curiosità',B:'B · Risultato concreto',C:'C · Diretta',D:'D · Personalizzazione',storica:'Testi precedenti'};let minimo=1e9;
+ tab('var',['Variante','Inviate','Non respinte','Visitate','Tasso visite','Risposte','Positive'],Object.keys(V).map(k=>{const s=I.filter(c=>(c.variante||'storica')===k),o=s.filter(c=>!c.resp),m=o.filter(c=>typeof c.visite==='number'),v=m.filter(c=>c.visite>0).length;if(k!=='storica')minimo=Math.min(minimo,m.length);return[V[k],s.length,o.length,m.length?v:'–',pc(v,m.length),o.filter(c=>c.risposta).length,o.filter(c=>c.risposta==='positiva').length]}));
+ $('varnota').textContent=minimo<100?'Nessun vincitore per ora: servono almeno 100 email misurate per variante (la meno usata ne ha '+minimo+').':'Campione minimo raggiunto: la differenza va confermata dal calcolo dell\'agente.';
+ const S={};T.forEach(c=>{const k=c.settore||'altro';(S[k]=S[k]||[]).push(c)});tab('set',['Settore','Aziende','Inviate','Risposte','Clienti'],Object.entries(S).sort((a,b)=>b[1].length-a[1].length).map(([k,l])=>[k,l.length,l.filter(c=>c.data_invio).length,l.filter(c=>c.risposta).length,l.filter(c=>c.st==='Cliente acquisito').length]))}
+function tab(id,h,r){const t=$(id);t.textContent='';const a=el('tr');h.forEach(x=>a.append(el('th','',x)));t.append(a);r.forEach(l=>{const q=el('tr');l.forEach(x=>q.append(el('td','',x)));t.append(q)})}
+let ultimo=[];
+function grafico(g){ultimo=g;const G=$('gra'),W=G.clientWidth;if(!W)return;G.textContent='';const H=190,b=24,l=30,mx=Math.max(5,...g.map(x=>x[1])),top=Math.ceil(mx/5)*5,ns='http://www.w3.org/2000/svg',s=document.createElementNS(ns,'svg');s.setAttribute('viewBox','0 0 '+W+' '+H);s.setAttribute('role','img');s.setAttribute('aria-label','Email inviate per giorno negli ultimi 30 giorni');
+ const mk=(t,a,x)=>{const e=document.createElementNS(ns,t);for(const k in a)e.setAttribute(k,a[k]);if(x!=null)e.textContent=x;s.append(e);return e},y=v=>8+(H-b-8)*(1-v/top),p=(W-l)/g.length,w=Math.min(24,Math.max(3,p-2));
+ [0,top/2,top].forEach(v=>{mk('line',{x1:l,x2:W,y1:y(v),y2:y(v),stroke:'var(--line)'});if(Number.isInteger(v))mk('text',{x:l-6,y:y(v)+4,'text-anchor':'end','font-size':13,fill:'var(--muted)'},v)});
+ const tip=el('div','tip');tip.hidden=true;g.forEach(([d,n],i)=>{const x=l+p*i+(p-w)/2;if(n){const h=y(0)-y(n),r=Math.min(4,h,w/2);mk('path',{d:`M${x} ${y(0)}v${-(h-r)}q0 ${-r} ${r} ${-r}h${w-2*r}q${r} 0 ${r} ${r}v${h-r}z`,fill:'var(--acc)'})}if(i%7===1)mk('text',{x:i===29?W:x+w/2,y:H-5,'text-anchor':i===29?'end':'middle','font-size':13,fill:'var(--muted)'},it(d));
+  const z=mk('rect',{x:l+p*i,y:0,width:p,height:H-b,fill:'transparent'});const on=()=>{tip.textContent=it(d)+': '+n+(n===1?' email':' email');tip.style.left=Math.min(W-60,Math.max(60,x+w/2))+'px';tip.style.top=Math.max(34,y(n))+'px';tip.hidden=false};z.addEventListener('pointerenter',on);z.addEventListener('pointerdown',on);z.addEventListener('pointerleave',()=>tip.hidden=true)});G.append(s,tip)}
+new ResizeObserver(()=>grafico(ultimo)).observe($('gra'));
+function scheda(c){
+ const d=el('details'),s=el('summary'),chi=el('div','chi');chi.append(el('b','',c.azienda),el('span','sub',[c.settore,c.citta,c.data_invio?'inviata '+it(c.data_invio):''].filter(x=>x&&x!=='-').join(' · ')));
+ s.append(chi,el('span','pill '+(COL[c.st]||''),c.st));if(c.variante&&c.variante!=='storica')s.append(el('span','pill','Email '+c.variante));if(c.visite>0)s.append(el('span','pill info',c.visite+(c.visite===1?' visita':' visite')));d.append(s);
+ const riempi=()=>{if(d.children.length>1)return;const q=el('div','dentro'),dl=el('dl');
+  const r=(k,v,h)=>{if(v==null||v==='')return;const x=el('dd');if(h&&/^https:\/\//.test(h)){const a=el('a','',v);a.href=h;a.target='_blank';a.rel='noopener';x.append(a)}else x.textContent=v;dl.append(el('dt','',k),x)};
+  r('Codice',c.id);r('Email',c.email);r('Telefono',c.telefono);r('Anteprima',c.link_anteprima&&'apri il sito',c.link_anteprima);r('Visite',typeof c.visite==='number'?c.visite:c.link_anteprima?'non misurate':'');r('Oggetto',c.oggetto);r('Variante',c.variante==='storica'?'testi precedenti':c.variante);r('Creata il',it(c.data_creazione));r('Inviata il',it(c.data_invio));r('Follow-up',it(c.followup));r('Risposta del',it(c.data_risposta));r('Cosa ha scritto',c.testo_risposta);r('Cosa sappiamo',c.osservazione);r('Nota agente',c.nota);r('Fonte',c.fonte&&'apri la scheda',c.fonte);if(c.thread)r('Conversazione','apri in Gmail','https://mail.google.com/mail/?authuser=weborastore.team@gmail.com#all/'+encodeURIComponent(c.thread));q.append(dl);
+  const st=(Array.isArray(c.storico)?c.storico:[]);if(st.length){const b=el('div'),o=el('ol','st');b.append(el('b','','Storico'));st.forEach(x=>o.append(el('li','',[it(x.data),x.evento,x.nota].filter(Boolean).join(' · '))));b.append(o);q.append(b)}
+  if(db&&!c.nuovo){const f=el('form','form'),v=bozze.get(c.email)||{stato:c.st,note_marco:c.note_marco||'',valore:c.valore??'',base_giuridica:c.base_giuridica||''};
+   const campo=(k,t,e,cl)=>{const l=el('label',cl,t);e.id='f-'+k+'-'+(c.id||c.email);e.value=v[k];e.oninput=()=>{v[k]=e.value;bozze.set(c.email,v)};l.append(e);f.append(l)};
+   const se=el('select');STATI.forEach(x=>{const o=el('option','',x);o.value=x;se.append(o)});campo('stato','Stato',se);const n=el('input');n.type='number';n.min=0;n.step=1;campo('valore','Valore del progetto in euro',n);
+   const bg=el('input');bg.placeholder='Chi ha dato il consenso, quando e dove';campo('base_giuridica','Consenso o altra base verificata',bg,'l');campo('note_marco','Le tue note',el('textarea'),'l');
+   const a=el('div','az l'),bt=el('button','p','Salva'),e=el('span','sub',esiti.get(c.email)||'');e.setAttribute('role','status');a.append(bt,e);f.append(a);
+   f.onsubmit=async ev=>{ev.preventDefault();bt.disabled=true;e.textContent='Salvo…';const agg={note_marco:v.note_marco.trim(),valore:v.valore===''?null:+v.valore,base_giuridica:v.base_giuridica.trim()};
+    const cur=base.find(x=>x.email===c.email)||{};if(v.stato!==c.st){if(c.escluso&&v.stato!=='Non contattare'){e.textContent='Contatto escluso in modo permanente: lo stato non si può cambiare.';bt.disabled=false;return}agg.stato=v.stato;agg.storico=[...(cur.storico||[]),{data:oggi(),evento:v.stato,nota:'cambiato da Marco'}];if(['Non contattare','Non interessato'].includes(v.stato))agg.escluso=true}
+    try{esiti.set(c.email,'Salvato');await db.doc('contatti/'+cur.__id).update(agg);bozze.delete(c.email);e.textContent='Salvato'}catch(x){esiti.delete(c.email);e.textContent='Non salvato: riprova. I dati scritti sono ancora qui.'}bt.disabled=false};q.append(f)}
+  d.append(q)};
+ if(aperti.has(c.email)){riempi();d.open=true}d.ontoggle=()=>{if(d.open){aperti.add(c.email);riempi()}else aperti.delete(c.email)};return d}
+const vuoto=t=>el('p','sub',t);
+function render(){
+ const T=unisci();panoramica(T);
+ const opz=(s,l,t)=>{const v=s.value;s.textContent='';const o=el('option','',t);o.value='';s.append(o);l.forEach(([x,n])=>{const o=el('option','',x+' ('+n+')');o.value=x;s.append(o)});s.value=l.some(x=>x[0]===v)?v:''};
+ const n=(k,l)=>l.map(x=>[x,T.filter(c=>c[k]===x).length]).filter(x=>x[1]);opz($('fstato'),n('st',STATI),'Tutti gli stati');opz($('fsett'),n('settore',[...new Set(T.map(c=>c.settore).filter(Boolean))].sort()),'Tutti i settori');lista(T);
+ const F=T.filter(c=>['Risposta ricevuta','Interessato','Trattativa aperta','Da ricontattare'].includes(c.st));if(!$('lfare').contains(document.activeElement)){$('lfare').textContent='';if(F.length)F.forEach(c=>$('lfare').append(scheda(c)));else $('lfare').append(vuoto('Niente da gestire: le nuove risposte compaiono qui.'))}
+ const ora=x=>new Date(x).toLocaleString('it-IT',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'});
+ $('fresco').textContent=['Oggi: '+T.filter(c=>gg(c.data_invio)===0).length+' email inviate',meta.aggiornato?'registro aggiornato '+ora(meta.aggiornato):'',live.at?'Gmail letto '+ora(live.at):'Gmail non ancora letto'].filter(Boolean).join(' · ');
+ const a=[meta.avviso_google,stato==='no'?'Registro non disponibile in questa vista: apri la pagina da claude.ai con il tuo account.':'',gmailErr].filter(Boolean).join(' ');$('avviso').textContent=a;$('avviso').hidden=!a;
+ const b=inv&&inv.attivi===false;$('blocco').hidden=!b;if(b)$('blocco').textContent='Invii automatici fermi. '+(inv.motivo||'')}
+function lista(T){if($('lista').contains(document.activeElement)&&document.activeElement.matches('input,textarea,select'))return;
+ const q=$('cerca').value.trim().toLowerCase(),L=T.filter(c=>(!$('fstato').value||c.st===$('fstato').value)&&(!$('fsett').value||c.settore===$('fsett').value)&&(!q||[c.azienda,c.citta,c.email,c.settore,c.note_marco,c.nota,c.id].join(' ').toLowerCase().includes(q))).sort((a,b)=>String(b.data_invio||b.data||'').localeCompare(String(a.data_invio||a.data||''))||String(a.azienda).localeCompare(String(b.azienda)));
+ $('conta').textContent=L.length+' contatti';$('lista').textContent='';if(!L.length)$('lista').append(vuoto(stato==='attesa'?'Carico i contatti…':'Nessun contatto con questi filtri.'));L.slice(0,quanti).forEach(c=>$('lista').append(scheda(c)));$('altri').hidden=L.length<=quanti}
+['cerca','fstato','fsett'].forEach(i=>$(i).addEventListener('input',()=>{quanti=40;lista(unisci())}));$('altri').onclick=()=>{quanti+=40;lista(unisci())};
+function vai(v){vista=v;['pan','crm','fare'].forEach(x=>$(x).hidden=x!==v);document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-selected',b.dataset.v===v));if(v==='pan')grafico(ultimo)}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>vai(b.dataset.v));vai('pan');
+async function pagine(tool,input,key){let out=[],t;for(let i=0;i<12;i++){const r=await mcp.callTool('Gmail',tool,t?{...input,pageToken:t}:input,{cache:false});let p=r.payload;if(typeof p==='string')p=JSON.parse(p);out=out.concat((p&&p[key])||[]);t=p&&p.nextPageToken;if(!t)break}return out}
+async function gmail(){if(!mcp||busy)return;busy=true;$('agg').disabled=true;$('agg').textContent='Leggo Gmail…';
+ try{const[th,inc]=await Promise.all([pagine('search_threads',{query:'label:"WEBORA Outreach"',pageSize:50},'threads'),pagine('search_threads',{query:'in:anywhere -from:me newer_than:90d',pageSize:50},'threads')]);const sent=new Map();
+  th.forEach(t=>(t.messages||[]).forEach(m=>{if(norm(m.sender)!==io||(m.labelIds||[]).includes('DRAFT'))return;const e=(m.toRecipients||[])[0],k=norm(e);if(!k||k===io)return;const o=sent.get(k);if(!o||m.date<o.data)sent.set(k,{email:e,data:m.date,thread:t.id,oggetto:m.subject||''})}));
+  const mail=[];inc.forEach(t=>(t.messages||[]).forEach(m=>{if(norm(m.sender)!==io)mail.push({thread:t.id,from:m.sender||'',data:m.date,testo:[m.subject,m.snippet].filter(Boolean).join(' · ').slice(0,300)})}));live={sent,inc:mail,at:Date.now()};gmailErr=''}
+ catch(e){const c=e&&e.code;gmailErr=c==='needs_reauth'?'Ricollega Gmail nelle impostazioni di Claude, poi premi Aggiorna.':c==='server_not_connected'?'Collega Gmail nelle impostazioni di Claude per la lettura in diretta.':c==='approval_required'||c==='not_in_manifest'?'Lettura di Gmail non autorizzata: consenti l\'accesso dai permessi della pagina.':'Non riesco a leggere Gmail adesso: vedi i dati del registro. Premi Aggiorna per riprovare.'}
+ busy=false;$('agg').disabled=false;$('agg').textContent='Aggiorna da Gmail';render()}
+$('agg').onclick=gmail;render();
+(async()=>{const use=n=>window.claude?.use?window.claude.use(n):Promise.resolve(null);
+ use('db').then(x=>{db=x;if(!db){stato='no';render();return}
+  db.collection('contatti').limit(1000).onSnapshot(s=>{base=s.docs.map(d=>({...d.data(),__id:d.id}));stato='ok';render()},()=>{stato='no';render()});
+  db.doc('meta/stato').onSnapshot(s=>{meta=s.exists?{...s.data()}:{};render()},()=>{});db.doc('meta/invii').onSnapshot(s=>{inv=s.exists?{...s.data()}:null;render()},()=>{})});
+ mcp=await use('mcp');if(mcp){$('agg').hidden=false;gmail();setInterval(()=>{if(!document.hidden&&!gmailErr)gmail()},180000)}})();
+})();
+</script>

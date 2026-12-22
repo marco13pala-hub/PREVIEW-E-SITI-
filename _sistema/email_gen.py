@@ -14,7 +14,7 @@ VALORE = {"ristorante": "la cucina, l'atmosfera e l'identità del locale",
           "estetica": "i trattamenti, l'ambiente e il vostro stile",
           "immobiliare": "il servizio, la zona e la vostra esperienza"}
 ALIAS = {"centro estetico": "estetica", "parrucchieri": "parrucchiere", "agenzia immobiliare": "immobiliare",
-         "b&b": "bnb", "trattoria": "ristorante", "osteria": "ristorante", "immobiliari": "immobiliare"}
+         "b&b": "bnb", "trattoria": "ristorante", "osteria": "ristorante", "immobiliari": "immobiliare", "ristoranti": "ristorante", "b&b e case vacanza": "bnb", "centri estetici": "estetica"}
 VIETATE = r"€|\beuro\b|\bprezz|\bsconto|\bofferta|\bpromozion|\burgent|ultim[ai] (?:possibilit|giorn)|solo oggi|\bgarantit|\bpacchett|\bpreventiv|come d'accordo|come promesso|ci siamo sentiti"
 
 class EmailNonValida(ValueError):
