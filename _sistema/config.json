@@ -4,13 +4,17 @@
   "whatsapp_webora": "393751007718",
   "email_webora": "weborastore.team@gmail.com",
   "endpoint_statistiche": "",
-  "invii_attivi": false,
-  "motivo_blocco": "Manca una base giuridica verificata per le email promozionali a freddo (art. 130 Codice privacy). Si scrive solo ai contatti con base_giuridica compilata.",
+  "invii_attivi": true,
+  "motivo_blocco": "Invii fermati da Marco.",
   "nota_google": true,
   "riga_opposizione": true,
-  "firma": ["Marco", "WEBORA"],
+  "firma": [
+    "Marco",
+    "WEBORA"
+  ],
   "piede": "WEBORA - P.IVA 15001770963",
   "campione_minimo_per_variante": 100,
   "foto_minime": 5,
-  "foto_max_kb": 400
+  "foto_max_kb": 400,
+  "richiedi_base_giuridica": false
 }

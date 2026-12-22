@@ -6,14 +6,14 @@ Questo repo è pubblico: qui solo codice e anteprime. Contatti, note, statistich
 |---|---|---|
 | Costruzione anteprima | `_generatore/build.py` | attivo |
 | Controllo e pubblicazione | `_sistema/pubblica.py`, `verifica.js` | attivo su GitHub Pages |
-| Email A/B/C/D e controlli | `_sistema/email_gen.py` | pronto, invii bloccati |
+| Email A/B/C/D e controlli | `_sistema/email_gen.py` | attivo |
 | Record unici, stati, doppioni, numeri | `_sistema/crm.py` | attivo |
 | Visite, clic, modulo richieste | `_sistema/worker/` | pronto e provato in locale, da attivare su Cloudflare |
 | Prove automatiche | `python3 _sistema/test/test_sistema.py` | attive |
 
 ## Regola degli invii
-Una prima email parte solo se `puo_partire()` di `email_gen.py` non restituisce motivi. Servono insieme: `invii_attivi: true` in `config.json`, `base_giuridica` compilata sul contatto (chi ha dato il consenso, quando, dove), contatto non escluso, mai scritto prima, anteprima verificata, nessun doppione.
-`invii_attivi` lo cambia solo Marco. L'agente non lo tocca mai e non compila `base_giuridica` di sua iniziativa: un indirizzo trovato online non è un consenso.
+Il 22/12/2026 Marco, informato del rischio normativo, ha deciso di riattivare gli invii a freddo: `invii_attivi: true` e `richiedi_base_giuridica: false`. Restano obbligatori: contatto non escluso, mai contattato prima, anteprima verificata, nessun doppione (`puo_partire()` in `email_gen.py`).
+`base_giuridica` si compila solo se il consenso esiste davvero. I due interruttori li cambia solo Marco. Chi chiede di non essere contattato è escluso per sempre.
 
 ## Test A/B/C/D
 La variante è assegnata in modo bilanciato dentro ogni settore. La misura principale è: anteprime visitate su email consegnate. Nessun vincitore sotto 100 email misurate per variante; per distinguere il 5% dal 10% ne servono circa 434 per variante. "Consegnata" vuol dire nessun rimbalzo: Gmail non dà altra conferma. Le aperture non si misurano.

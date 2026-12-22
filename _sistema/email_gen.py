@@ -114,7 +114,7 @@ def puo_partire(rec, contatti=(), cfg=None):
     """Ultimo cancello prima dell'invio. Restituisce la lista dei motivi di blocco (vuota = può partire)."""
     cfg = cfg or config(); no = []
     if not cfg["invii_attivi"]: no.append("invii bloccati: " + cfg["motivo_blocco"])
-    if not str(rec.get("base_giuridica") or "").strip(): no.append("base giuridica non registrata per questo contatto")
+    if cfg.get("richiedi_base_giuridica", True) and not str(rec.get("base_giuridica") or "").strip(): no.append("base giuridica non registrata per questo contatto")
     if rec.get("escluso") or rec.get("stato") in ("Non contattare", "Non interessato"): no.append("contatto escluso")
     if rec.get("data_invio"): no.append("già contattato il " + rec["data_invio"])
     if rec.get("demo_verificata") is not True: no.append("anteprima non verificata online")

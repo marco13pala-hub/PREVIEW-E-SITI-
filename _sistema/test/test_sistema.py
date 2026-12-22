@@ -24,7 +24,7 @@ class Email(unittest.TestCase):
             for i in range(40): r = rec(email="a%d@%s.it" % (i, s), settore=s); r["variante"] = eg.assegna_variante(r, cc); cc.append(r)
         for s in ("ristorante", "bnb"): self.assertEqual({v: sum(c["variante"] == v and c["settore"] == s for c in cc) for v in "ABCD"}, dict.fromkeys("ABCD", 10))
     def test_cancello(self):
-        si = {**CFG, "invii_attivi": True}; ok = rec(base_giuridica="ha chiesto l'anteprima dal sito il 20/12", demo_verificata=True)
+        si = {**CFG, "invii_attivi": True, "richiedi_base_giuridica": True}; self.assertEqual(eg.puo_partire(rec(demo_verificata=True), [], {**si, "richiedi_base_giuridica": False}), []); ok = rec(base_giuridica="ha chiesto l'anteprima dal sito il 20/12", demo_verificata=True)
         self.assertEqual(eg.puo_partire(ok, [], si), []); self.assertTrue(eg.puo_partire(ok, [], {**CFG, "invii_attivi": False}))
         for k in ({"base_giuridica": ""}, {"escluso": True}, {"data_invio": "2026-12-01"}, {"demo_verificata": False}): self.assertTrue(eg.puo_partire({**ok, **k}, [], si), k)
         self.assertTrue(eg.puo_partire(ok, [{"email": "PROVA@example.com"}], si))
