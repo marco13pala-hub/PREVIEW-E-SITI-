@@ -1,0 +1,211 @@
+{
+ "slug": "al-chilometro-zero-angera",
+ "settore": "agriturismo",
+ "stile": "vetrina",
+ "name": "Agriturismo Al chilometro zero",
+ "short": "Al chilometro zero",
+ "wa": "393387943704",
+ "tel_href": "393387943704",
+ "copy_number": "338 794 3704",
+ "fonts": [
+  "Caudex",
+  "Hind"
+ ],
+ "colors": {
+  "bg": "#fbf4e4",
+  "ink": "#1f2a2b",
+  "mute": "#5f6a66",
+  "line": "#e7dcc2",
+  "c": "#2f5d50",
+  "c2": "#417565",
+  "a": "#b14a1e",
+  "navy": "#1f3430",
+  "sun": "#f2c879"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Angera (VA)",
+  "Solo su prenotazione",
+  "Gestione familiare"
+ ],
+ "eyebrow": "Angera · Lago Maggiore",
+ "h1": "Dalla nostra fattoria alla vostra tavola",
+ "lead": "Un piccolo agriturismo di famiglia ad Angera: Lucia cucina ogni giorno quello che arriva dalla fattoria di Vittorio.",
+ "marquee": [
+  "Dalla fattoria",
+  "Cucina di stagione",
+  "Lucia e Vittorio",
+  "Angera",
+  "Su prenotazione"
+ ],
+ "toggle": {
+  "eyebrow": "Come funziona",
+  "title": "Dal campo o dalla cucina?",
+  "a": {
+   "tab": "In cucina",
+   "img": "a.jpg",
+   "text": "Niente carta fissa: il menù cambia di giorno in giorno e si decide insieme, secondo i gusti e le esigenze di chi viene.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "In fattoria",
+   "img": "b.jpg",
+   "text": "Frutta e ortaggi coltivati senza fertilizzanti chimici e fitofarmaci, e la carne dell’azienda agricola di Vittorio.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Lucia e Vittorio brindano",
+  "eyebrow": "Lucia e Vittorio",
+  "title": "Una seconda vita, in cucina",
+  "text": "Lucia ha lasciato scrivania e scartoffie per fare di un hobby il suo lavoro. Nel 2016, con le materie prime della piccola azienda agricola del marito Vittorio, è cominciata l’avventura di Al chilometro zero.",
+  "facts": [
+   "Dal <b>2016</b>",
+   "Menù <b>su misura</b>",
+   "Nel verde, con l’asinello <b>Vanessa</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Che tavola vi prepariamo?",
+  "q1": "Cosa desiderate?",
+  "o1": [
+   [
+    "Un pranzo",
+    "Un pranzo nel verde",
+    "Si decide il menù insieme, con almeno un giorno di anticipo."
+   ],
+   [
+    "Una cena",
+    "Una cena tranquilla",
+    "Cucina semplice, genuina e di stagione."
+   ],
+   [
+    "Un aperitivo",
+    "Un aperitivo della fattoria",
+    "Preparato con quello che arriva dai campi."
+   ]
+  ],
+  "q2": "In quanti siete?",
+  "o2": [
+   [
+    "In due",
+    "Lucia e Vittorio vi accolgono come a casa."
+   ],
+   [
+    "Con amici",
+    "Scrivete prima per il gruppo."
+   ],
+   [
+    "In famiglia",
+    "Dite pure le esigenze alimentari di tutti."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla cucina di Lucia",
+ "gal_title": "Quello che arriva in tavola",
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "dolci",
+   "Dolci"
+  ],
+  [
+   "casa",
+   "La casa"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Torta salata con asparagi",
+   "piatti",
+   "Torta salata con asparagi"
+  ],
+  [
+   "g2.jpg",
+   "Pasta fresca",
+   "piatti",
+   "Pasta fresca in padella"
+  ],
+  [
+   "g4.jpg",
+   "Zucchine ripiene",
+   "piatti",
+   "Zucchine ripiene gratinate"
+  ],
+  [
+   "g3.jpg",
+   "Torta di mele",
+   "dolci",
+   "Torta di mele con zucchero a velo"
+  ],
+  [
+   "g6.jpg",
+   "Torta con foglie di limone",
+   "dolci",
+   "Torta decorata con fiori e foglie"
+  ],
+  [
+   "g5.jpg",
+   "La tavola",
+   "casa",
+   "Tavola apparecchiata vicino alla finestra"
+  ]
+ ],
+ "reviews": [
+  [
+   "Una piacevole scoperta! Piatti preparati con passione e prodotti a km0 dal loro agriturismo. Il valore aggiunto sono però proprio Lucia e Vittorio, che ti accolgono con cordialità e simpatia a casa loro.",
+   "Emiliano L. · dal sito dell’agriturismo, dicembre 2023"
+  ],
+  [
+   "Accogliente come stare in famiglia, cibo ottimo.",
+   "Giovanni F. · dal sito dell’agriturismo, gennaio 2024"
+  ],
+  [
+   "Il profumo del cibo genuino e i proprietari che ti accolgono nella loro casa. Esperienza consigliatissima.",
+   "Maria Angela P. · dal sito dell’agriturismo, ottobre 2023"
+  ]
+ ],
+ "rev_lead": "Le parole degli ospiti, riprese dal sito dell’agriturismo.",
+ "visit_title": "Ad Angera, in via Veneto",
+ "info": [
+  "<b>Via Veneto 27</b>, Angera (VA)",
+  "<b>Telefono e WhatsApp 338 794 3704</b>",
+  "Aperti tutti i giorni su prenotazione, con almeno un giorno di anticipo"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Al+chilometro+zero+Via+Veneto+27+Angera"
+  ]
+ ],
+ "hero": "hero.jpg",
+ "visit_img": "visit.jpg",
+ "logo_img": null,
+ "menu_url": null
+}

@@ -1,0 +1,195 @@
+{
+ "slug": "le-risare-turriaco",
+ "settore": "agriturismo",
+ "stile": "classico",
+ "name": "Agriturismo Le Risare",
+ "short": "Le Risare",
+ "wa": "393474916127",
+ "tel_href": "393474916127",
+ "copy_number": "347 491 6127",
+ "fonts": [
+  "Alike Angular",
+  "Cabin"
+ ],
+ "colors": {
+  "bg": "#fbf3e0",
+  "ink": "#2b1712",
+  "mute": "#705a4e",
+  "line": "#ead9ba",
+  "c": "#a3231c",
+  "c2": "#bd3a32",
+  "a": "#a3231c",
+  "navy": "#2d1613",
+  "sun": "#f3cf86"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Turriaco (GO)",
+  "Azienda vitivinicola dal 1919",
+  "Chiosco estivo"
+ ],
+ "eyebrow": "Turriaco · Gorizia",
+ "h1": "Vini e salumi di casa Cecchini, dal 1919",
+ "lead": "Grigliate, salumi e vini di produzione propria nell’azienda agricola di Michele, con il chiosco estivo A la Vintula de Lorenzo.",
+ "marquee": [
+  "Dal 1919",
+  "Vini propri",
+  "Salumi di casa",
+  "Grigliate",
+  "A la Vintula"
+ ],
+ "toggle": {
+  "eyebrow": "A la Vintula de Lorenzo",
+  "title": "Griglia o cantina?",
+  "a": {
+   "tab": "La griglia",
+   "img": "a.jpg",
+   "text": "Al chiosco estivo si mangiano grigliate e salumi di produzione propria, con vino di casa e birra agricola.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "La cantina",
+   "img": "b.jpg",
+   "text": "Vini e salumi dell’azienda si possono anche comprare e portare a casa.",
+   "btn": "Chiama per la vendita"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Michele e Lorenzo tra i salumi",
+  "eyebrow": "La famiglia",
+  "title": "Più di cento anni di vigna",
+  "text": "L’azienda agricola vitivinicola Cecchini Michele esiste dal 1919 e nel 2019 ha festeggiato il centenario. Oggi ci trovate Michele e Lorenzo, tra vigne, cantina e chiosco.",
+  "facts": [
+   "Dal <b>1919</b>",
+   "Salumi <b>propri</b>",
+   "<b>Birra</b> agricola"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa vi portate a tavola?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una grigliata",
+    "La griglia della Vintula",
+    "Carne alla griglia e contorno, all’aperto."
+   ],
+   [
+    "Un tagliere",
+    "I salumi di casa",
+    "Di produzione propria, con un bicchiere di vino."
+   ],
+   [
+    "Una bottiglia",
+    "I vini dell’azienda",
+    "Anche da portare a casa."
+   ]
+  ],
+  "q2": "Con chi vieni?",
+  "o2": [
+   [
+    "In due",
+    "Un tavolo sotto la tettoia."
+   ],
+   [
+    "Con amici",
+    "È gradita la prenotazione."
+   ],
+   [
+    "In famiglia",
+    "Sabato e domenica anche a pranzo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "In azienda",
+ "gal_title": "Vigna, cantina e chiosco",
+ "cats": [
+  [
+   "tavola",
+   "Tavola"
+  ],
+  [
+   "azienda",
+   "Azienda"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Il panino",
+   "tavola",
+   "Panino con salumi alla griglia"
+  ],
+  [
+   "g2.jpg",
+   "Il banco",
+   "tavola",
+   "Il banco del chiosco con le botti"
+  ],
+  [
+   "g3.jpg",
+   "L’uva",
+   "azienda",
+   "Grappoli d’uva in vigna"
+  ],
+  [
+   "g4.jpg",
+   "Una volta",
+   "azienda",
+   "Foto d’epoca della casa"
+  ],
+  [
+   "g5.jpg",
+   "In compagnia",
+   "tavola",
+   "Ospiti al chiosco la sera"
+  ],
+  [
+   "g6.jpg",
+   "La vendemmia",
+   "azienda",
+   "La squadra tra i filari"
+  ]
+ ],
+ "visit_title": "A Turriaco, in via Marconi",
+ "info": [
+  "<b>Via Marconi 41</b>, 34070 Turriaco (GO)",
+  "<b>Michele 347 491 6127</b> · Lorenzo 380 636 3608",
+  "Chiosco: venerdì 18:00-21:30 · sabato e domenica 12:00-14:00 e 18:00-21:30",
+  "Vendita vini e salumi: lun, mar, mer, ven 16:30-20:00 · sab e dom 9:30-14:00 e 16:30-20:00"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Agriturismo+Le+Risare+Via+Marconi+41+Turriaco"
+  ]
+ ],
+ "hero": "hero.jpg",
+ "visit_img": "visit.jpg",
+ "logo_img": null,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null
+}

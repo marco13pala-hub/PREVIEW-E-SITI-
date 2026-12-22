@@ -1,0 +1,182 @@
+{
+ "slug": "forno-in-frasca-san-salvatore-monferrato",
+ "settore": "pizzeria",
+ "stile": "vetrina",
+ "name": "Forno in Frasca",
+ "short": "Forno in Frasca",
+ "wa": "393534741953",
+ "tel_href": "390131237957",
+ "copy_number": "0131 237957",
+ "fonts": [
+  "Rokkitt",
+  "Karla"
+ ],
+ "colors": {
+  "bg": "#fdf6ee",
+  "ink": "#231a16",
+  "mute": "#6d5d54",
+  "line": "#ecdccb",
+  "c": "#c8421a",
+  "c2": "#de5a2c",
+  "a": "#b5400f",
+  "navy": "#231c1a",
+  "sun": "#ffb35c"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "San Salvatore Monferrato (AL)",
+  "Forno a legna",
+  "Dehor panoramico"
+ ],
+ "eyebrow": "San Salvatore Monferrato · Alessandria",
+ "h1": "La passione napoletana nel cuore del Monferrato",
+ "lead": "Pizza contemporanea napoletana con il cornicione alto e soffice, cotta nel forno a legna e servita con vista sulle colline.",
+ "marquee": [
+  "Forno a legna",
+  "Cornicione alto",
+  "Pizza napoletana",
+  "Monferrato",
+  "Dehor panoramico"
+ ],
+ "toggle": {
+  "eyebrow": "Dal forno",
+  "title": "Classica o gourmet?",
+  "a": {
+   "tab": "Le classiche",
+   "img": "a.jpg",
+   "text": "Impasto alla napoletana, ingredienti selezionati e gesti tramandati da generazioni, con le radici ad Agerola.",
+   "btn": "Prenota una pizza"
+  },
+  "b": {
+   "tab": "Le gourmet",
+   "img": "b.jpg",
+   "text": "Nel menù ci sono anche pizze gourmet e speciali, panuozzi, burger e un angolo vegano.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Il team di Forno in Frasca",
+  "eyebrow": "Le radici",
+  "title": "Da Agerola alle colline",
+  "text": "Con Luciano Sorbillo la vera essenza della pizza napoletana arriva nel Monferrato. Nato come pizzeria d'asporto, oggi il locale è un posto dove fermarsi, con una sala in legno e un dehor panoramico.",
+  "facts": [
+   "<b>Forno a legna</b>",
+   "<b>Dehor</b> panoramico",
+   "<b>Pizza party</b> ed eventi"
+  ]
+ },
+ "quiz": {
+  "title": "Che pizza sei stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza classica",
+    "La tradizione",
+    "Cornicione alto, soffice e leggermente croccante."
+   ],
+   [
+    "Qualcosa di speciale",
+    "Le gourmet",
+    "Pizze gourmet e speciali da scoprire in menù."
+   ],
+   [
+    "Non la pizza",
+    "Panuozzi e burger",
+    "Ci sono anche panuozzi, Frasca burger e secondi."
+   ]
+  ],
+  "q2": "Con chi vieni?",
+  "o2": [
+   [
+    "In due",
+    "Il dehor sulle colline è il posto giusto."
+   ],
+   [
+    "Con amici",
+    "Scrivi prima per avere il tavolo."
+   ],
+   [
+    "Per una festa",
+    "Si organizzano pizza party nel dehor."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal forno e dalla sala",
+ "gal_title": "Le nostre pizze",
+ "cats": [
+  [
+   "pizza",
+   "Pizze"
+  ],
+  [
+   "sala",
+   "La sala"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Appena sfornata",
+   "pizza",
+   "Pizza con verdure appena sfornata"
+  ],
+  [
+   "g2.jpg",
+   "Mortadella e pistacchio",
+   "pizza",
+   "Pizza con mortadella, burrata e granella verde"
+  ],
+  [
+   "g3.jpg",
+   "Bianca con ricotta",
+   "pizza",
+   "Pizza bianca con ciuffi di ricotta"
+  ],
+  [
+   "g4.jpg",
+   "La sala in legno",
+   "sala",
+   "La sala con le travi in legno"
+  ]
+ ],
+ "visit_title": "A San Salvatore Monferrato",
+ "info": [
+  "<b>Via Frascarolo 18</b>, 15046 San Salvatore Monferrato (AL)",
+  "<b>Tel. 0131 237957</b> · Cell. 353 474 1953",
+  "Martedì-venerdì 18:00-22:00 · sabato e domenica 18:00-23:00 · lunedì chiuso"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Forno+in+Frasca+Via+Frascarolo+18+San+Salvatore+Monferrato"
+  ]
+ ],
+ "hero": "hero.jpg",
+ "visit_img": "visit.jpg",
+ "logo_img": null,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null
+}

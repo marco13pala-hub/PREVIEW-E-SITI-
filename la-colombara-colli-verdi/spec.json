@@ -1,0 +1,188 @@
+{
+ "slug": "la-colombara-colli-verdi",
+ "settore": "agriturismo",
+ "stile": "editoriale",
+ "name": "Agriturismo La Colombara",
+ "short": "La Colombara",
+ "wa": "393336584007",
+ "tel_href": "393336584007",
+ "copy_number": "333 658 4007",
+ "fonts": [
+  "Marcellus",
+  "Mulish"
+ ],
+ "colors": {
+  "bg": "#faf7ee",
+  "ink": "#26281f",
+  "mute": "#676a58",
+  "line": "#e3dfca",
+  "c": "#7a2740",
+  "c2": "#963a55",
+  "a": "#7a2740",
+  "navy": "#2b2a22",
+  "sun": "#eccb7d"
+ },
+ "nav": [
+  [
+   "locale",
+   "Tavola e camere"
+  ],
+  [
+   "storia",
+   "Il posto"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Canevino, Colli Verdi (PV)",
+  "Cucina dell’Oltrepò",
+  "Cinque camere"
+ ],
+ "eyebrow": "Canevino · Oltrepò Pavese",
+ "h1": "Tra i vigneti dell’Oltrepò, con tutta la vista",
+ "lead": "Un ristorante di cucina stagionale, cinque camere e una piscina panoramica, nel silenzio delle colline di Colli Verdi.",
+ "marquee": [
+  "Oltrepò Pavese",
+  "Cucina stagionale",
+  "Piscina panoramica",
+  "Vigneti",
+  "Cinque camere"
+ ],
+ "toggle": {
+  "eyebrow": "La Colombara",
+  "title": "A tavola o per la notte?",
+  "a": {
+   "tab": "Il ristorante",
+   "img": "a.jpg",
+   "text": "Piatti genuini, preparati con materie prime di produzione propria, carni e salumi di aziende vicine, seguendo la stagione.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Le camere",
+   "img": "b.jpg",
+   "text": "Cinque camere ampie, ognuna con bagno privato, e dai balconcini la vista sulle colline.",
+   "btn": "Chiedi disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La casa dell’agriturismo La Colombara",
+  "eyebrow": "Il posto",
+  "title": "Le colline cambiano, la vista resta",
+  "text": "Nel cuore delle colline oltrepadane, tra vigneti che cambiano colori e profumi con le stagioni. D’estate ci si rilassa nella piscina con vista panoramica.",
+  "facts": [
+   "<b>Cinque</b> camere",
+   "<b>Piscina</b> panoramica",
+   "Prodotti <b>nostri e vicini</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa cerchi in collina?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una cena",
+    "La cucina dell’Oltrepò",
+    "Piatti di stagione e specialità del territorio."
+   ],
+   [
+    "Un fine settimana",
+    "Una camera tra i vigneti",
+    "Cinque camere con bagno privato."
+   ],
+   [
+    "Una giornata lenta",
+    "Vista e tranquillità",
+    "Un pranzo la domenica, poi le colline."
+   ]
+  ],
+  "q2": "Con chi vieni?",
+  "o2": [
+   [
+    "In due",
+    "Chiedi una camera con balconcino."
+   ],
+   [
+    "Con amici",
+    "Scrivi prima per la tavolata."
+   ],
+   [
+    "In famiglia",
+    "C’è tanto verde intorno."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dentro e fuori",
+ "gal_title": "La tavola, le camere, le colline",
+ "cats": [
+  [
+   "tavola",
+   "Tavola"
+  ],
+  [
+   "fuori",
+   "Fuori"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "La sala",
+   "tavola",
+   "La sala con le travi e i tavoli apparecchiati"
+  ],
+  [
+   "g2.jpg",
+   "Dalla cucina",
+   "tavola",
+   "Un piatto servito nel tegame"
+  ],
+  [
+   "g3.jpg",
+   "In tavola",
+   "tavola",
+   "Un dolce con frutti rossi"
+  ],
+  [
+   "g4.jpg",
+   "La piscina",
+   "fuori",
+   "La piscina dell’agriturismo"
+  ],
+  [
+   "g5.jpg",
+   "Luce della sera",
+   "tavola",
+   "La sala al tramonto"
+  ]
+ ],
+ "visit_title": "A Canevino, nei Colli Verdi",
+ "info": [
+  "<b>Frazione Canova 1</b>, 27061 Canevino, Colli Verdi (PV)",
+  "<b>Tel. 333 658 4007</b>",
+  "Ristorante: venerdì 19:00-23:00 · sabato 12:00-14:00 e 19:00-23:00 · domenica 12:00-14:00"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Agriturismo+La+Colombara+Frazione+Canova+1+Canevino"
+  ]
+ ],
+ "hero": "hero.jpg",
+ "visit_img": "visit.jpg",
+ "logo_img": null,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null
+}

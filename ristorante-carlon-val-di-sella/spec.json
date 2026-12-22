@@ -1,0 +1,182 @@
+{
+ "slug": "ristorante-carlon-val-di-sella",
+ "settore": "ristorante",
+ "stile": "editoriale",
+ "name": "Ristorante Carlon",
+ "short": "Carlon",
+ "wa": "393468520755",
+ "tel_href": "390461761036",
+ "copy_number": "0461 761036",
+ "fonts": [
+  "Zilla Slab",
+  "Work Sans"
+ ],
+ "colors": {
+  "bg": "#f8f6ef",
+  "ink": "#22261f",
+  "mute": "#626a5b",
+  "line": "#dfe0d0",
+  "c": "#8e2f24",
+  "c2": "#a8443a",
+  "a": "#8e2f24",
+  "navy": "#23301f",
+  "sun": "#e9c884"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Val di Sella (TN)",
+  "Cucina trentina",
+  "Vicino ad Arte Sella"
+ ],
+ "eyebrow": "Val di Sella · Trentino",
+ "h1": "La cucina trentina, dove comincia Arte Sella",
+ "lead": "Canederli, carne salada, polenta e salumi trentini in fondo alla Val di Sella, tra prati, boschi e arte nella natura.",
+ "marquee": [
+  "Canederli",
+  "Carne salada",
+  "Polenta",
+  "Terre del Lagorai",
+  "Val di Sella"
+ ],
+ "toggle": {
+  "eyebrow": "In tavola",
+  "title": "Primo o secondo?",
+  "a": {
+   "tab": "I canederli",
+   "img": "a.jpg",
+   "text": "I primi della tradizione: i canederli e le zuppe preparate a regola d’arte.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "La griglia",
+   "img": "b.jpg",
+   "text": "La più richiesta: pollo cotto a bassa temperatura, lonza, carne salada, würstel e salsiccia.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Il giardino del ristorante in Val di Sella",
+  "eyebrow": "Il posto",
+  "title": "In fondo alla valle, tra arte e natura",
+  "text": "Il ristorante si trova dove inizia il percorso di Arte Sella. Davanti c’è una pista per ultraleggeri: nei fine settimana i piloti si fermano spesso qui a pranzo e ogni anno si ritrovano per il loro raduno.",
+  "facts": [
+   "A due passi da <b>Arte Sella</b>",
+   "Ricarica <b>e-bike</b>",
+   "Vini <b>Terre del Lagorai</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Che sosta ti va?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un piatto tipico",
+    "Canederli e polenta",
+    "I sapori trentini, con materie prime scelte."
+   ],
+   [
+    "Una merenda",
+    "Il tagliere misto",
+    "Speck, sopressa, polenta, formaggio fresco e Trentingrana."
+   ],
+   [
+    "Tanta carne",
+    "La grigliata",
+    "Un pezzo per tipo, con la polenta."
+   ]
+  ],
+  "q2": "Come arrivi?",
+  "o2": [
+   [
+    "In e-bike",
+    "Qui trovi il punto di ricarica."
+   ],
+   [
+    "Per Arte Sella",
+    "Prenota il tavolo prima o dopo la visita."
+   ],
+   [
+    "In famiglia",
+    "C’è spazio anche all’aperto."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla cucina",
+ "gal_title": "I nostri piatti",
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "tavola",
+   "La tavola"
+  ]
+ ],
+ "gallery": [
+  [
+   "g2.jpg",
+   "Carne salada",
+   "piatti",
+   "Carne salada con fagioli"
+  ],
+  [
+   "g1.jpg",
+   "Tagliere misto",
+   "piatti",
+   "Tagliere di salumi e formaggi"
+  ],
+  [
+   "g3.jpg",
+   "Piatto del boscaiolo",
+   "piatti",
+   "Rotolo di maiale con cavolo cappuccio"
+  ],
+  [
+   "g4.jpg",
+   "La tavola",
+   "tavola",
+   "Tavola apparecchiata del ristorante"
+  ]
+ ],
+ "visit_title": "In Val di Sella, a Sant’Antonio",
+ "info": [
+  "<b>Val di Sella 1</b>, località Sant’Antonio (TN)",
+  "<b>Tel. 0461 761036</b> · Cell. 346 852 0755",
+  "Aperto da maggio a settembre, tutti i giorni a pranzo"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+Carlon+Val+di+Sella"
+  ]
+ ],
+ "hero": "hero.jpg",
+ "visit_img": "visit.jpg",
+ "logo_img": null,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null
+}
