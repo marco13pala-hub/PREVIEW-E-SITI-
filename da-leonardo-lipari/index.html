@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><script>document.documentElement.className+=" js";setTimeout(function(){document.querySelectorAll(".rv").forEach(function(e){e.classList.add("in")})},3500)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Ristorante Da Leonardo, anteprima sito</title>
+<script>/*foto*/addEventListener('error',function(e){var i=e.target;if(!i||i.tagName!=='IMG'||!i.getAttribute('src'))return;var n=+(i.dataset.r||0);if(n>=5)return;i.dataset.r=n+1;setTimeout(function(){var s=i.dataset.o||(i.dataset.o=i.getAttribute('src')),q=i.dataset.q||(i.dataset.q=i.getAttribute('srcset')||'');i.removeAttribute('srcset');if(n%2&&q)i.setAttribute('srcset',q.replace(/\.webp/g,'.webp?r='+n));i.src=s+'?r='+n},400*Math.pow(2,n))},true)</script><link rel="preload" as="image" href="img/hero-1050.webp" imagesrcset="img/hero-480.webp 480w, img/hero-800.webp 800w, img/hero-1050.webp 1050w" imagesizes="100vw" fetchpriority="high"><title>Ristorante Da Leonardo, anteprima sito</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
@@ -217,7 +217,7 @@ footer{border-top:1px solid var(--line);padding:30px 20px 120px;text-align:cente
 
 <main id="top">
 <section class="hero" id="heroS">
-  <div class="hero-bg"><img src="img/hero.jpg" alt="Terrazza del ristorante con vista sul porto di Lipari"></div>
+  <div class="hero-bg"><img src="img/hero.jpg" alt="Terrazza del ristorante con vista sul porto di Lipari" style="background:#706f74" srcset="img/hero-480.webp 480w, img/hero-800.webp 800w, img/hero-1050.webp 1050w" sizes="100vw" width="1050" height="1400" decoding="async" fetchpriority="high"></div>
   <div class="wrap hero-in">
     <div class="logo-card" id="lc">
       <span class="da">Ristorante</span>
@@ -255,8 +255,8 @@ footer{border-top:1px solid var(--line);padding:30px 20px 120px;text-align:cente
     </div>
     <div class="floors">
       <div class="fimg">
-        <img id="fi-terrazza" src="img/terrazza.jpg" alt="La terrazza illuminata di sera">
-        <img id="fi-sala" class="off" src="img/sala.jpg" alt="La sala con la tavolata apparecchiata">
+        <img id="fi-terrazza" src="img/terrazza.jpg" alt="La terrazza illuminata di sera" style="background:#3b4453" srcset="img/terrazza-480.webp 480w, img/terrazza-750.webp 750w" sizes="(max-width:820px) 80vw, 560px" width="750" height="562" loading="lazy" decoding="async">
+        <img id="fi-sala" class="off" src="img/sala.jpg" alt="La sala con la tavolata apparecchiata" style="background:#8d9398" srcset="img/sala-480.webp 480w, img/sala-720.webp 720w" sizes="(max-width:820px) 80vw, 560px" width="720" height="960" loading="lazy" decoding="async">
       </div>
       <div class="ftxt" id="ft"></div>
     </div>
@@ -265,7 +265,7 @@ footer{border-top:1px solid var(--line);padding:30px 20px 120px;text-align:cente
 
 <section id="chef" style="background:var(--surface);border-block:1px solid var(--line)">
   <div class="wrap chef rv">
-    <div class="ph"><img loading="lazy" src="img/chef.jpg" alt="Un momento al ristorante"></div>
+    <div class="ph"><img loading="lazy" src="img/chef.jpg" alt="Un momento al ristorante" style="background:#978682" srcset="img/chef-480.webp 480w, img/chef-720.webp 720w" sizes="(max-width:820px) 80vw, 560px" width="720" height="724" decoding="async"></div>
     <div>
       <p class="eyebrow">Lo chef</p>
       <h2>Leonardo Merlino, nato a Lipari</h2>
@@ -301,11 +301,11 @@ footer{border-top:1px solid var(--line);padding:30px 20px 120px;text-align:cente
       <button aria-pressed="false" data-k="feste">Feste</button>
     </div>
     <div class="gal" id="gal">
-      <button class="tile" data-k="tavola"><img loading="lazy" src="img/antipasto.jpg" alt="Antipasto in coppette"><span>Antipasti</span></button>
-      <button class="tile" data-k="tavola"><img loading="lazy" src="img/pane.jpg" alt="Pane e prodotti da forno"><span>Pane e forno</span></button>
-      <button class="tile" data-k="tavola"><img loading="lazy" src="img/buffet.jpg" alt="Buffet con cesti di pane"><span>Il buffet</span></button>
-      <button class="tile" data-k="atmo"><img loading="lazy" src="img/aperitivo.jpg" alt="Angolo aperitivo con calici"><span>L'angolo aperitivo</span></button>
-      <button class="tile" data-k="feste"><img loading="lazy" src="img/festa.jpg" alt="Allestimento per una festa di compleanno"><span>Feste ed eventi</span></button>
+      <button class="tile" data-k="tavola"><img loading="lazy" src="img/antipasto.jpg" alt="Antipasto in coppette" style="background:#908175" srcset="img/antipasto-480.webp 480w, img/antipasto-750.webp 750w" sizes="(max-width:600px) 46vw, 380px" width="750" height="500" decoding="async"><span>Antipasti</span></button>
+      <button class="tile" data-k="tavola"><img loading="lazy" src="img/pane.jpg" alt="Pane e prodotti da forno" style="background:#988267" srcset="img/pane-480.webp 480w, img/pane-800.webp 800w, img/pane-1200.webp 1200w" sizes="(max-width:600px) 46vw, 380px" width="1400" height="1050" decoding="async"><span>Pane e forno</span></button>
+      <button class="tile" data-k="tavola"><img loading="lazy" src="img/buffet.jpg" alt="Buffet con cesti di pane" style="background:#a69d8c" srcset="img/buffet-480.webp 480w, img/buffet-750.webp 750w" sizes="(max-width:600px) 46vw, 380px" width="750" height="562" decoding="async"><span>Il buffet</span></button>
+      <button class="tile" data-k="atmo"><img loading="lazy" src="img/aperitivo.jpg" alt="Angolo aperitivo con calici" style="background:#c29674" srcset="img/aperitivo-480.webp 480w, img/aperitivo-750.webp 750w" sizes="(max-width:600px) 46vw, 380px" width="750" height="500" decoding="async"><span>L'angolo aperitivo</span></button>
+      <button class="tile" data-k="feste"><img loading="lazy" src="img/festa.jpg" alt="Allestimento per una festa di compleanno" style="background:#564f4f" srcset="img/festa-480.webp 480w, img/festa-750.webp 750w" sizes="(max-width:600px) 46vw, 380px" width="750" height="422" decoding="async"><span>Feste ed eventi</span></button>
     </div>
   </div>
 </section>
@@ -355,7 +355,7 @@ footer{border-top:1px solid var(--line);padding:30px 20px 120px;text-align:cente
         <a class="btn s" target="_blank" rel="noopener" href="https://www.facebook.com/193098021161399">Facebook</a>
       </div>
     </div>
-    <div class="ph"><img loading="lazy" src="img/hero.jpg" alt="Vista dalla terrazza sul porto" style="object-position:center 30%"></div>
+    <div class="ph"><img loading="lazy" src="img/hero.jpg" alt="Vista dalla terrazza sul porto" style="background:#706f74;object-position:center 30%" srcset="img/hero-480.webp 480w, img/hero-800.webp 800w, img/hero-1050.webp 1050w" sizes="(max-width:820px) 80vw, 560px" width="1050" height="1400" decoding="async"></div>
   </div>
 </section>
 </main>
@@ -407,7 +407,7 @@ q1();
 var tiles=$$('.tile'),cur=0,lb=null;
 $$('#flt button').forEach(function(b){b.addEventListener('click',function(){$$('#flt button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});tiles.forEach(function(t){t.classList.toggle('hide',b.dataset.k!=='all'&&t.dataset.k!==b.dataset.k)})})});
 function vis(){return tiles.filter(function(t){return !t.classList.contains('hide')})}
-function show(i){var v=vis();cur=(i+v.length)%v.length;var t=v[cur];$('img',lb).src=t.querySelector('img').src;$('img',lb).alt=t.querySelector('img').alt;$('figcaption',lb).textContent=t.querySelector('span').textContent}
+function show(i){var v=vis();cur=(i+v.length)%v.length;var t=v[cur];$('img',lb).src=(t.querySelector('img').currentSrc||t.querySelector('img').src);$('img',lb).alt=t.querySelector('img').alt;$('figcaption',lb).textContent=t.querySelector('span').textContent}
 function open(t){lb=document.createElement('div');lb.className='lb';lb.innerHTML='<button class="x" aria-label="Chiudi">\u2715</button><button class="pv" aria-label="Precedente">\u2190</button><figure><img alt=""><figcaption></figcaption></figure><button class="nx" aria-label="Successiva">\u2192</button>';document.body.appendChild(lb);show(vis().indexOf(t));
   lb.addEventListener('click',function(e){if(e.target===lb||e.target.classList.contains('x'))close();else if(e.target.classList.contains('nx'))show(cur+1);else if(e.target.classList.contains('pv'))show(cur-1)});
   var sx=0;lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(e){var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)show(cur+(d<0?1:-1))})}

@@ -39,7 +39,14 @@ def controlla_spec(d, slug):
         if len(r) != 2 or not r[1].strip(): err.append("recensione senza fonte")
     return S, err, avv
 
-def scarica(url):
+def scarica(url, prove=4):
+    for i in range(prove):
+        try: return _scarica(url)
+        except Exception:
+            if i == prove - 1: raise
+            time.sleep(3 * (i + 1))
+
+def _scarica(url):
     q = urllib.request.Request(url + "?v=%d" % time.time(), headers={"User-Agent": "WEBORA-controllo", "Cache-Control": "no-cache"})
     with urllib.request.urlopen(q, timeout=20) as r: return r.status, r.read()
 
@@ -53,7 +60,7 @@ def controlla_online(slug, tentativi=10, attesa=20, tra=60):
         except Exception as e: motivo = str(e)
         if i < tentativi - 1: time.sleep(attesa)
     else: return False, motivo
-    for f in sorted(set(re.findall(r'src="(img/[^"]+)"', locale.decode()))):
+    for f in sorted(set(re.findall(r'(img/[^"\s,]+\.(?:jpe?g|png|webp|svg))', locale.decode()))):
         try:
             if scarica(url + f)[0] != 200: return False, "foto non raggiungibile: " + f
         except Exception as e: return False, "foto non raggiungibile: %s (%s)" % (f, e)

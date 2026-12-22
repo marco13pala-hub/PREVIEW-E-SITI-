@@ -14,6 +14,8 @@ Campi nuovi dello spec
 
 Campi già esistenti: name, short, slug, wa (39 e cifre), tel_href, copy_number, fonts [titoli, testo], colors {bg,ink,mute,line,c,c2,a,navy,sun}, nav, chips (3), logo_img e logo_h, eyebrow, h1, lead, marquee, toggle, about, quiz, gal_eyebrow, gal_title, gallery [[file, etichetta, categoria, descrizione]], cats, reviews [[testo, fonte]], rev_lead, menu_url, menu_sub, menu_btn, info, links, visit_title, visit_img, hero, xcss.
 
+Foto: metti solo i jpg. Le versioni leggere WebP (480, 800, 1200 px), il colore di sfondo e i nuovi tentativi se una foto non carica li aggiunge da solo `_sistema/foto.py`.
+
 Regole
 - Solo dati e foto veri dell'attività. Mai inventare recensioni, orari, prezzi, servizi. Mai foto da archivio.
 - Nelle anteprime nuove ogni foto compare una volta sola: con ripetizioni la pubblicazione si ferma.
