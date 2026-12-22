@@ -8,7 +8,7 @@
  * 3. Copia l'indirizzo che finisce con /exec e mandalo a Claude.
  */
 var LINK = 'https://marco13pala-hub.github.io/PREVIEW-E-SITI-/';
-var MASSIMO = 20;
+var MASSIMO = 30;
 
 function installa() {
   var p = PropertiesService.getScriptProperties(), casella = Session.getEffectiveUser().getEmail().toLowerCase();
