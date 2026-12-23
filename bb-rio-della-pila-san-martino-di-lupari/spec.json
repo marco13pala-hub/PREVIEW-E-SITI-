@@ -1,0 +1,186 @@
+{
+ "settore": "bnb",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "bb-rio-della-pila-san-martino-di-lupari",
+ "name": "B&B Rio della Pila",
+ "short": "Rio della Pila",
+ "wa": "393515315383",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f8f6f0",
+  "ink": "#232a22",
+  "mute": "#69705f",
+  "line": "#e4e1d3",
+  "c": "#4f6b3a",
+  "c2": "#6a8a50",
+  "a": "#a2693f",
+  "navy": "#233127",
+  "sun": "#e8d7ae"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il B&B"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "San Martino di Lupari (PD)",
+  "Tre camere nuove",
+  "Navetta dalla stazione"
+ ],
+ "logo_img": null,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "Rio della Pila",
+ "logo_sub": "San Martino di Lupari · Padova",
+ "eyebrow": "San Martino di Lupari · Veneto",
+ "h1": "Nella tranquilla campagna veneta",
+ "lead": "Una villa veneta immersa in un verde parco, con tre camere curate dotate di ogni comfort moderno e navetta su richiesta dalla stazione adiacente.",
+ "marquee": [
+  "Campagna veneta",
+  "Parco",
+  "Tre camere",
+  "Wi-Fi gratuito",
+  "San Martino di Lupari"
+ ],
+ "toggle": {
+  "eyebrow": "Il B&B",
+  "title": "Le camere o la villa?",
+  "a": {
+   "tab": "Le camere",
+   "img": "a.jpg",
+   "text": "Tre camere nuove e curate, con ogni comfort moderno: Camera Benedetta, Camera Martina e Camera Camilla.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "La villa",
+   "img": "b.jpg",
+   "text": "Una tranquilla villa veneta circondata da un verde parco, nella campagna di San Martino di Lupari.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Dettaglio della villa",
+  "eyebrow": "Il B&B",
+  "title": "Un dolce B&B nel verde",
+  "text": "Grazie alla stazione ferroviaria adiacente e alla posizione centrale, puoi goderti una villa veneta tranquilla e raggiungere facilmente i principali luoghi della regione. A richiesta c'è il servizio navetta dalla stazione Trenitalia di San Martino di Lupari.",
+  "facts": [
+   "<b>3 camere</b>: Benedetta, Martina, Camilla",
+   "<b>Wi-Fi</b> gratuito e parcheggio",
+   "<b>Navetta</b> dalla stazione su richiesta"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Come arrivi?",
+  "o1": [
+   [
+    "In treno",
+    "Navetta dalla stazione",
+    "Su richiesta, dalla stazione Trenitalia adiacente."
+   ],
+   [
+    "In auto",
+    "Parcheggio",
+    "Il B&B offre il parcheggio."
+   ],
+   [
+    "Per un soggiorno tranquillo",
+    "Campagna veneta",
+    "Una villa circondata da un verde parco."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Comfort",
+    "Riscaldamento, aria condizionata e TV."
+   ],
+   [
+    "Internet",
+    "Wi-Fi gratuito."
+   ],
+   [
+    "Camere",
+    "Tre camere nuove e curate con ogni comfort moderno."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il B&B",
+ "gal_title": "Camere e giardino",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ],
+  [
+   "esterni",
+   "La villa"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Camera",
+   "camere",
+   "Camera con scrivania e armadio a giorno"
+  ],
+  [
+   "g02.jpg",
+   "Travi a vista",
+   "camere",
+   "Camera con soffitto in travi di legno"
+  ],
+  [
+   "g03.jpg",
+   "L'ingresso",
+   "esterni",
+   "Ingresso con vetrata"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A San Martino di Lupari",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>B&B Rio della Pila</b>, Via Ippolito Nievo 16, 35018 San Martino di Lupari (PD)",
+  "<b>Tel. 351 531 5383</b>",
+  "riodellapila@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=B%26B+Rio+della+Pila+Via+Ippolito+Nievo+16+San+Martino+di+Lupari"
+  ],
+  [
+   "Sito attuale",
+   "https://riodellapila.wixsite.com/bbriodellapila"
+  ]
+ ],
+ "tel_href": "393515315383",
+ "copy_number": "351 531 5383"
+}
