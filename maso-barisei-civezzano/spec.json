@@ -1,0 +1,200 @@
+{
+ "settore": "bnb",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "maso-barisei-civezzano",
+ "name": "Maso Barisei",
+ "short": "Maso Barisei",
+ "wa": "393487386259",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f6f4ee",
+  "ink": "#1f2a24",
+  "mute": "#62695f",
+  "line": "#e0ddd0",
+  "c": "#3f6b4a",
+  "c2": "#5a8765",
+  "a": "#b5772e",
+  "navy": "#1f2a24",
+  "sun": "#ecd9a8"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il maso"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Civezzano (TN)",
+  "3 camere",
+  "Biciclette e trekking"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "Maso Barisei",
+ "logo_sub": "Civezzano · Trento",
+ "eyebrow": "Civezzano · Valsugana",
+ "h1": "Al centro del Trentino, a pochi km da Trento",
+ "lead": "Tre ampie camere, colazioni con dolci fatti in casa e itinerari in bici e a piedi che partono dalla porta: Mila e Andrea vi danno il benvenuto.",
+ "marquee": [
+  "Camere",
+  "Colazione",
+  "Bici e trekking",
+  "Parcheggio",
+  "Civezzano"
+ ],
+ "toggle": {
+  "eyebrow": "Il soggiorno",
+  "title": "Camere o colazione?",
+  "a": {
+   "tab": "Le camere",
+   "img": "a.jpg",
+   "text": "Fuoco, Aria e Acqua: tre ampie camere, con riscaldamento a pavimento e WiFi gratuito.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "Cucina e colazione",
+   "img": "b.jpg",
+   "text": "Una cucina completa in comune e una grande zona colazione, con dolci e marmellate di Mila.",
+   "btn": "Chiedi informazioni"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Il giardino del maso",
+  "eyebrow": "Il maso",
+  "title": "Mila, Andrea e la piccola Victoria",
+  "text": "Un maso dall'atmosfera montana, elegante e accogliente, all'inizio della Valsugana. Andrea è guida MTB Uisp e noleggia biciclette sul posto.",
+  "facts": [
+   "<b>3 camere</b> matrimoniali e doppia",
+   "<b>Colazione</b> con prodotti del posto",
+   "<b>Noleggio</b> bici mtb ed elettriche"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Come viaggi?",
+  "o1": [
+   [
+    "In bici",
+    "Bici",
+    "Parcheggio coperto e protetto per le biciclette."
+   ],
+   [
+    "A piedi",
+    "Trekking",
+    "Itinerari che partono dal maso."
+   ],
+   [
+    "Di passaggio",
+    "Sosta",
+    "Camere comode a pochi km da Trento."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Colazione",
+    "Dolci fatti in casa, prodotti bio e senza glutine."
+   ],
+   [
+    "Parcheggio",
+    "Privato per auto e coperto per moto."
+   ],
+   [
+    "Deposito sci",
+    "Disponibile."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il maso",
+ "gal_title": "Camere e spazi",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ],
+  [
+   "spazi",
+   "Gli spazi"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Camera",
+   "camere",
+   "Camera matrimoniale"
+  ],
+  [
+   "g02.jpg",
+   "Cucina",
+   "spazi",
+   "Cucina completa in comune"
+  ],
+  [
+   "g03.jpg",
+   "Bagno",
+   "spazi",
+   "Bagno"
+  ],
+  [
+   "g04.jpg",
+   "Salotto",
+   "spazi",
+   "Ambiente comune"
+  ],
+  [
+   "g05.jpg",
+   "Salotto",
+   "spazi",
+   "Divano e zona relax"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Civezzano, frazione Barisei",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Frazione Barisei 6</b>, 38045 Civezzano (TN)",
+  "<b>Andrea 348 738 6259</b> · Mila 329 068 3089",
+  "bariseibedandbreakfast@gmail.com",
+  "A pochi km da Trento, all'inizio della Valsugana"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Maso+Barisei+Civezzano"
+  ],
+  [
+   "Sito attuale",
+   "https://bariseibeb.wordpress.com/"
+  ]
+ ],
+ "tel_href": "393487386259",
+ "copy_number": "348 738 6259"
+}
