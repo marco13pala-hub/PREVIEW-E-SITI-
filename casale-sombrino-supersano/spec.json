@@ -1,0 +1,229 @@
+{
+ "settore": "agriturismo",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "casale-sombrino-supersano",
+ "name": "Agriturismo Casale Sombrino",
+ "short": "Casale Sombrino",
+ "wa": "393472702176",
+ "fonts": [
+  "Cormorant Garamond",
+  "Nunito Sans"
+ ],
+ "colors": {
+  "bg": "#f7f1e4",
+  "ink": "#2a2117",
+  "mute": "#6d5f4c",
+  "line": "#e7dcc4",
+  "c": "#8c5a2b",
+  "c2": "#a8703a",
+  "a": "#5d6b38",
+  "navy": "#2b2418",
+  "sun": "#e8c47a"
+ },
+ "nav": [
+  [
+   "locale",
+   "L'agriturismo"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Supersano (LE)",
+  "Agriturismo nel Salento",
+  "Casale del 1000 in tufo e pietra leccese"
+ ],
+ "logo_img": null,
+ "logo_top": "Agriturismo",
+ "logo_name": "Casale Sombrino",
+ "logo_sub": "Supersano · Lecce",
+ "eyebrow": "Supersano · Salento",
+ "h1": "Un casale del Mille nel cuore del Salento",
+ "lead": "Ospitalità, cucina tipica pugliese e 34 ettari di campagna biologica a Supersano, dove l'ospite si sente come a casa degli zii di campagna.",
+ "marquee": [
+  "Agriturismo",
+  "Salento",
+  "Cucina pugliese",
+  "Pane con lievito madre",
+  "Supersano"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra tavola",
+  "title": "Cucina di casa o sale del casale?",
+  "a": {
+   "tab": "La cucina",
+   "img": "orecchiette.jpg",
+   "text": "Il pane si fa in casa con il lievito madre, come i dolci, le focacce, i primi, gli arrosti e gli antipasti: cucina tipica pugliese come la facevano le nonne.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Le sale",
+   "img": "sala-arco.jpg",
+   "text": "Ampie sale per la ristorazione, bar e saloni per ricevimenti, meeting e matrimoni, tra volte in pietra e arte povera elegante.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "casale.jpg",
+  "alt": "Il Casale Sombrino in pietra",
+  "eyebrow": "Il casale",
+  "title": "Carmelita e Antonio, gli zii di campagna",
+  "text": "Casale Sombrino è una costruzione risalente all'anno 1000, in conci di tufo e pietra leccese, oggi ristrutturata mantenendo le caratteristiche di antico casale. Carmelita e Antonio, titolari e conduttori dell'azienda, augurano agli ospiti giornate di serena vacanza alla scoperta di un'antica cultura.",
+  "facts": [
+   "Casale del <b>1000</b> in tufo e pietra leccese",
+   "<b>34 ettari</b> con colture biologiche",
+   "Pranzo <b>13-15.30</b> · cena <b>20-23</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va al Casale?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Mangiare",
+    "Una tavola pugliese",
+    "Pane con lievito madre, dolci, focacce, primi e arrosti: cucina tipica pugliese."
+   ],
+   [
+    "Dormire",
+    "Un soggiorno in campagna",
+    "Camere singole, doppie e suite nel casale, tra pini secolari e macchia mediterranea."
+   ],
+   [
+    "Festeggiare",
+    "Un ricevimento",
+    "Saloni per ricevimenti, meeting e matrimoni, con ampi parcheggi."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Una cena o un weekend nel verde del Salento."
+   ],
+   [
+    "In famiglia",
+    "Parco giochi per bambini e passeggiate a cavallo o in calesse, su richiesta."
+   ],
+   [
+    "Con amici",
+    "Feste gastronomiche e serate in masseria."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal casale",
+ "gal_title": "Sale, cucina e campagna",
+ "cats": [
+  [
+   "tavola",
+   "In tavola"
+  ],
+  [
+   "campagna",
+   "Il casale e la campagna"
+  ]
+ ],
+ "gallery": [
+  [
+   "sala.jpg",
+   "La sala",
+   "tavola",
+   "Una delle sale per la ristorazione"
+  ],
+  [
+   "arco.jpg",
+   "L'arco",
+   "tavola",
+   "Sala con arco in pietra"
+  ],
+  [
+   "camino.jpg",
+   "Il camino",
+   "tavola",
+   "La sala con il camino, apparecchiata"
+  ],
+  [
+   "mani.jpg",
+   "A mano",
+   "tavola",
+   "Orecchiette fatte a mano"
+  ],
+  [
+   "orecchiette2.jpg",
+   "Orecchiette",
+   "tavola",
+   "Orecchiette appena fatte"
+  ],
+  [
+   "dolci.jpg",
+   "I dolci",
+   "tavola",
+   "Tavolo dei dolci allestito per una festa"
+  ],
+  [
+   "ruderi.jpg",
+   "Antiche pietre",
+   "campagna",
+   "Resti in pietra nella tenuta"
+  ],
+  [
+   "chiesa.jpg",
+   "San Giacomo",
+   "campagna",
+   "La chiesa bizantina di San Giacomo di Sombrino"
+  ],
+  [
+   "agave.jpg",
+   "Macchia mediterranea",
+   "campagna",
+   "Agavi nella tenuta"
+  ],
+  [
+   "prato.jpg",
+   "Il prato",
+   "campagna",
+   "Il prato fiorito della tenuta"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "",
+ "visit_title": "A Supersano, nel cuore del Salento",
+ "visit_img": "uliveto.jpg",
+ "info": [
+  "<b>Strada Statale 362 km 32</b>, 73040 Supersano (LE)",
+  "<b>Cell. 347 270 2176</b>",
+  "casale_sombrino@libero.it",
+  "Pranzo 13-15.30 · cena 20-23"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Casale+Sombrino+Supersano"
+  ],
+  [
+   "Sito attuale",
+   "https://sombrino.wordpress.com/"
+  ]
+ ],
+ "tel_href": "393472702176",
+ "copy_number": "347 270 2176"
+}
