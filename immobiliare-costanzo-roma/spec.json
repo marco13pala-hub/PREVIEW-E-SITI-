@@ -1,0 +1,188 @@
+{
+ "settore": "immobiliare",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "immobiliare-costanzo-roma",
+ "name": "Immobiliare Costanzo & Partners",
+ "short": "Costanzo",
+ "wa": "393208809294",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#faf8f3",
+  "ink": "#1c2230",
+  "mute": "#5b6272",
+  "line": "#e4e0d4",
+  "c": "#a31d2a",
+  "c2": "#bf3340",
+  "a": "#b8924a",
+  "navy": "#17203a",
+  "sun": "#f0d9a0"
+ },
+ "nav": [
+  [
+   "locale",
+   "Gli immobili"
+  ],
+  [
+   "storia",
+   "L'agenzia"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Roma (RM)",
+  "Sedi a Roma e Latina",
+  "Oltre 20 anni di attività"
+ ],
+ "logo_top": "Agenzia Immobiliare",
+ "logo_name": "Costanzo & Partners",
+ "logo_sub": "Roma · Latina",
+ "eyebrow": "Roma · Latina",
+ "h1": "È la tua casa",
+ "lead": "Un'agenzia presente da più di 20 anni sul mercato, con immobili a Roma e a Latina: appartamenti, casali e negozi.",
+ "marquee": [
+  "Roma",
+  "Latina",
+  "Appartamenti",
+  "Casali",
+  "Negozi"
+ ],
+ "toggle": {
+  "eyebrow": "Cosa trovate",
+  "title": "Un casale o un appartamento?",
+  "a": {
+   "tab": "Casali",
+   "img": "a.jpg",
+   "text": "Casali in vendita tra Latina e Roma, come quello a Borgo Carso, ristrutturato e diviso in unità abitative.",
+   "btn": "Chiedi informazioni"
+  },
+  "b": {
+   "tab": "Appartamenti",
+   "img": "b.jpg",
+   "text": "Immobili in vendita e in affitto a Roma e a Latina, anche per uso commerciale.",
+   "btn": "Parla con noi"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Il soggiorno di un appartamento",
+  "eyebrow": "L'agenzia",
+  "title": "Accreditata alla Borsa Immobiliare di Roma",
+  "text": "L'agenzia è accreditata alla Borsa Immobiliare di Roma, struttura della Camera di Commercio, ed è presente sul mercato da più di 20 anni.",
+  "facts": [
+   "<b>Oltre 20 anni</b> sul mercato",
+   "<b>Roma</b> e <b>Latina</b>",
+   "Accreditata alla <b>Borsa Immobiliare</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa stai cercando?",
+  "q1": "Di cosa hai bisogno?",
+  "o1": [
+   [
+    "Una casa da acquistare",
+    "Immobili in vendita",
+    "Chiedi gli immobili in vendita a Roma e a Latina."
+   ],
+   [
+    "Un affitto",
+    "Immobili in affitto",
+    "Chiedi gli appartamenti in affitto."
+   ],
+   [
+    "Un negozio o un ufficio",
+    "Uso commerciale",
+    "L'agenzia ha negozi e uffici in affitto e in vendita."
+   ]
+  ],
+  "q2": "Dove?",
+  "o2": [
+   [
+    "A Roma",
+    "Sede in via Federico Cesi 72."
+   ],
+   [
+    "A Latina",
+    "Sede in via Cairoli 13."
+   ],
+   [
+    "Nei dintorni",
+    "Racconta cosa cerchi e ti rispondiamo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dagli immobili",
+ "gal_title": "Le foto delle case",
+ "cats": [
+  [
+   "interni",
+   "Interni"
+  ],
+  [
+   "esterni",
+   "Esterni"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Il giardino",
+   "esterni",
+   "Giardino con prato e alberi"
+  ],
+  [
+   "g2.jpg",
+   "L'ingresso",
+   "interni",
+   "Ingresso con porta in legno e pavimento a motivi"
+  ],
+  [
+   "g3.jpg",
+   "Zona pranzo",
+   "interni",
+   "Sala con tavolo e credenza"
+  ]
+ ],
+ "visit_title": "A Roma, in via Federico Cesi",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Federico Cesi 72</b>, 00193 Roma (RM)",
+  "Sede di Latina: Via Cairoli 13",
+  "<b>Cell. 320 880 9294</b> · 06 36152785",
+  "immobiliare.costanzo@yahoo.it",
+  "Orari: lun-ven 9-18"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Federico+Cesi+72+Roma"
+  ],
+  [
+   "Sito attuale",
+   "https://immobiliare-costanzo-partners.webnode.it/"
+  ]
+ ],
+ "tel_href": "393208809294",
+ "copy_number": "320 880 9294",
+ "logo_img": null,
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri"
+}
