@@ -1,0 +1,212 @@
+{
+ "settore": "bnb",
+ "stile": "classico",
+ "hero": "hero.jpg",
+ "slug": "bb-il-corallo-reggio-calabria",
+ "name": "B&B Il Corallo",
+ "short": "Il Corallo",
+ "wa": "393803124929",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#faf6f1",
+  "ink": "#1f2a30",
+  "mute": "#5f6c72",
+  "line": "#eadfd5",
+  "c": "#c0483a",
+  "c2": "#d9624f",
+  "a": "#1f6f8b",
+  "navy": "#12303f",
+  "sun": "#f2c9a0"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il B&B"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Gallico Marina · Reggio Calabria",
+  "Camere con bagno privato",
+  "Colazione inclusa"
+ ],
+ "logo_img": null,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "Il Corallo",
+ "logo_sub": "Gallico · Reggio Calabria",
+ "eyebrow": "Gallico Marina · Reggio Calabria",
+ "h1": "Il mare dello Stretto a due passi da casa tua",
+ "lead": "Camere con bagno privato a Gallico Marina, vicino allo svincolo A2 e alla stazione, per vivere il mare di Reggio Calabria con la vista sulla Sicilia.",
+ "marquee": [
+  "Camere",
+  "Colazione",
+  "Gallico Marina",
+  "Stretto di Messina",
+  "Reggio Calabria"
+ ],
+ "toggle": {
+  "eyebrow": "Le camere",
+  "title": "Matrimoniale o doppia?",
+  "a": {
+   "tab": "Matrimoniale",
+   "img": "a.jpg",
+   "text": "Camera matrimoniale con bagno in camera e ogni comfort.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "Doppia",
+   "img": "b.jpg",
+   "text": "Camera doppia con bagno privato, dotata di ogni genere di comfort.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Ambiente open space con cucina",
+  "eyebrow": "Il B&B",
+  "title": "Ospitalità dal 2013",
+  "text": "La nostra avventura nell'accoglienza è iniziata nel 2013: ospitalità, gentilezza, comfort e servizi per far sentire gli ospiti sempre come a casa. Nella struttura c'è anche un grande open space da condividere con la famiglia, con una cucina attrezzata dove fare un'abbondante colazione.",
+  "facts": [
+   "<b>Dal 2013</b> nell'accoglienza",
+   "<b>Open space</b> con cucina attrezzata",
+   "<b>Stazione</b> accanto e svincolo A2 vicino"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Come viaggi?",
+  "o1": [
+   [
+    "In coppia",
+    "Camera matrimoniale",
+    "Con bagno in camera."
+   ],
+   [
+    "In due",
+    "Camera doppia",
+    "Con bagno privato e ogni comfort."
+   ],
+   [
+    "In famiglia",
+    "Open space",
+    "Grandi spazi da condividere, con cucina attrezzata."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Colazione",
+    "Un'abbondante colazione nella cucina attrezzata."
+   ],
+   [
+    "Arrivo",
+    "Vicino allo svincolo A2, con la stazione ferroviaria accanto."
+   ],
+   [
+    "Mare",
+    "Una passeggiata in riva al mare e le spiagge della zona."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il B&B",
+ "gal_title": "Camere e dettagli",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Letto",
+   "camere",
+   "Letto con asciugamani"
+  ],
+  [
+   "g02.jpg",
+   "Dettaglio",
+   "camere",
+   "Dettaglio del letto"
+  ],
+  [
+   "g03.jpg",
+   "Colazione",
+   "camere",
+   "Tavolo apparecchiato per la colazione"
+  ],
+  [
+   "g04.jpg",
+   "Camera",
+   "camere",
+   "Camera con comodino"
+  ],
+  [
+   "g05.jpg",
+   "Camera viola",
+   "camere",
+   "Camera singola con pareti viola"
+  ],
+  [
+   "g06.jpg",
+   "Camera gialla",
+   "camere",
+   "Camera con scrivania"
+  ],
+  [
+   "g07.jpg",
+   "Bagno",
+   "camere",
+   "Bagno con doccia"
+  ],
+  [
+   "g08.jpg",
+   "Bagno",
+   "camere",
+   "Bagno privato"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Gallico Marina",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>B&B Il Corallo</b>, Via Casa Savoia 110, Gallico, Reggio Calabria",
+  "<b>Tel. 380 312 4929</b>",
+  "ilcorallo4@virgilio.it"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=B%26B+Il+Corallo+Via+Casa+Savoia+110+Gallico+Reggio+Calabria"
+  ],
+  [
+   "Sito attuale",
+   "https://ilcorallo4.webnode.it/"
+  ]
+ ],
+ "tel_href": "393803124929",
+ "copy_number": "380 312 4929"
+}
