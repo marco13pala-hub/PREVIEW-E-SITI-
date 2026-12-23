@@ -1,0 +1,178 @@
+{
+ "settore": "estetica",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "centro-estetico-plaisir-forli",
+ "name": "Plaisir Estetica",
+ "short": "Plaisir",
+ "wa": "393476767404",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fdf8f5",
+  "ink": "#2d2522",
+  "mute": "#6e5f59",
+  "line": "#efe2dc",
+  "c": "#a8645e",
+  "c2": "#c27f78",
+  "a": "#a98a52",
+  "navy": "#2e2421",
+  "sun": "#f2d9d0"
+ },
+ "nav": [
+  [
+   "locale",
+   "Il centro"
+  ],
+  [
+   "storia",
+   "Chi siamo"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Forlì (FC)",
+  "Corso Mazzini 108",
+  "Titolare unica"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Centro estetico",
+ "logo_name": "Plaisir",
+ "logo_sub": "Forlì",
+ "eyebrow": "Forlì · Centro estetico",
+ "h1": "Bellezza e benessere, senza fretta",
+ "lead": "Ambienti eleganti e curati in ogni particolare, con profumi e musica di sottofondo: un momento di relax nel centro di Forlì.",
+ "marquee": [
+  "Trattamenti viso",
+  "Trattamenti corpo",
+  "Cura dei piedi",
+  "Cura delle mani",
+  "Forlì"
+ ],
+ "toggle": {
+  "eyebrow": "Il centro",
+  "title": "Corpo o piedi?",
+  "a": {
+   "tab": "Corpo e viso",
+   "img": "a.jpg",
+   "text": "Due cabine tradizionali per i trattamenti corpo e viso, pensate per rilassarsi.",
+   "btn": "Prenota un trattamento"
+  },
+  "b": {
+   "tab": "Cura dei piedi",
+   "img": "b.jpg",
+   "text": "Una cabina dedicata alla cura dei piedi, con una poltrona comoda.",
+   "btn": "Chiedi informazioni"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Gli ambienti del centro estetico Plaisir",
+  "eyebrow": "Chi siamo",
+  "title": "Plaisir, un luogo di piacere",
+  "text": "Il centro nasce dalla volontà di curare sia la bellezza estetica sia il benessere psicofisico. La titolare lavora in autonomia e con passione, dopo molte esperienze anche all'estero e vari attestati professionali.",
+  "facts": [
+   "<b>Due cabine</b> corpo e viso",
+   "<b>Una cabina</b> per i piedi",
+   "<b>Un angolo</b> per le mani"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Trattamenti per il corpo",
+    "Corpo",
+    "Massaggi e trattamenti corpo."
+   ],
+   [
+    "Cura del viso",
+    "Viso",
+    "Trattamenti viso in cabina."
+   ],
+   [
+    "Mani e piedi",
+    "Mani e piedi",
+    "Una cabina per i piedi e un angolo per le mani."
+   ]
+  ],
+  "q2": "Quando passi?",
+  "o2": [
+   [
+    "Mattina",
+    "Dal martedì al venerdì dalle 9:00."
+   ],
+   [
+    "Pomeriggio",
+    "Fino alle 19:00."
+   ],
+   [
+    "Sabato",
+    "Il sabato dalle 9:00 alle 17:00."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il centro",
+ "gal_title": "Gli ambienti",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "ambienti",
+   "Gli ambienti"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Cabina",
+   "ambienti",
+   "Una delle cabine del centro"
+  ],
+  [
+   "g02.jpg",
+   "Angolo mani",
+   "ambienti",
+   "L'angolo per la cura delle mani"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Forlì, in Corso Mazzini",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Corso G. Mazzini 108</b>, 47121 Forlì (FC)",
+  "<b>Tel. 347 676 7404</b> · 0543 543879",
+  "plaisirestetica@gmail.com",
+  "Orari: lun 11-19 · mar-ven 9-19 · sab 9-17"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Corso+Giuseppe+Mazzini+108+Forli"
+  ],
+  [
+   "Sito attuale",
+   "https://plaisirestetica.wixsite.com/plaisir"
+  ]
+ ],
+ "tel_href": "393476767404",
+ "copy_number": "347 676 7404"
+}
