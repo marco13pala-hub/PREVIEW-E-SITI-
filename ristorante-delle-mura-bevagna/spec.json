@@ -1,0 +1,217 @@
+{
+ "slug": "ristorante-delle-mura-bevagna",
+ "settore": "ristorante",
+ "stile": "editoriale",
+ "name": "Ristorante Delle Mura",
+ "short": "Delle Mura",
+ "wa": "393773712904",
+ "tel_href": "393773712904",
+ "copy_number": "377 371 2904",
+ "fonts": [
+  "Cormorant Garamond",
+  "Jost"
+ ],
+ "colors": {
+  "bg": "#f7f1e7",
+  "ink": "#2b2118",
+  "mute": "#6b5b4c",
+  "line": "#e6dac6",
+  "c": "#8a3b24",
+  "c2": "#a64b2e",
+  "a": "#5f6b3a",
+  "navy": "#2a1f18",
+  "sun": "#e8c98a"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Bevagna (PG)",
+  "Cucina umbra",
+  "Chilometro zero"
+ ],
+ "eyebrow": "Bevagna · Umbria",
+ "h1": "La cucina umbra nel cuore di Bevagna",
+ "lead": "Da oltre 15 anni piatti della tradizione umbra e ingredienti a chilometro zero, in Piazza Garibaldi.",
+ "marquee": [
+  "Cucina umbra",
+  "Chilometro zero",
+  "Bevagna",
+  "Piazza Garibaldi",
+  "Pranzo e cena"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Terra o altro?",
+  "a": {
+   "tab": "I secondi",
+   "img": "fiorentina.jpg",
+   "text": "Carni alla griglia e piatti della tradizione, serviti con contorni di stagione.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I primi",
+   "img": "ravioli.jpg",
+   "text": "Pasta ripiena e primi curati nella presentazione, per aprire il pranzo o la cena.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "ingresso.jpg",
+  "alt": "L'ingresso del ristorante a Bevagna",
+  "eyebrow": "Il locale",
+  "title": "Nel borgo, di fronte alla piazza",
+  "text": "Il Ristorante Delle Mura celebra la cucina umbra da oltre 15 anni, con ingredienti genuini e la cura dei dettagli. Si cena anche all'aperto, nella piazza, e dentro nelle sale in pietra.",
+  "facts": [
+   "<b>Cucina umbra</b> e chilometro zero",
+   "Da <b>oltre 15 anni</b>",
+   "<b>Bevagna</b> (PG)"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un primo",
+    "Pasta e primi piatti",
+    "Guarda le foto e chiedi al personale cosa c'è oggi."
+   ],
+   [
+    "Un secondo",
+    "Carne e piatti della tradizione",
+    "Dalla griglia al piatto di stagione: chiedi cosa c'è oggi."
+   ],
+   [
+    "Un dolce",
+    "Per finire in dolcezza",
+    "Chiedi al personale i dolci del giorno."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Una cena per due, magari all'aperto in piazza."
+   ],
+   [
+    "Con amici",
+    "Prenota per tempo, telefonando."
+   ],
+   [
+    "In famiglia",
+    "Dillo al telefono, ti consiglieranno il tavolo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla cucina e dalla piazza",
+ "gal_title": "Piatti e atmosfera",
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "locale",
+   "Il locale"
+  ]
+ ],
+ "gallery": [
+  [
+   "polpo.jpg",
+   "Il polpo",
+   "piatti",
+   "Polpo arrostito su piatto colorato"
+  ],
+  [
+   "formaggi.jpg",
+   "Formaggi",
+   "piatti",
+   "Formaggi e salumi in tagliere"
+  ],
+  [
+   "agnello.jpg",
+   "L'agnello",
+   "piatti",
+   "Costolette d'agnello"
+  ],
+  [
+   "tartare.jpg",
+   "La tartare",
+   "piatti",
+   "Tartare con insalatina e pesca"
+  ],
+  [
+   "dolce.jpg",
+   "Il dolce",
+   "piatti",
+   "Dolce con frutti di bosco"
+  ],
+  [
+   "serata.jpg",
+   "Sotto le luci",
+   "locale",
+   "Tavoli all'aperto la sera"
+  ],
+  [
+   "camino.jpg",
+   "Il camino",
+   "locale",
+   "Il camino acceso in sala"
+  ],
+  [
+   "sala.jpg",
+   "La sala",
+   "locale",
+   "La sala interna"
+  ],
+  [
+   "tavolo.jpg",
+   "Il tavolo",
+   "locale",
+   "Tavolo apparecchiato nella sala in pietra"
+  ]
+ ],
+ "gal_dummy": 0,
+ "visit_title": "A Bevagna, in Piazza Garibaldi",
+ "visit_img": "piazza.jpg",
+ "info": [
+  "<b>Piazza Giuseppe Garibaldi 14A</b>, Bevagna (PG)",
+  "<b>Tel. 0742 360819</b> · Cell. 377 371 2904 · ristorantedellemura@gmail.com",
+  "Tutti i giorni 11:30-15:00 e 19:00-23:00 · martedì solo su prenotazione · prenotazioni solo per telefono o di persona"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+Delle+Mura+Piazza+Garibaldi+14A+Bevagna"
+  ],
+  [
+   "Sito attuale",
+   "https://ristorantedellemur.wixsite.com/ristorante-delle-mur"
+  ]
+ ],
+ "hero": "hero.jpg",
+ "logo_img": null,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null
+}
