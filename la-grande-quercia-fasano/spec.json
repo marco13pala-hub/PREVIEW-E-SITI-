@@ -1,0 +1,217 @@
+{
+ "settore": "ristorante",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "la-grande-quercia-fasano",
+ "name": "Ristorante Pizzeria La Grande Quercia",
+ "short": "La Grande Quercia",
+ "wa": "393662940761",
+ "fonts": [
+  "Gloock",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f7f4ec",
+  "ink": "#1f2a1c",
+  "mute": "#5f6a58",
+  "line": "#e1dccb",
+  "c": "#3f6b3a",
+  "c2": "#528a4c",
+  "a": "#b5532c",
+  "navy": "#1b2a1a",
+  "sun": "#f0d38a"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Selva di Fasano (BR)",
+  "Cucina pugliese di terra e di mare",
+  "In un trullo a 7 coni"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Ristorante Pizzeria",
+ "logo_name": "La Grande Quercia",
+ "logo_sub": "Selva di Fasano · Brindisi",
+ "eyebrow": "Selva di Fasano · Valle d'Itria",
+ "h1": "Cucina pugliese in un trullo a sette coni",
+ "lead": "Nel verde della Selva di Fasano, in Valle d'Itria, piatti della tradizione contadina e marinara pugliese, con una ricca cantina di vini pugliesi e nazionali.",
+ "marquee": [
+  "Trullo a 7 coni",
+  "Valle d'Itria",
+  "Cucina pugliese",
+  "Terra e mare",
+  "Selva di Fasano"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Sala o giardino?",
+  "a": {
+   "tab": "La sala",
+   "img": "a.jpg",
+   "text": "Sale calde e accoglienti, con tavoli apparecchiati per pranzi, colazioni di lavoro e piccole cerimonie.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I piatti",
+   "img": "b.jpg",
+   "text": "Cucina pugliese che unisce la cultura contadina e quella marinara, accompagnata da vini pugliesi e nazionali.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "I coni in pietra del trullo",
+  "eyebrow": "Il locale",
+  "title": "Un vecchio trullo, ristrutturato dai maestri trullari",
+  "text": "Il ristorante sorge in un vecchio trullo a sette coni, ristrutturato dai maestri trullari, nel cuore verde della Selva di Fasano, poco distante dallo Zoo Safari. In estate si pranza anche nel giardino con parco giochi.",
+  "facts": [
+   "<b>Trullo</b> a 7 coni",
+   "<b>Giardino</b> con parco giochi in estate",
+   "<b>Parcheggio</b> privato ampio"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un pranzo di cucina pugliese",
+    "Piatti della tradizione",
+    "Cucina contadina e marinara della Puglia."
+   ],
+   [
+    "Una cerimonia o un banchetto",
+    "Per stare insieme",
+    "Il locale è pronto per banchetti, colazioni di lavoro e piccole cerimonie."
+   ],
+   [
+    "Un bicchiere di vino",
+    "La cantina",
+    "Un'ampia selezione di vini pugliesi e nazionali."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Chiedete un tavolo con calma."
+   ],
+   [
+    "In famiglia",
+    "C'è il giardino con parco giochi, in estate."
+   ],
+   [
+    "In gruppo",
+    "Per un gruppo numeroso avvisate in anticipo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il locale",
+ "gal_title": "Il trullo, la sala, i piatti",
+ "cats": [
+  [
+   "sala",
+   "Il locale"
+  ],
+  [
+   "piatti",
+   "I piatti"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Tavolata",
+   "sala",
+   "La lunga tavolata apparecchiata"
+  ],
+  [
+   "g02.jpg",
+   "La sala",
+   "sala",
+   "La sala con le arcate"
+  ],
+  [
+   "g03.jpg",
+   "Sala interna",
+   "sala",
+   "Un'altra sala del ristorante"
+  ],
+  [
+   "g04.jpg",
+   "Il giardino",
+   "sala",
+   "Tavoli nel giardino sotto gli ombrelloni"
+  ],
+  [
+   "g05.jpg",
+   "Pesce fresco",
+   "piatti",
+   "Il pesce esposto"
+  ],
+  [
+   "g06.jpg",
+   "La ricotta",
+   "piatti",
+   "Ricotta fresca con verdure"
+  ],
+  [
+   "g07.jpg",
+   "Pasta e pesce",
+   "piatti",
+   "Due piatti di pasta e pesce"
+  ],
+  [
+   "g08.jpg",
+   "La stufa",
+   "sala",
+   "Una sala con la stufa"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "Nella Selva di Fasano",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Selva di Fasano</b> (BR), in Valle d'Itria",
+  "<b>Tel. 080 433 1564</b>",
+  "Cell. 366 294 0761 · info.grandequercia@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+La+Grande+Quercia+Selva+di+Fasano"
+  ],
+  [
+   "Sito attuale",
+   "https://grandequercia.jimdofree.com/"
+  ]
+ ],
+ "tel_href": "393662940761",
+ "copy_number": "366 294 0761"
+}
