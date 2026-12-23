@@ -1,0 +1,201 @@
+{
+ "settore": "immobiliare",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "homesas-milano",
+ "name": "Home sas Intermediazioni Immobiliari",
+ "short": "Home sas",
+ "wa": "393483056571",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#faf6f3",
+  "ink": "#241a1c",
+  "mute": "#6a5c5e",
+  "line": "#e9dfdb",
+  "c": "#a3262e",
+  "c2": "#bd3a42",
+  "a": "#1f3a73",
+  "navy": "#1d1a2b",
+  "sun": "#f0cfa0"
+ },
+ "nav": [
+  [
+   "locale",
+   "Vendite e affitti"
+  ],
+  [
+   "storia",
+   "L'agenzia"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Milano (quartiere Isola)",
+  "Compravendite e locazioni",
+  "Via Pietro Borsieri 27"
+ ],
+ "logo_img": null,
+ "logo_top": "Intermediazioni Immobiliari",
+ "logo_name": "Home sas",
+ "logo_sub": "Milano · Isola",
+ "eyebrow": "Milano · quartiere Isola",
+ "h1": "Immobiliare nel quartiere Isola, dal 1998",
+ "lead": "Intermediazioni immobiliari a Milano, con una conoscenza dettagliata del quartiere Isola: compravendite, locazioni, valutazioni e consulenze.",
+ "marquee": [
+  "Compravendite",
+  "Locazioni",
+  "Valutazioni",
+  "Quartiere Isola",
+  "Home sas"
+ ],
+ "toggle": {
+  "eyebrow": "Cosa facciamo",
+  "title": "Vendita o affitto a Milano?",
+  "a": {
+   "tab": "Affitti",
+   "img": "affitti.jpg",
+   "text": "Il sito dell'agenzia ha le sezioni affitti residenziali e affitti commerciali.",
+   "btn": "Chiedi disponibilità"
+  },
+  "b": {
+   "tab": "Vendita",
+   "img": "vendita.jpg",
+   "text": "Immobili in vendita a Milano e fuori Milano, box e attività commerciali: le sezioni sono sul sito dell'agenzia.",
+   "btn": "Parla con noi"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La vetrina dell'agenzia Home sas a Milano",
+  "eyebrow": "L'agenzia",
+  "title": "Autonomi e indipendenti, nel quartiere Isola",
+  "text": "Da oltre vent'anni Home sas si occupa di intermediazioni immobiliari in tutta Milano e in modo specifico nel quartiere Isola, operando in maniera autonoma e indipendente.",
+  "facts": [
+   "<b>Dal 1998</b> a Milano",
+   "Quartiere <b>Isola</b>",
+   "Compravendite, <b>locazioni</b>, valutazioni"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa stai cercando?",
+  "q1": "Di cosa hai bisogno?",
+  "o1": [
+   [
+    "Un immobile da acquistare",
+    "In vendita",
+    "Chiedi gli immobili disponibili."
+   ],
+   [
+    "Un affitto",
+    "In affitto",
+    "Chiedi cosa c'è in locazione."
+   ],
+   [
+    "Un consiglio",
+    "Parliamone",
+    "Racconta cosa cerchi e ti rispondono."
+   ]
+  ],
+  "q2": "Per chi è la casa?",
+  "o2": [
+   [
+    "Per me o in coppia",
+    "Dillo all'agenzia: ti indicherà le soluzioni adatte."
+   ],
+   [
+    "Per la famiglia",
+    "Chiedi gli immobili con più camere."
+   ],
+   [
+    "Per investimento",
+    "Spiega cosa hai in mente."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il quartiere",
+ "gal_title": "L'Isola, dal sito dell'agenzia",
+ "cats": [
+  [
+   "isola",
+   "Il quartiere"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "La torre colorata",
+   "isola",
+   "La torre con le fasce colorate"
+  ],
+  [
+   "g2.jpg",
+   "Il murale",
+   "isola",
+   "Murale su un edificio del quartiere"
+  ],
+  [
+   "g3.jpg",
+   "Il verde",
+   "isola",
+   "Balconi con piante in un edificio"
+  ],
+  [
+   "g4.jpg",
+   "Il palazzo",
+   "isola",
+   "Palazzo d'epoca con alberi"
+  ],
+  [
+   "g5.jpg",
+   "Via del quartiere",
+   "isola",
+   "Palazzo d'epoca ad angolo"
+  ],
+  [
+   "g6.jpg",
+   "L'edera",
+   "isola",
+   "Facciata con edera"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://homesas3.wixsite.com/homesas/abitazioni-milano",
+ "menu_sub": "Gli immobili in vendita a Milano sul sito dell'agenzia.",
+ "menu_btn": "Vedi gli immobili",
+ "visit_title": "A Milano, in Via Borsieri",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Pietro Borsieri 27</b>, 20159 Milano",
+  "<b>Tel. 02 23168382</b>",
+  "Antonio Piacente 348 3056571 · info@homesas.it"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Pietro+Borsieri+27+Milano"
+  ],
+  [
+   "Sito attuale",
+   "https://homesas3.wixsite.com/homesas"
+  ]
+ ],
+ "tel_href": "390223168382",
+ "copy_number": "02 2316 8382",
+ "indirizzo": "Via Pietro Borsieri 27, 20159 Milano"
+}
