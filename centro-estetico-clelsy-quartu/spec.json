@@ -1,0 +1,172 @@
+{
+ "settore": "estetica",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "centro-estetico-clelsy-quartu",
+ "name": "Clelsy Centro Estetico",
+ "short": "Clelsy",
+ "wa": "393298498524",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fbf7fc",
+  "ink": "#2b2230",
+  "mute": "#6b5d74",
+  "line": "#e9deee",
+  "c": "#8e5aa8",
+  "c2": "#a874c2",
+  "a": "#c0902f",
+  "navy": "#2a1f33",
+  "sun": "#ecd9f3"
+ },
+ "nav": [
+  [
+   "locale",
+   "I trattamenti"
+  ],
+  [
+   "storia",
+   "Il centro"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Quartu Sant'Elena (CA)",
+  "Aperto dal 2015",
+  "Via Catalani 18"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Centro estetico",
+ "logo_name": "Clelsy",
+ "logo_sub": "Quartu Sant'Elena",
+ "eyebrow": "Quartu Sant'Elena · Centro estetico",
+ "h1": "Un centro estetico dove sentirsi a casa",
+ "lead": "Dal 2015 a Quartu Sant'Elena: trattamenti viso e corpo, epilazione laser e una squadra di professioniste che ti accoglie con calma.",
+ "marquee": [
+  "Endoteck",
+  "Epilazione laser",
+  "Microneedling",
+  "Make-up",
+  "Quartu Sant'Elena"
+ ],
+ "toggle": {
+  "eyebrow": "I trattamenti",
+  "title": "Corpo o viso?",
+  "a": {
+   "tab": "Corpo",
+   "img": "a.jpg",
+   "text": "Endoteck per drenare e tonificare, epilazione laser a diodo 808 e massaggi: trattamenti pensati per il benessere del corpo.",
+   "btn": "Prenota un trattamento"
+  },
+  "b": {
+   "tab": "Viso",
+   "img": "b.jpg",
+   "text": "Dal microneedling ai trattamenti viso, con la cura di chi entra in sintonia con ogni cliente.",
+   "btn": "Chiedi informazioni"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Il centro estetico Clelsy a Quartu Sant'Elena",
+  "eyebrow": "Il centro",
+  "title": "Clelsy, dal 2015 a Quartu",
+  "text": "Estetiste ed esperte del settore, un ambiente in cui rilassarsi e collaboratrici esterne specializzate: operatrice olistica, lash & brow specialist e make-up artist.",
+  "facts": [
+   "<b>Aperto</b> dal 2015",
+   "<b>Endoteck</b> e microneedling",
+   "<b>Epilazione laser</b> diodo 808"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Drenare e tonificare",
+    "Endoteck",
+    "Per cellulite e inestetismi del corpo."
+   ],
+   [
+    "Epilazione",
+    "Laser",
+    "Epilazione laser a diodo 808."
+   ],
+   [
+    "Pelle del viso",
+    "Viso",
+    "Microneedling e trattamenti viso."
+   ]
+  ],
+  "q2": "Quando passi?",
+  "o2": [
+   [
+    "Mattina",
+    "Scrivici su WhatsApp per gli orari."
+   ],
+   [
+    "Pomeriggio",
+    "Scrivici su WhatsApp per gli orari."
+   ],
+   [
+    "Weekend",
+    "Chiedi la disponibilità su WhatsApp."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il centro",
+ "gal_title": "Al lavoro in cabina",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "lavoro",
+   "Al lavoro"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Trattamento viso",
+   "lavoro",
+   "Un trattamento viso nel centro"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Quartu, in Via Catalani",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Catalani 18</b>, Quartu Sant'Elena (CA)",
+  "<b>Tel. 329 849 8524</b>",
+  "info@centroesteticoclelsy.it",
+  "Per gli orari scrivici su WhatsApp"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Catalani+18+Quartu+Sant'Elena"
+  ],
+  [
+   "Sito attuale",
+   "https://clelsyquartu.wixsite.com/centro-estetico"
+  ]
+ ],
+ "tel_href": "393298498524",
+ "copy_number": "329 849 8524"
+}
