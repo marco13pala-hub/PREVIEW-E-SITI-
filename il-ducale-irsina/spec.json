@@ -1,0 +1,181 @@
+{
+ "settore": "pizzeria",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "il-ducale-irsina",
+ "name": "Il Ducale Pizzeria Ristorante",
+ "short": "Il Ducale",
+ "wa": "390835628190",
+ "fonts": [
+  "Gloock",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#faf4ea",
+  "ink": "#2a1d14",
+  "mute": "#735f50",
+  "line": "#eadcc6",
+  "c": "#9c3a1b",
+  "c2": "#bd5230",
+  "a": "#5d6b2c",
+  "navy": "#26180f",
+  "sun": "#f2c97c"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Irsina (MT)",
+  "Pizza con forno a legna",
+  "Piazza Garibaldi"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Pizzeria Ristorante",
+ "logo_name": "Il Ducale",
+ "logo_sub": "Irsina · Matera",
+ "eyebrow": "Irsina · Matera",
+ "h1": "Pizza con il forno a legna, nel cuore di Irsina",
+ "lead": "Pizzeria e ristorante in Piazza Giuseppe Garibaldi, a Irsina: pizze dal cornicione sfornato dal forno a legna e dolci al bicchiere.",
+ "marquee": [
+  "Forno a legna",
+  "Pizza",
+  "Irsina",
+  "Piazza Garibaldi",
+  "Dolci"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza o dolce?",
+  "a": {
+   "tab": "La pizza",
+   "img": "a.jpg",
+   "text": "Pizze dal cornicione ben cotto nel forno a legna, come la margherita con mozzarella e pomodoro.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Il dolce",
+   "img": "b.jpg",
+   "text": "Per finire, un dolce al bicchiere con crema e cacao.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La piazza di Irsina",
+  "eyebrow": "Dove siamo",
+  "title": "In Piazza Garibaldi, a Irsina",
+  "text": "Il Ducale è in Piazza Giuseppe Garibaldi 1, a Irsina, in provincia di Matera. Pizzeria e ristorante con il forno a legna, dove si può cenare o ordinare da asporto.",
+  "facts": [
+   "<b>Forno</b> a legna",
+   "<b>Cena</b> e asporto",
+   "<b>Piazza</b> Garibaldi 1"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza",
+    "Dal forno a legna",
+    "Margherita, con prosciutto, con funghi o pomodorini: scegliete dal menù."
+   ],
+   [
+    "Una cena al ristorante",
+    "Con calma",
+    "Prenotate un tavolo chiamando il locale."
+   ],
+   [
+    "Un dolce",
+    "Il finale",
+    "Un dolce al bicchiere con crema e cacao."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Un tavolo per due, prenotando."
+   ],
+   [
+    "Con amici",
+    "Prenotate per tempo."
+   ],
+   [
+    "Da asporto",
+    "Il locale fa anche asporto."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il locale",
+ "gal_title": "Le pizze del Ducale",
+ "cats": [
+  [
+   "pizze",
+   "Le pizze"
+  ],
+  [
+   "altro",
+   "Altro"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Pizza con pomodorini",
+   "pizze",
+   "Pizza con pomodorini e prosciutto"
+  ],
+  [
+   "g02.jpg",
+   "Pizza ai funghi",
+   "pizze",
+   "Pizza con funghi e verdure"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Irsina, in piazza",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Piazza Giuseppe Garibaldi 1</b>, 75022 Irsina (MT)",
+  "<b>Tel. 0835 628190</b>",
+  "giovannigiorgio@live.it"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Il+Ducale+Piazza+Garibaldi+1+Irsina"
+  ],
+  [
+   "Sito attuale",
+   "https://ilducalepizzeria.wixsite.com/ilducale"
+  ]
+ ],
+ "tel_href": "390835628190",
+ "copy_number": "0835 628190"
+}
