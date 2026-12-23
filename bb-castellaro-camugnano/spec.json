@@ -1,0 +1,214 @@
+{
+ "settore": "bnb",
+ "stile": "classico",
+ "hero": "hero.jpg",
+ "slug": "bb-castellaro-camugnano",
+ "name": "B&B Castellaro",
+ "short": "Castellaro",
+ "wa": "393333931748",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f6f3ea",
+  "ink": "#27301f",
+  "mute": "#667058",
+  "line": "#e1dccb",
+  "c": "#5d7a3a",
+  "c2": "#7a9a52",
+  "a": "#b8742f",
+  "navy": "#27301f",
+  "sun": "#ecd8a0"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il B&B"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Camugnano (BO)",
+  "Pet friendly",
+  "Bike friendly"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "Castellaro",
+ "logo_sub": "Burzanella · Camugnano · Bologna",
+ "eyebrow": "Burzanella · Appennino bolognese",
+ "h1": "Un casale nell'Appennino, tra natura e colazione a chilometro zero",
+ "lead": "Camere doppie e singola in un casale di Burzanella, con colazione a base di prodotti dell'orto e dell'area agricola, glamping e accoglienza per cani e biciclette.",
+ "marquee": [
+  "Appennino",
+  "Pet friendly",
+  "Bike friendly",
+  "Glamping",
+  "Burzanella"
+ ],
+ "toggle": {
+  "eyebrow": "Il B&B",
+  "title": "Camera o glamping?",
+  "a": {
+   "tab": "Le camere",
+   "img": "a.jpg",
+   "text": "Due camere doppie espandibili a 3 posti letto e una singola, con bagno esclusivo per gli ospiti al piano delle camere.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "Glamping",
+   "img": "b.jpg",
+   "text": "Tende igloo da 3 posti, due comodi, da noleggiare a chi è senza tenda, nell'area esterna del B&B.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Il casale B&B Castellaro",
+  "eyebrow": "Il B&B",
+  "title": "Colazione a chilometro zero",
+  "text": "La colazione si fa nella taverna al piano terra con prodotti dell'area agricola: pane e dolci con farina di grano antico macinato a pietra, frutti di bosco, la mela rosa romana e prodotti dell'orto.",
+  "facts": [
+   "<b>Pet friendly</b>: cani in camera",
+   "<b>Bike friendly</b>: noleggio e-bike e garage bici",
+   "<b>Glamping</b> e piazzole tende"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Con chi viaggi?",
+  "o1": [
+   [
+    "In coppia",
+    "Camera doppia",
+    "Camera doppia con colazione compresa."
+   ],
+   [
+    "Con il cane",
+    "Pet friendly",
+    "I cani dormono in camera e c'è un grande recinto."
+   ],
+   [
+    "In bici",
+    "Bike friendly",
+    "Garage bici e noleggio e-bike e MTB."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Colazione",
+    "Taverna al piano terra, prodotti a chilometro zero."
+   ],
+   [
+    "Natura",
+    "Area relax con lettini e ping pong sotto il portico."
+   ],
+   [
+    "Dormire fuori",
+    "Glamping e piazzole per tende."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il B&B",
+ "gal_title": "La casa e l'area esterna",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Il bagno",
+   "camere",
+   "Bagno per gli ospiti"
+  ],
+  [
+   "g02.jpg",
+   "Il bagno",
+   "camere",
+   "Bagno con doccia"
+  ],
+  [
+   "g03.jpg",
+   "Taverna",
+   "camere",
+   "Interni del casale"
+  ],
+  [
+   "g04.jpg",
+   "Sala",
+   "camere",
+   "La sala da pranzo"
+  ],
+  [
+   "g05.jpg",
+   "Cucina",
+   "camere",
+   "La cucina con camino"
+  ],
+  [
+   "g06.jpg",
+   "Glamping",
+   "camere",
+   "Tende igloo"
+  ],
+  [
+   "g07.jpg",
+   "Glamping",
+   "camere",
+   "Il prato con le tende"
+  ],
+  [
+   "g08.jpg",
+   "Ping pong",
+   "camere",
+   "Tavolo da ping pong sotto il portico"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Burzanella",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>B&B Castellaro</b>, Località Pianaccia 49, Burzanella, 40032 Camugnano (BO)",
+  "<b>Riccardo 333 393 1748</b> · Enrica 328 943 4080",
+  "info@riccardofioravanti.com",
+  "Colazione inclusa, cani ammessi"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=B%26B+Castellaro+Burzanella+Camugnano"
+  ],
+  [
+   "Sito attuale",
+   "https://bebcastellaro.wordpress.com/"
+  ]
+ ],
+ "tel_href": "393333931748",
+ "copy_number": "333 393 1748"
+}
