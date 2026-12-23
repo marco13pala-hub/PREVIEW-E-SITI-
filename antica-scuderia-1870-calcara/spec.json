@@ -1,0 +1,189 @@
+{
+ "settore": "ristorante",
+ "stile": "classico",
+ "hero": "sala-bottiglie.jpg",
+ "slug": "antica-scuderia-1870-calcara",
+ "name": "Antica Scuderia 1870",
+ "short": "Antica Scuderia",
+ "wa": "393345018468",
+ "fonts": [
+  "Cormorant Garamond",
+  "Jost"
+ ],
+ "colors": {
+  "bg": "#faf7f2",
+  "ink": "#231d1a",
+  "mute": "#6a5e56",
+  "line": "#e8dfd2",
+  "c": "#7a2e3b",
+  "c2": "#963f50",
+  "a": "#8a7a4a",
+  "navy": "#1e1816",
+  "sun": "#e8cf9a"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Calcara · Valsamoggia (BO)",
+  "Pesce e cucina di terra",
+  "Pane e pasta fresca"
+ ],
+ "logo_img": null,
+ "logo_top": "Ristorante",
+ "logo_name": "Antica Scuderia 1870",
+ "logo_sub": "Calcara · Valsamoggia",
+ "eyebrow": "Calcara · Valsamoggia · Bologna",
+ "h1": "Un'antica scuderia, rinata come ristorante",
+ "lead": "A 13 km da Bologna, a ridosso di Villa Bianconi: piatti di mare e di terra, pane e pasta fresca fatti ogni giorno.",
+ "marquee": [
+  "Crudità di mare",
+  "Pasta fresca",
+  "Pane fatto in casa",
+  "Calcara",
+  "Antica Scuderia 1870"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Il piatto o la sala?",
+  "a": {
+   "tab": "Il mare",
+   "img": "crudo.jpg",
+   "text": "Degustazione di crudità, tartare di ricciola, gamberi rossi di Mazara, tagliolini al nero di seppia.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Le sale",
+   "img": "credenza.jpg",
+   "text": "Sale con camino, credenza in legno e volte in mattoni, e un portico per i giorni di bel tempo.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "tavolata.jpg",
+  "alt": "La lunga tavolata apparecchiata nella sala",
+  "eyebrow": "Il locale",
+  "title": "Accogliente, caldo, elegante ma informale",
+  "text": "Il locale era la scuderia di Villa Bianconi, edificata in stile palladiano verso la metà del 1700, e oggi, dopo un attento restauro, è rinata. Eleonora, Elvira e Sergio ne sono l'anima: la chef Eleonora inventa i piatti, mentre lei ed Elvira ogni giorno impastano uova, farina e tradizione per il pane e la pasta fresca.",
+  "facts": [
+   "A <b>13 km</b> da Bologna, sul Samoggia",
+   "<b>Pane e pasta fresca</b> fatti in casa",
+   "Proposte del giorno che cambiano <b>ogni 15 giorni</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Il mare",
+    "Crudità e pesce",
+    "Degustazione di crudità, tartare di ricciola, pescato del giorno."
+   ],
+   [
+    "La pasta",
+    "Pasta fresca",
+    "Tortello con crema di ricotta, tagliolini al nero di seppia, fagottini al Parmigiano Reggiano."
+   ],
+   [
+    "La carne",
+    "Un secondo di terra",
+    "Tartare di filetto, millefoglie di filetto, petto di germano reale."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Un tavolo in sala, tra le volte in mattoni."
+   ],
+   [
+    "Con amici",
+    "Per tavolate numerose si richiede un menù degustazione."
+   ],
+   [
+    "In famiglia",
+    "C'è anche il portico, per i giorni di bel tempo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina",
+ "gal_title": "Il locale e i piatti",
+ "cats": [
+  [
+   "locale",
+   "Il locale"
+  ]
+ ],
+ "gallery": [
+  [
+   "camino.jpg",
+   "Il camino",
+   "locale",
+   "La sala con il camino e i divani"
+  ],
+  [
+   "sala-rotonda.jpg",
+   "Il tavolo rotondo",
+   "locale",
+   "Tavolo rotondo apparecchiato"
+  ],
+  [
+   "sala-volte.jpg",
+   "Sotto le volte",
+   "locale",
+   "Sala con i tavoli apparecchiati e luci calde"
+  ],
+  [
+   "insegna.jpg",
+   "L'insegna",
+   "locale",
+   "L'insegna Antica Scuderia tra le rose"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://ristoranteanticascuderia1870.webnode.it/menu/",
+ "menu_sub": "Piatti di mare e di terra. Hai un'allergia? Chiedi al personale.",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Calcara, vicino a Villa Bianconi",
+ "visit_img": "portico.jpg",
+ "info": [
+  "<b>Via Cassola 40/c</b>, Calcara, 40053 Valsamoggia (BO)",
+  "<b>Tel. 334 501 8468</b> · 366 111 2166",
+  "cintisergio1951@gmail.com",
+  "Aperti a pranzo e a cena, chiuso il martedì · è gradita la prenotazione"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Antica+Scuderia+1870+Via+Cassola+40+Calcara+Valsamoggia"
+  ],
+  [
+   "Sito attuale",
+   "https://ristoranteanticascuderia1870.webnode.it/"
+  ]
+ ],
+ "tel_href": "393345018468",
+ "copy_number": "334 501 8468"
+}
