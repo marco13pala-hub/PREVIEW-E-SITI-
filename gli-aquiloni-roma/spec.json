@@ -1,0 +1,195 @@
+{
+ "settore": "ristorante",
+ "stile": "editoriale",
+ "hero": "braceria.jpg",
+ "slug": "gli-aquiloni-roma",
+ "name": "GliAquiloni Pizzeria Bisteccheria Ristorante",
+ "short": "Gli Aquiloni",
+ "wa": "390687131037",
+ "fonts": [
+  "Oswald",
+  "Inter"
+ ],
+ "colors": {
+  "bg": "#f7f4ed",
+  "ink": "#1c1a17",
+  "mute": "#655e55",
+  "line": "#e5ddcf",
+  "c": "#b3261e",
+  "c2": "#cf3b31",
+  "a": "#2e7d4f",
+  "navy": "#18241b",
+  "sun": "#f2c36b"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Roma · Montesacro",
+  "Pizzeria, bisteccheria, ristorante",
+  "Parcheggio riservato"
+ ],
+ "logo_img": null,
+ "logo_top": "Pizzeria Bisteccheria",
+ "logo_name": "Gli Aquiloni",
+ "logo_sub": "Roma · Montesacro",
+ "eyebrow": "Via dell'Ateneo Salesiano 82 · Roma",
+ "h1": "Mangiare bene in amicizia",
+ "lead": "Pizza, carne alla brace e oltre 100 voci di menù, dentro il circolo sportivo SPES Montesacro: parcheggio riservato, verde e posti all'aperto in estate.",
+ "marquee": [
+  "Pizzeria",
+  "Bisteccheria",
+  "Arrosticini abruzzesi",
+  "Calcetto e cena",
+  "Montesacro"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza o carne alla brace?",
+  "a": {
+   "tab": "La pizza",
+   "img": "pizza-rucola.jpg",
+   "text": "Pizza fatta con la farina 5stagioni, la stessa del pane fatto in casa, con ingredienti trattati nel rispetto delle ricette originali.",
+   "btn": "Prenota una pizza"
+  },
+  "b": {
+   "tab": "La carne",
+   "img": "filetto.jpg",
+   "text": "Carne di mucca scottona piemontese, dai filetti alle tagliate agli hamburger, e arrosticini abruzzesi.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "campo.jpg",
+  "alt": "Il campo in erba artificiale del circolo",
+  "eyebrow": "Il locale",
+  "title": "Calcetto e cena, tra amici",
+  "text": "Gli Aquiloni è aperto dal 2008 nel circolo sportivo sede della SPES Montesacro, 110 anni di storia romana. Ampio parcheggio riservato, tanto verde e tanto spazio per mangiare all'aperto in estate; i campi in erba artificiale ne fanno un punto di riferimento per serate di calcetto e cena e per le feste dei bambini.",
+  "facts": [
+   "Aperti dal <b>2008</b>",
+   "Oltre <b>100 voci</b> sul menù",
+   "<b>Parcheggio</b> riservato e posti all'aperto"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza",
+    "Una pizza",
+    "Con la farina 5stagioni: scegli dal menù del sito."
+   ],
+   [
+    "La carne",
+    "Carne alla brace",
+    "Tagliate e filetti di scottona piemontese, hamburger e arrosticini abruzzesi."
+   ],
+   [
+    "Un primo",
+    "Un piatto di pasta",
+    "Carbonara con uova di galline allevate a mais, bombolotti con broccoli e guanciale croccante."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "Con amici",
+    "Calcetto e cena: il campo si prenota con la pizza."
+   ],
+   [
+    "In famiglia",
+    "Verde, spazio all'aperto e feste dei bambini."
+   ],
+   [
+    "In coppia",
+    "Un tagliere di salumi e pecorini abruzzesi da dividere."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina",
+ "gal_title": "Piatti e locale",
+ "cats": [
+  [
+   "piatti",
+   "Piatti"
+  ]
+ ],
+ "gallery": [
+  [
+   "tagliere.jpg",
+   "Il tagliere",
+   "piatti",
+   "Tagliere di salumi e formaggi"
+  ],
+  [
+   "pizza.jpg",
+   "Con il wurstel",
+   "piatti",
+   "Pizza con wurstel e olive"
+  ],
+  [
+   "pasta-guanciale.jpg",
+   "Broccoli e guanciale",
+   "piatti",
+   "Pasta con broccoli e guanciale croccante"
+  ],
+  [
+   "bucatini.jpg",
+   "I bucatini",
+   "piatti",
+   "Bucatini al sugo con un bicchiere di vino"
+  ],
+  [
+   "prosciutto.jpg",
+   "Il prosciutto",
+   "piatti",
+   "Piatto con prosciutto e gamberi"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://pizzeriagliaquiloni.webnode.it/menu/",
+ "menu_sub": "Le proposte del mese e il menù. Hai un'allergia? Chiedi al personale.",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Montesacro, nel circolo SPES",
+ "visit_img": "sala.jpg",
+ "info": [
+  "<b>Via dell'Ateneo Salesiano 82</b>, 00139 Roma (RM)",
+  "<b>Tel. 06 8713 1037</b>",
+  "risto.gliaquiloni@gmail.com",
+  "È gradita la prenotazione"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Gli+Aquiloni+Via+dell'Ateneo+Salesiano+82+Roma"
+  ],
+  [
+   "Sito attuale",
+   "https://pizzeriagliaquiloni.webnode.it/"
+  ]
+ ],
+ "tel_href": "390687131037",
+ "copy_number": "06 8713 1037"
+}
