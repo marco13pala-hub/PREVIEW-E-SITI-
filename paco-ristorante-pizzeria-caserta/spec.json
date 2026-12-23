@@ -1,0 +1,215 @@
+{
+ "settore": "pizzeria",
+ "stile": "vetrina",
+ "hero": "pizza-prosciutto.jpg",
+ "slug": "paco-ristorante-pizzeria-caserta",
+ "name": "Paco Ristorante Pizzeria",
+ "short": "Paco",
+ "wa": "393346119662",
+ "fonts": [
+  "Fraunces",
+  "Inter"
+ ],
+ "colors": {
+  "bg": "#faf6ef",
+  "ink": "#201b17",
+  "mute": "#6a5f55",
+  "line": "#eadfce",
+  "c": "#b83a2a",
+  "c2": "#d2503b",
+  "a": "#2f7d6b",
+  "navy": "#1f1a16",
+  "sun": "#f3c46b"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Caserta (CE)",
+  "Pizza napoletana e cucina mediterranea",
+  "Viale Paul Harris"
+ ],
+ "logo_img": null,
+ "logo_top": "Ristorante Pizzeria",
+ "logo_name": "Paco",
+ "logo_sub": "Caserta",
+ "eyebrow": "Viale Paul Harris · Caserta",
+ "h1": "Pizza napoletana e piatti di mare, a Caserta",
+ "lead": "Pizze con il cornicione alto, paccheri, linguine alle vongole e grigliate: la cucina di Paco, tra pizza napoletana e cucina mediterranea.",
+ "marquee": [
+  "Pizza napoletana",
+  "Cucina mediterranea",
+  "Piatti di mare",
+  "Caserta",
+  "Paco"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza o piatti di mare?",
+  "a": {
+   "tab": "La pizza",
+   "img": "margherita.jpg",
+   "text": "Pizza napoletana con il cornicione ben cotto: dalla margherita con basilico a quella con prosciutto, rucola e pomodorini gialli.",
+   "btn": "Prenota una pizza"
+  },
+  "b": {
+   "tab": "I piatti",
+   "img": "paccheri.jpg",
+   "text": "Cucina mediterranea con paccheri, gnocchi con le cozze, linguine alle vongole e fritto di mare.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "sala.jpg",
+  "alt": "La sala di Paco con i tavoli apparecchiati",
+  "eyebrow": "Il locale",
+  "title": "Un posto accogliente per coppie, famiglie e comitive",
+  "text": "Paco è un ristorante pizzeria dove vivere la convivialità a pranzo e a cena: pizza napoletana, piatti della cucina mediterranea e una selezione di vini e bibite. In sala si guardano le partite più importanti e c'è il Wi-Fi gratuito.",
+  "facts": [
+   "Pizza <b>napoletana</b> e cucina mediterranea",
+   "<b>Wi-Fi gratuito</b> e carte di credito",
+   "Seggiolone per i bambini e <b>accesso agevole</b> per i disabili"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza",
+    "Una pizza napoletana",
+    "Margherita, funghi, prosciutto e rucola: scegli dal menù del sito."
+   ],
+   [
+    "Il mare",
+    "Un piatto di mare",
+    "Paccheri, linguine alle vongole, gnocchi con le cozze, fritto di mare."
+   ],
+   [
+    "Un dolce",
+    "Per finire",
+    "Dalla torta alle fragole agli altri dolci della casa."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Un tavolo in sala per una cena in due."
+   ],
+   [
+    "Con amici",
+    "Pizze al centro del tavolo e le partite in sala."
+   ],
+   [
+    "In famiglia",
+    "C'è il seggiolone per i più piccoli."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla cucina di Paco",
+ "gal_title": "Pizze, piatti e locale",
+ "cats": [
+  [
+   "pizza",
+   "Pizze"
+  ],
+  [
+   "piatti",
+   "Piatti"
+  ],
+  [
+   "locale",
+   "Il locale"
+  ]
+ ],
+ "gallery": [
+  [
+   "pizza-funghi.jpg",
+   "Con i funghi",
+   "pizza",
+   "Pizza bianca con funghi e pomodorini"
+  ],
+  [
+   "gnocchi-cozze.jpg",
+   "Gnocchi e cozze",
+   "piatti",
+   "Gnocchi con le cozze"
+  ],
+  [
+   "linguine-vongole.jpg",
+   "Linguine alle vongole",
+   "piatti",
+   "Linguine con vongole e pomodorini"
+  ],
+  [
+   "fritto-di-mare.jpg",
+   "Frutti di mare",
+   "piatti",
+   "Piatto di crostacei, cozze e polpo"
+  ],
+  [
+   "grigliata-verdure.jpg",
+   "Alla griglia",
+   "piatti",
+   "Verdure e carne alla griglia"
+  ],
+  [
+   "torta-fragole.jpg",
+   "Torta alle fragole",
+   "piatti",
+   "Torta decorata con fragole fresche"
+  ],
+  [
+   "buffet.jpg",
+   "Il buffet",
+   "locale",
+   "Buffet di antipasti in sala"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://paco-ristorante-pizzeria.webnode.it/menu/",
+ "menu_sub": "Pizze, piatti e bevande. Hai un'allergia? Chiedi al personale.",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Caserta, in Viale Paul Harris",
+ "visit_img": "sala-feste.jpg",
+ "info": [
+  "<b>Viale Paul Harris snc</b>, 81100 Caserta (CE)",
+  "<b>Tel. 0823 1607216</b>",
+  "Cellulare 334 611 9662 · gallo.pasquale71@gmail.com",
+  "Si organizzano feste e compleanni nel locale"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Paco+Ristorante+Pizzeria+Viale+Paul+Harris+Caserta"
+  ],
+  [
+   "Sito attuale",
+   "https://paco-ristorante-pizzeria.webnode.it/"
+  ]
+ ],
+ "tel_href": "3908231607216",
+ "copy_number": "0823 1607216"
+}
