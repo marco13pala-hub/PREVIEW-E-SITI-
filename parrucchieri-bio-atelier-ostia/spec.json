@@ -1,0 +1,212 @@
+{
+ "settore": "parrucchiere",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "parrucchieri-bio-atelier-ostia",
+ "name": "Parrucchieri Bio Atelier",
+ "short": "Bio Atelier",
+ "wa": "390665499565",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#faf6f3",
+  "ink": "#1f1a1c",
+  "mute": "#6f6669",
+  "line": "#e8dfdc",
+  "c": "#7a4b6b",
+  "c2": "#96628a",
+  "a": "#b08a4e",
+  "navy": "#231a22",
+  "sun": "#ecd7ae"
+ },
+ "nav": [
+  [
+   "locale",
+   "I trattamenti"
+  ],
+  [
+   "storia",
+   "Il salone"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Ostia (RM)",
+  "Colore su misura",
+  "Extension V-Light"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Parrucchieri",
+ "logo_name": "Bio Atelier",
+ "logo_sub": "Atelier del capello · Ostia",
+ "eyebrow": "Ostia · Atelier del Capello",
+ "h1": "Colore su misura e extension invisibili",
+ "lead": "Consulenza personalizzata, formule colore su misura e trattamenti di precisione in un ambiente curato nei minimi dettagli, a Ostia.",
+ "marquee": [
+  "Colore su misura",
+  "V-Light",
+  "Extension",
+  "Taglio e piega",
+  "Ostia"
+ ],
+ "toggle": {
+  "eyebrow": "I trattamenti",
+  "title": "Colore o extension?",
+  "a": {
+   "tab": "Colore e taglio",
+   "img": "a.jpg",
+   "text": "Consulenza su misura e formule colore personalizzate, per un risultato pensato sui tuoi capelli.",
+   "btn": "Prenota il tuo appuntamento"
+  },
+  "b": {
+   "tab": "Extension V-Light",
+   "img": "b.jpg",
+   "text": "Tecnologia LED/UV e adesivo ultrasottile: giunzioni microscopiche e piatte, per un effetto naturale.",
+   "btn": "Chiedi la consulenza V-Light"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Applicazione delle extension V-Light",
+  "eyebrow": "Il salone",
+  "title": "Lara, Marco ed Elena",
+  "text": "Un atelier del capello a Ostia dove ogni cliente ha una consulenza su misura: colore, cura e la novità delle extension invisibili con tecnologia V-Light.",
+  "facts": [
+   "<b>Colore</b> su misura",
+   "<b>V-Light</b>: extension invisibili",
+   "<b>Aperti</b> anche domenica e lunedì a dicembre"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un nuovo colore",
+    "Colore",
+    "Formule personalizzate dopo una consulenza."
+   ],
+   [
+    "Più lunghezza o volume",
+    "V-Light",
+    "Extension invisibili con adesivo ultrasottile."
+   ],
+   [
+    "Un taglio",
+    "Taglio",
+    "Scegli il look insieme a loro."
+   ]
+  ],
+  "q2": "Quando passi?",
+  "o2": [
+   [
+    "Martedì–Sabato",
+    "Dalle 9:00 alle 19:00."
+   ],
+   [
+    "Domenica",
+    "A dicembre il salone è aperto."
+   ],
+   [
+    "Lunedì",
+    "A dicembre il salone è aperto."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Nel salone",
+ "gal_title": "I lavori",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "lavori",
+   "I lavori"
+  ],
+  [
+   "vlight",
+   "V-Light"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Luce UV",
+   "vlight",
+   "Applicazione con la lampada LED/UV"
+  ],
+  [
+   "g02.jpg",
+   "Giunzione",
+   "vlight",
+   "Particolare dell'applicazione delle extension"
+  ],
+  [
+   "g03.jpg",
+   "Acconciatura",
+   "lavori",
+   "Acconciatura raccolta con onde"
+  ],
+  [
+   "g04.jpg",
+   "Dettaglio",
+   "lavori",
+   "Dalla galleria dei lavori del salone"
+  ],
+  [
+   "g05.jpg",
+   "Dettaglio",
+   "lavori",
+   "Dalla galleria dei lavori del salone"
+  ],
+  [
+   "g06.jpg",
+   "Dettaglio",
+   "lavori",
+   "Dalla galleria dei lavori del salone"
+  ],
+  [
+   "g07.jpg",
+   "Dettaglio",
+   "lavori",
+   "Dalla galleria dei lavori del salone"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Ostia, in Viale delle Repubbliche Marinare",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Viale delle Repubbliche Marinare 47</b>, Ostia (RM)",
+  "<b>Tel. 06 65499565</b>",
+  "parrucchieribioatelier@gmail.com",
+  "Orari: martedì–sabato 9:00–19:00 · a dicembre aperti anche domenica e lunedì"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Viale+delle+Repubbliche+Marinare+47+Ostia"
+  ],
+  [
+   "Sito attuale",
+   "https://www.parrucchieribioatelier.altervista.org/"
+  ]
+ ],
+ "tel_href": "390665499565",
+ "copy_number": "06 65499565"
+}
