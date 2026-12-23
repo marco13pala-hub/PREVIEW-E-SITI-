@@ -1,0 +1,258 @@
+{
+ "settore": "parrucchiere",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "piero-caccamo-palermo",
+ "name": "Piero Caccamo Parrucchieri",
+ "short": "Piero Caccamo",
+ "wa": "393739007116",
+ "fonts": [
+  "Gloock",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f6f4f0",
+  "ink": "#16191b",
+  "mute": "#5f666a",
+  "line": "#e1ddd5",
+  "c": "#1b6670",
+  "c2": "#2a808b",
+  "a": "#a8793a",
+  "navy": "#101719",
+  "sun": "#e8cf9f"
+ },
+ "nav": [
+  [
+   "locale",
+   "Il salone"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Palermo",
+  "Uomo e donna",
+  "Viale Strasburgo 189"
+ ],
+ "logo_img": null,
+ "logo_top": "Parrucchieri",
+ "logo_name": "Piero Caccamo",
+ "logo_sub": "Viale Strasburgo · Palermo",
+ "eyebrow": "Palermo · dal 1975",
+ "h1": "Un salone di bellezza uomo e donna, dal 1975",
+ "lead": "Piero Caccamo Parrucchieri è in viale Strasburgo a Palermo: capelli donna, capelli uomo, trattamenti estetici e solarium.",
+ "marquee": [
+  "Capelli donna",
+  "Capelli uomo",
+  "Trattamenti estetici",
+  "Solarium",
+  "Palermo"
+ ],
+ "toggle": {
+  "eyebrow": "Il salone",
+  "title": "Uomo o donna?",
+  "a": {
+   "tab": "Capelli uomo",
+   "img": "a.jpg",
+   "text": "Esaltare la bellezza dell'uomo è diventata un'esigenza, un vero e proprio rituale.",
+   "btn": "Prenota un appuntamento"
+  },
+  "b": {
+   "tab": "Capelli donna",
+   "img": "b.jpg",
+   "text": "Ogni donna è un pianeta meraviglioso da scoprire, da curare ma soprattutto da interpretare al meglio.",
+   "btn": "Prenota un appuntamento"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Un parrucchiere taglia i capelli a un cliente in salone",
+  "eyebrow": "La storia",
+  "title": "Nato nel 1975, oggi con i figli Giulio e Mauro",
+  "text": "Il salone è nato nel 1975 in viale Strasburgo. Nel 1991 Piero si è trasferito in un locale più ampio, nella stessa zona, e oggi lavora con i figli Giulio e Mauro, anch'essi tecnici specializzati.",
+  "facts": [
+   "<b>Dal 1975</b> a Palermo",
+   "<b>Uomo e donna</b>",
+   "Anche <b>solarium</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa cerchi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Capelli uomo",
+    "Capelli uomo",
+    "Tagli e cura per l'uomo, anche barba."
+   ],
+   [
+    "Capelli donna",
+    "Capelli donna",
+    "Taglio e colore, interpretati su di te."
+   ],
+   [
+    "Trattamenti",
+    "Trattamenti estetici",
+    "Per donne e uomini che vogliono sentirsi in armonia con il proprio corpo."
+   ]
+  ],
+  "q2": "Come prenoti?",
+  "o2": [
+   [
+    "Telefono",
+    "Chiama lo 091 520307."
+   ],
+   [
+    "WhatsApp",
+    "Scrivi al 373 900 7116."
+   ],
+   [
+    "Di persona",
+    "Passa in viale Strasburgo 189."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal salone",
+ "gal_title": "Il salone e il lavoro",
+ "cats": [
+  [
+   "salone",
+   "Il salone"
+  ],
+  [
+   "uomo",
+   "Uomo"
+  ],
+  [
+   "donna",
+   "Donna"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "La sala",
+   "salone",
+   "La sala del salone con le poltrone e gli scaffali dei prodotti"
+  ],
+  [
+   "g2.jpg",
+   "Il benessere",
+   "salone",
+   "La parete con la scritta il vostro benessere nelle nostre mani"
+  ],
+  [
+   "g3.jpg",
+   "Taglio e barba",
+   "uomo",
+   "Taglio su un cliente con la barba"
+  ],
+  [
+   "g4.jpg",
+   "Al lavoro",
+   "uomo",
+   "Un parrucchiere al lavoro davanti alla tenda con il logo"
+  ],
+  [
+   "g5.jpg",
+   "Colore",
+   "uomo",
+   "Applicazione del colore su capelli biondi"
+  ],
+  [
+   "g6.jpg",
+   "Rasatura",
+   "uomo",
+   "Rifinitura con il rasoio su un cliente sdraiato"
+  ],
+  [
+   "g7.jpg",
+   "Piega",
+   "uomo",
+   "Asciugatura di un taglio con ciuffo chiaro"
+  ],
+  [
+   "g8.jpg",
+   "Con lo staff",
+   "uomo",
+   "Un cliente con ricci biondi e il parrucchiere in posa"
+  ],
+  [
+   "g9.jpg",
+   "Capelli decolorati",
+   "uomo",
+   "Taglio sfumato con capelli decolorati"
+  ],
+  [
+   "g10.jpg",
+   "Capelli lunghi",
+   "donna",
+   "Capelli lunghi al lavaggio"
+  ],
+  [
+   "g11.jpg",
+   "Ricci",
+   "donna",
+   "Capelli lunghi e ricci biondi"
+  ],
+  [
+   "g12.jpg",
+   "La poltrona",
+   "salone",
+   "Dettaglio di una poltrona con il logo Piero Caccamo"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [
+  [
+   "Professionalità, bravura, simpatia e relax contraddistinguono questo splendido Salone di bellezza.",
+   "Rossella Ferro · dal sito del salone"
+  ],
+  [
+   "Personale altamente consigliato e tagli sempre alla moda.",
+   "Giuseppe Valenti · dal sito del salone"
+  ],
+  [
+   "Cordiali, gentili e tagli sempre perfetti.",
+   "Angelo Fiorelli · dal sito del salone"
+  ]
+ ],
+ "rev_lead": "Le parole dei clienti, riprese dal sito del salone.",
+ "menu_url": "https://pierocaccamoparrucchieri.webnode.it/",
+ "menu_sub": "Il sito attuale del salone, con servizi e listino.",
+ "menu_btn": "Vedi il sito attuale",
+ "visit_title": "A Palermo, in viale Strasburgo",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Viale Strasburgo 189</b>, Palermo",
+  "<b>Tel. 091 520307</b> · 373 900 7116",
+  "Lun-Gio 8:30-18:30 · Ven-Sab 9-19",
+  "pgmsrl@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Viale+Strasburgo+189+Palermo"
+  ],
+  [
+   "Sito attuale",
+   "https://pierocaccamoparrucchieri.webnode.it/"
+  ]
+ ],
+ "tel_href": "393739007116",
+ "copy_number": "373 900 7116"
+}
