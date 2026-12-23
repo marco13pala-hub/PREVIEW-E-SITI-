@@ -1,0 +1,190 @@
+{
+ "settore": "parrucchiere",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "marcello-viggiano-parrucchiere-torino",
+ "name": "Marcello Viggiano Parrucchiere",
+ "short": "Viggiano",
+ "wa": "393475207694",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f8f6f4",
+  "ink": "#1d1b1e",
+  "mute": "#6d6870",
+  "line": "#e5e0e3",
+  "c": "#3a4a6b",
+  "c2": "#52668f",
+  "a": "#b8913a",
+  "navy": "#1d1b1e",
+  "sun": "#ecd9ae"
+ },
+ "nav": [
+  [
+   "locale",
+   "I trattamenti"
+  ],
+  [
+   "storia",
+   "Il salone"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Torino",
+  "Donna e uomo",
+  "Prodotti professionali"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Parrucchiere",
+ "logo_name": "Marcello Viggiano",
+ "logo_sub": "Strada della Venaria · Torino",
+ "eyebrow": "Torino · Parrucchiere donna e uomo",
+ "h1": "Se ami i tuoi capelli, trattali bene",
+ "lead": "Tagli, colori, shatush e permanente Ondesse, con prodotti professionali, nel salone di Marcello Viggiano a Torino.",
+ "marquee": [
+  "Taglio",
+  "Colore",
+  "Shatush",
+  "Permanente",
+  "Torino"
+ ],
+ "toggle": {
+  "eyebrow": "I trattamenti",
+  "title": "Taglio o permanente?",
+  "a": {
+   "tab": "Taglio e colore",
+   "img": "a.jpg",
+   "text": "Tagli corti e lunghi, uomo e donna, shatush e colori.",
+   "btn": "Prenota il tuo taglio"
+  },
+  "b": {
+   "tab": "Permanente Ondesse",
+   "img": "b.jpg",
+   "text": "Sistema ondulante modulare, personalizzabile in base al capello e al risultato.",
+   "btn": "Chiedi informazioni"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Un lavoro del salone",
+  "eyebrow": "Il salone",
+  "title": "Marcello Viggiano Parrucchiere",
+  "text": "Un salone a Torino per donna e uomo: prodotti professionali, la linea vegana Maqui 3 di Echosline e la permanente Ondesse.",
+  "facts": [
+   "<b>Donna</b> e uomo",
+   "<b>Maqui 3</b> linea vegana",
+   "<b>Ondesse</b> permanente"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un taglio",
+    "Taglio",
+    "Corto o lungo, per uomo e donna."
+   ],
+   [
+    "Un colore",
+    "Colore",
+    "Shatush e colori con prodotti professionali."
+   ],
+   [
+    "Ricci stupendi",
+    "Ondesse",
+    "Permanente modulare ad alta tecnologia."
+   ]
+  ],
+  "q2": "Come prenoti?",
+  "o2": [
+   [
+    "Telefono",
+    "Chiama il salone."
+   ],
+   [
+    "WhatsApp",
+    "Scrivi al salone."
+   ],
+   [
+    "Di persona",
+    "Strada della Venaria 104."
+   ]
+  ]
+ },
+ "gal_eyebrow": "I lavori",
+ "gal_title": "Capelli ricci",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "lavori",
+   "I lavori"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Ricci",
+   "lavori",
+   "Taglio su capelli ricci"
+  ],
+  [
+   "g02.jpg",
+   "Ricci",
+   "lavori",
+   "Taglio su capelli ricci"
+  ],
+  [
+   "g03.jpg",
+   "Ricci",
+   "lavori",
+   "Taglio su capelli ricci"
+  ],
+  [
+   "g04.jpg",
+   "Ricci",
+   "lavori",
+   "Taglio su capelli ricci"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Torino, in Strada della Venaria",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Strada della Venaria 104</b>, Torino",
+  "<b>Tel. 011 226 4432 · 347 520 7694</b>",
+  "viggianomarcello@libero.it",
+  "Info e prenotazioni anche su WhatsApp"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Strada+della+Venaria+104+Torino"
+  ],
+  [
+   "Sito attuale",
+   "https://marcelloviggiano.jimdofree.com/"
+  ]
+ ],
+ "tel_href": "393475207694",
+ "copy_number": "347 520 7694"
+}
