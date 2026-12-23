@@ -1,0 +1,229 @@
+{
+ "settore": "bnb",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "bb-san-marco-ascoli-piceno",
+ "name": "B&B San Marco",
+ "short": "San Marco",
+ "wa": "393347396965",
+ "fonts": [
+  "DM Serif Display",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fbf7f1",
+  "ink": "#23262b",
+  "mute": "#666b70",
+  "line": "#e9e0d3",
+  "c": "#a8342b",
+  "c2": "#c24a3f",
+  "a": "#1f7a7a",
+  "navy": "#1d2a33",
+  "sun": "#f0cf9c"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il B&B"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Ascoli Piceno (AP)",
+  "3 camere con bagno privato",
+  "Wi-Fi gratuito"
+ ],
+ "logo_img": null,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "San Marco",
+ "logo_sub": "Ascoli Piceno",
+ "eyebrow": "Ascoli Piceno · Marche",
+ "h1": "Un B&B moderno e accogliente ad Ascoli Piceno",
+ "lead": "Tre camere ciascuna con bagno privato, a 5 minuti dalla stazione e a 12 minuti a piedi dal centro storico e dalle principali attrazioni.",
+ "marquee": [
+  "Ascoli Piceno",
+  "Camere",
+  "Bagno privato",
+  "Wi-Fi gratuito",
+  "Centro storico"
+ ],
+ "toggle": {
+  "eyebrow": "Le camere",
+  "title": "Doppia o tripla?",
+  "a": {
+   "tab": "Camera doppia",
+   "img": "a.jpg",
+   "text": "Camera doppia con bagno privato, per due persone.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "Camera tripla",
+   "img": "b.jpg",
+   "text": "Camera tripla con bagno privato, per tre persone.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Cucina del B&B",
+  "eyebrow": "Il B&B",
+  "title": "Una struttura moderna e accogliente",
+  "text": "Il B&B San Marco si trova di fronte alla Clinica San Marco, a 5 minuti dalla stazione ferroviaria. Per i soggiorni di una settimana sono comprese nel prezzo la pulizia della camera e il cambio della biancheria a metà settimana.",
+  "facts": [
+   "<b>3 camere</b>, ognuna con bagno privato",
+   "<b>Check-in</b> 17:00-22:00",
+   "<b>Bambini</b> sotto i 3 anni gratis"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "In quanti siete?",
+  "o1": [
+   [
+    "In due",
+    "Camera doppia",
+    "Con bagno privato."
+   ],
+   [
+    "In tre",
+    "Camera tripla",
+    "Con bagno privato."
+   ],
+   [
+    "Da solo",
+    "Camera doppia per una persona",
+    "Con bagno privato."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Colazione",
+    "Dalle 7:30 alle 9:00 al bar ristorante adiacente convenzionato."
+   ],
+   [
+    "Parcheggio",
+    "Parcheggio gratuito nelle vicinanze, in un ampio piazzale a circa 50 metri."
+   ],
+   [
+    "Centro",
+    "A 12 minuti a piedi dal centro storico."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il B&B",
+ "gal_title": "Camere e ambienti",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ],
+  [
+   "esterni",
+   "Fuori"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Camera rossa",
+   "camere",
+   "Camera con letto in ferro battuto e pareti rosse"
+  ],
+  [
+   "g02.jpg",
+   "Bagno",
+   "camere",
+   "Bagno con doccia e vasca"
+  ],
+  [
+   "g03.jpg",
+   "Letti singoli",
+   "camere",
+   "Camera con due letti singoli"
+  ],
+  [
+   "g04.jpg",
+   "Bagno",
+   "camere",
+   "Bagno con doccia"
+  ],
+  [
+   "g05.jpg",
+   "Tavolini",
+   "camere",
+   "Camera con tavolini e pareti turchesi"
+  ],
+  [
+   "g06.jpg",
+   "Angolo bevande",
+   "camere",
+   "Tavolino con bollitore"
+  ],
+  [
+   "g07.jpg",
+   "Ingresso",
+   "esterni",
+   "Insegna del B&B San Marco"
+  ],
+  [
+   "g08.jpg",
+   "Corridoio",
+   "camere",
+   "Corridoio con scrivania"
+  ],
+  [
+   "g09.jpg",
+   "Camera",
+   "camere",
+   "Camera con bagno"
+  ],
+  [
+   "g10.jpg",
+   "Insegna",
+   "esterni",
+   "Insegna tra gli alberi"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "Ad Ascoli Piceno",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>B&B San Marco</b>, Via 3 Ottobre 10B, 63100 Ascoli Piceno (AP)",
+  "<b>Tel. 334 739 6965</b> (Fabio)",
+  "bbsanmarco@tiscali.it",
+  "Check-in 17:00-22:00 · check-out 10:00-10:30"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=B%26B+San+Marco+Via+3+Ottobre+10B+Ascoli+Piceno"
+  ],
+  [
+   "Sito attuale",
+   "https://bbsanmarco.wixsite.com/bbsanmarcoascoli-ap"
+  ]
+ ],
+ "tel_href": "393347396965",
+ "copy_number": "334 739 6965"
+}
