@@ -1,0 +1,222 @@
+{
+ "settore": "parrucchiere",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "monica-hairstyle-bergamo",
+ "name": "Monica Hairstyle",
+ "short": "Monica",
+ "wa": "393385761986",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fbf7f1",
+  "ink": "#221813",
+  "mute": "#6a5a50",
+  "line": "#eadfd2",
+  "c": "#9a3d2a",
+  "c2": "#b4513b",
+  "a": "#b8873a",
+  "navy": "#211612",
+  "sun": "#f0cf94"
+ },
+ "nav": [
+  [
+   "locale",
+   "Treccine"
+  ],
+  [
+   "storia",
+   "Il salone"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Bergamo",
+  "Extension e treccine africane",
+  "Via G. Quarenghi 39/B"
+ ],
+ "logo_img": null,
+ "logo_top": "Parrucchiera africana unisex",
+ "logo_name": "Monica",
+ "logo_sub": "Bergamo",
+ "eyebrow": "Bergamo",
+ "h1": "Extension e treccine africane a Bergamo",
+ "lead": "Treccine, extension e acconciature realizzate nel salone di Via Quarenghi, mostrate con le foto dei lavori di Monica Hairstyle.",
+ "marquee": [
+  "Treccine africane",
+  "Extension",
+  "Parrucche",
+  "Cosmetici",
+  "Monica Hairstyle"
+ ],
+ "toggle": {
+  "eyebrow": "I nostri lavori",
+  "title": "Treccine o extension?",
+  "a": {
+   "tab": "Treccine",
+   "img": "treccine.jpg",
+   "text": "Treccine africane lunghe e curate, anche con colori e sfumature, realizzate nel salone.",
+   "btn": "Prenota un appuntamento"
+  },
+  "b": {
+   "tab": "Extension",
+   "img": "extension.jpg",
+   "text": "Extension e acconciature con trecce, anche per tagli sfumati ai lati.",
+   "btn": "Prenota un appuntamento"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Treccine nere lunghe viste di schiena in salone",
+  "eyebrow": "Il salone",
+  "title": "Specializzati in treccine, extension e parrucche",
+  "text": "Monica Hairstyle è una parrucchiera africana unisex a Bergamo: extension, treccine africane, parrucche, vendita di cosmetici e capelli naturali e sintetici.",
+  "facts": [
+   "<b>Extension</b> e treccine",
+   "<b>Parrucche</b> e cosmetici",
+   "<b>Bergamo</b>, Via Quarenghi"
+  ]
+ },
+ "quiz": {
+  "title": "Che acconciatura ti va?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Treccine",
+    "Treccine africane",
+    "Scegli la lunghezza e il colore guardando le foto dei lavori."
+   ],
+   [
+    "Extension",
+    "Extension",
+    "Chiedi quale tipo è adatto ai tuoi capelli."
+   ],
+   [
+    "Una parrucca",
+    "Parrucche",
+    "In salone trovi parrucche e capelli naturali e sintetici."
+   ]
+  ],
+  "q2": "Quando vuoi venire?",
+  "o2": [
+   [
+    "Presto",
+    "Scrivi su WhatsApp per trovare un posto."
+   ],
+   [
+    "Per un evento",
+    "Prenota con qualche giorno di anticipo."
+   ],
+   [
+    "Ancora non so",
+    "Passa in salone o scrivi, ti consigliamo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal salone",
+ "gal_title": "I nostri lavori",
+ "cats": [
+  [
+   "treccine",
+   "Treccine"
+  ],
+  [
+   "colore",
+   "Con colore"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Rosso scuro",
+   "treccine",
+   "Treccine lunghe rosso scuro"
+  ],
+  [
+   "g2.jpg",
+   "Nero e grigio",
+   "treccine",
+   "Treccine nere con sfumature grigie"
+  ],
+  [
+   "g3.jpg",
+   "Biondo",
+   "colore",
+   "Treccine chiare lunghe"
+  ],
+  [
+   "g4.jpg",
+   "Biondo chiaro",
+   "colore",
+   "Treccine biondo chiaro"
+  ],
+  [
+   "g5.jpg",
+   "Trecce",
+   "treccine",
+   "Trecce marroni"
+  ],
+  [
+   "g6.jpg",
+   "Twist",
+   "treccine",
+   "Twist neri"
+  ],
+  [
+   "g7.jpg",
+   "Arancio",
+   "colore",
+   "Trecce con ciocche arancio"
+  ],
+  [
+   "g8.jpg",
+   "Coda lunga",
+   "colore",
+   "Coda lunga color rame"
+  ],
+  [
+   "g9.jpg",
+   "Sfumato",
+   "treccine",
+   "Taglio sfumato con treccine chiare"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://monica-hairstyles-bg.webnode.it/",
+ "menu_sub": "Il sito attuale del salone, con tutte le foto dei lavori.",
+ "menu_btn": "Vedi il sito attuale",
+ "visit_title": "A Bergamo, in Via Quarenghi",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via G. Quarenghi 39/B</b>, 24122 Bergamo",
+  "<b>Cell. 338 5761986</b> · 327 4789504",
+  "obasohanmonica@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+G.+Quarenghi+39+Bergamo"
+  ],
+  [
+   "Sito attuale",
+   "https://monica-hairstyles-bg.webnode.it/"
+  ]
+ ],
+ "tel_href": "393385761986",
+ "copy_number": "338 5761986"
+}
