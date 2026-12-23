@@ -1,0 +1,190 @@
+{
+ "settore": "bnb",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "bb-di-baldari-taranto",
+ "name": "B&B di Baldari",
+ "short": "Baldari",
+ "wa": "393388655935",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f5f8fb",
+  "ink": "#1c2733",
+  "mute": "#5f6f7e",
+  "line": "#dce5ee",
+  "c": "#2b5f8e",
+  "c2": "#4a80b0",
+  "a": "#c08a3a",
+  "navy": "#1c2733",
+  "sun": "#efdcb0"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il B&B"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Taranto",
+  "4 camere",
+  "Ingresso indipendente"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "di Baldari",
+ "logo_sub": "Taranto · Puglia",
+ "eyebrow": "Taranto · Puglia",
+ "h1": "Il modo più intimo e confortevole per conoscere Taranto",
+ "lead": "Quattro camere con bagno privato e ingresso indipendente in viale Magna Grecia, con colazione a buffet all'italiana.",
+ "marquee": [
+  "Taranto",
+  "4 camere",
+  "Colazione a buffet",
+  "Ingresso indipendente",
+  "Bagno privato"
+ ],
+ "toggle": {
+  "eyebrow": "Il B&B",
+  "title": "Camera o sala?",
+  "a": {
+   "tab": "La camera",
+   "img": "a.jpg",
+   "text": "Letto matrimoniale o due letti separati, comodini, divano, TV, aria condizionata e riscaldamento.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "La sala",
+   "img": "b.jpg",
+   "text": "Una sala comune con un grande tavolo, in un B&B che dispone di quattro stanze.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Il corridoio del B&B",
+  "eyebrow": "Il B&B",
+  "title": "Autonomia e comodità",
+  "text": "Insieme alle chiavi della camera vengono date anche quelle di ingresso al B&B: gli ospiti sono totalmente autonomi e indipendenti. C'è anche una camera con cucina e veranda, adatta ai soggiorni lunghi.",
+  "facts": [
+   "<b>4 camere</b> con bagno privato",
+   "<b>Ingresso</b> indipendente",
+   "<b>Colazione</b> a buffet"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Come viaggi?",
+  "o1": [
+   [
+    "Per piacere",
+    "Una camera",
+    "Matrimoniale o due letti separati."
+   ],
+   [
+    "Per lavoro",
+    "Una camera comoda",
+    "Internet, TV e aria condizionata."
+   ],
+   [
+    "Per tanti giorni",
+    "Camera con cucina",
+    "Con cucina e veranda per i soggiorni lunghi."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Colazione",
+    "A buffet, con caffè, cappuccino e brioche."
+   ],
+   [
+    "Arrivo",
+    "Check-in dopo le 12, anche dalle 8 per lasciare i bagagli."
+   ],
+   [
+    "Partenza",
+    "Check-out entro le 10:30."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il B&B",
+ "gal_title": "Le camere",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Ingresso",
+   "camere",
+   "L'ingresso del palazzo"
+  ],
+  [
+   "g02.jpg",
+   "Camera",
+   "camere",
+   "Tende e TV"
+  ],
+  [
+   "g03.jpg",
+   "Bagno",
+   "camere",
+   "Il bagno con doccia"
+  ],
+  [
+   "g04.jpg",
+   "Bagno",
+   "camere",
+   "Il lavabo"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Taranto",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>B&B di Baldari</b>, Viale Magna Grecia 46, Taranto",
+  "<b>Tel. 338 865 5935</b>",
+  "emme79@live.it",
+  "Check-in dopo le 12, check-out entro le 10:30"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Viale+Magna+Grecia+46+Taranto"
+  ],
+  [
+   "Sito attuale",
+   "https://bed-and-breakfast-baldari.webnode.it/"
+  ]
+ ],
+ "tel_href": "393388655935",
+ "copy_number": "338 865 5935"
+}
