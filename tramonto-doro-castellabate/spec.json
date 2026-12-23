@@ -1,0 +1,193 @@
+{
+ "slug": "tramonto-doro-castellabate",
+ "settore": "pizzeria",
+ "stile": "vetrina",
+ "name": "Ristorante Pizzeria Tramonto d'Oro",
+ "short": "Tramonto d'Oro",
+ "wa": "393318595188",
+ "tel_href": "393318595188",
+ "copy_number": "331 859 5188",
+ "fonts": [
+  "Playfair Display",
+  "Nunito"
+ ],
+ "colors": {
+  "bg": "#fbf6ec",
+  "ink": "#1f2a30",
+  "mute": "#5d6b72",
+  "line": "#e9dfcb",
+  "c": "#b5532a",
+  "c2": "#cf6a3b",
+  "a": "#2f6f7e",
+  "navy": "#17323b",
+  "sun": "#f2c46d"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Castellabate (SA)",
+  "Pizza e ristorante",
+  "Aperto tutto l'anno"
+ ],
+ "eyebrow": "San Pietro · Castellabate",
+ "h1": "Pizza e cucina nel Cilento, a Castellabate",
+ "lead": "Ristorante e pizzeria in località San Pietro: pizze, pesce, pasta e antipasti, aperti tutto l'anno dal lunedì alla domenica.",
+ "marquee": [
+  "Pizza",
+  "Ristorante",
+  "Castellabate",
+  "Cilento",
+  "Aperto tutto l'anno"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza o mare?",
+  "a": {
+   "tab": "La pizza",
+   "img": "pizza.jpg",
+   "text": "Pizze cotte nel forno, come quella con prosciutto crudo, mozzarelle e rucola.",
+   "btn": "Prenota una pizza"
+  },
+  "b": {
+   "tab": "Dal mare",
+   "img": "mare.jpg",
+   "text": "Primi con scampo e frutti di mare, per chi ha voglia di pesce.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "griglia.jpg",
+  "alt": "Pesce alla griglia con gamberi",
+  "eyebrow": "Il locale",
+  "title": "Una sala con la finestra sul mare",
+  "text": "Il Ristorante Pizzeria Tramonto d'Oro è a San Pietro, frazione di Castellabate. È aperto tutto l'anno dal lunedì alla domenica: d'inverno il giorno di chiusura è il lunedì.",
+  "facts": [
+   "<b>Pizza</b> e ristorante",
+   "<b>Aperto</b> tutto l'anno",
+   "<b>Castellabate</b> (SA)"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza",
+    "Una pizza dal forno",
+    "Guarda le foto e scegli dal menù che ti dicono al telefono."
+   ],
+   [
+    "Pesce",
+    "Qualcosa dal mare",
+    "Pesce alla griglia, antipasti di mare e primi: chiedi cosa c'è oggi."
+   ],
+   [
+    "Carne",
+    "Una grigliata",
+    "Carni alla griglia da dividere o da gustare da soli."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Una cena per due."
+   ],
+   [
+    "Con amici",
+    "Prenota con qualche giorno di anticipo."
+   ],
+   [
+    "In famiglia",
+    "Dillo al telefono, ti consiglieranno il tavolo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla nostra cucina",
+ "gal_title": "Pizze e piatti",
+ "cats": [
+  [
+   "pizza",
+   "Pizze"
+  ],
+  [
+   "piatti",
+   "Piatti"
+  ]
+ ],
+ "gallery": [
+  [
+   "forno.jpg",
+   "Dal forno",
+   "pizza",
+   "Pizza appena sfornata con pomodori secchi"
+  ],
+  [
+   "grigliata.jpg",
+   "La grigliata",
+   "piatti",
+   "Grigliata di carne"
+  ],
+  [
+   "fileja.jpg",
+   "Pasta al pomodoro",
+   "piatti",
+   "Pasta corta al pomodoro e basilico"
+  ],
+  [
+   "prosciutto.jpg",
+   "Prosciutto e burrata",
+   "piatti",
+   "Piatto di prosciutto crudo con burrata e verdure"
+  ],
+  [
+   "antipasto.jpg",
+   "L'antipasto di mare",
+   "piatti",
+   "Antipasto di mare servito in conchiglia"
+  ]
+ ],
+ "gal_dummy": 0,
+ "visit_title": "A Castellabate, in località San Pietro",
+ "visit_img": "taglieri.jpg",
+ "info": [
+  "<b>Loc. San Pietro</b>, 84048 Castellabate (SA)",
+  "<b>Tel. 0974 960944</b> · Cell. 331 859 5188 · tramontodoro@hotmail.it",
+  "Aperto tutto l'anno dal lunedì alla domenica · chiusura invernale: lunedì"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Tramonto+d+Oro+San+Pietro+Castellabate"
+  ],
+  [
+   "Sito attuale",
+   "https://tramontodoro.wixsite.com/tramontodoro"
+  ]
+ ],
+ "hero": "hero.jpg",
+ "logo_img": null,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null
+}
