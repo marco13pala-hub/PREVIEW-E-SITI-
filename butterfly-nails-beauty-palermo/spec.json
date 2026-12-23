@@ -1,0 +1,192 @@
+{
+ "settore": "estetica",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "butterfly-nails-beauty-palermo",
+ "name": "Butterfly Nails&beauty",
+ "short": "Butterfly",
+ "wa": "393339340231",
+ "fonts": [
+  "Playfair Display",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f6f8f4",
+  "ink": "#1d2b27",
+  "mute": "#5d6e68",
+  "line": "#dde5de",
+  "c": "#2f6b5e",
+  "c2": "#3f8372",
+  "a": "#b98a5e",
+  "navy": "#16302a",
+  "sun": "#e8d3b5"
+ },
+ "nav": [
+  [
+   "locale",
+   "Trattamenti"
+  ],
+  [
+   "storia",
+   "Il centro"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Palermo (PA)",
+  "Centro estetico",
+  "Via Sampolo 478/A"
+ ],
+ "logo_img": null,
+ "logo_top": "Centro estetico",
+ "logo_name": "Butterfly Nails&beauty",
+ "logo_sub": "Palermo",
+ "eyebrow": "Palermo",
+ "h1": "Il momento di relax che meriti, a Palermo",
+ "lead": "Manicure, pedicure, copertura gel, epilazione e trattamenti viso e corpo nel centro estetico di Via Sampolo, con una prima consulenza gratuita.",
+ "marquee": [
+  "Manicure",
+  "Pedicure",
+  "Epilazione",
+  "Laminazione ciglia",
+  "Butterfly Nails&beauty"
+ ],
+ "toggle": {
+  "eyebrow": "I nostri trattamenti",
+  "title": "Unghie o viso e corpo?",
+  "a": {
+   "tab": "Mani e piedi",
+   "img": "a.jpg",
+   "text": "Manicure, ricostruzione in gel, refil, semipermanente rinforzato, pedicure estetica e curativa.",
+   "btn": "Prenota un appuntamento"
+  },
+  "b": {
+   "tab": "Viso e corpo",
+   "img": "b.jpg",
+   "text": "Pulizia del viso, trattamento viso alla vitamina C, trattamento corpo drenante, epilazione e laminazione ciglia.",
+   "btn": "Prenota un appuntamento"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Le due fondatrici del centro con un tablet",
+  "eyebrow": "Il centro",
+  "title": "Due amiche, un unico obiettivo",
+  "text": "Butterfly Nails&beauty nasce dall'amicizia di Luana Zerbo e Alessandra Carollo: un punto di incontro dove sentirsi liberi e rilassati, e prendersi il proprio tempo.",
+  "facts": [
+   "<b>Consulenza</b> iniziale gratuita",
+   "<b>Lun-Sab</b> 9:00-19:00",
+   "<b>Palermo</b>, Via Sampolo"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Unghie",
+    "Mani e piedi curati",
+    "Manicure, ricostruzione in gel, refil e pedicure estetica o curativa."
+   ],
+   [
+    "Epilazione",
+    "Pelle liscia",
+    "Epilazione classica, brasiliana o laser."
+   ],
+   [
+    "Viso e corpo",
+    "Un trattamento per te",
+    "Pulizia del viso, vitamina C, trattamento corpo drenante, laminazione ciglia."
+   ]
+  ],
+  "q2": "Quando vuoi venire?",
+  "o2": [
+   [
+    "Presto",
+    "Scrivi su WhatsApp per trovare un posto."
+   ],
+   [
+    "Con calma",
+    "Passa in centro o chiama, prima consulenza gratuita."
+   ],
+   [
+    "Ancora non so",
+    "Chiedici un consiglio, saremo felici di aiutarti."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal centro",
+ "gal_title": "Il centro e il team",
+ "cats": [
+  [
+   "centro",
+   "Il centro"
+  ],
+  [
+   "team",
+   "Il team"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Nail art",
+   "centro",
+   "Unghie con nail art rosa"
+  ],
+  [
+   "g2.jpg",
+   "Pressoterapia",
+   "centro",
+   "Lettino per la pressoterapia"
+  ],
+  [
+   "g3.jpg",
+   "Il team",
+   "team",
+   "Una delle fondatrici in posa"
+  ],
+  [
+   "g4.jpg",
+   "Il team",
+   "team",
+   "Una delle fondatrici in posa"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://butterflynailsbeau.wixsite.com/butterfly-nailsbeaut/trattamenti",
+ "menu_sub": "Tutti i trattamenti sul sito attuale del centro.",
+ "menu_btn": "Vedi i trattamenti",
+ "visit_title": "A Palermo, in Via Sampolo",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Sampolo 478/A</b>, Palermo",
+  "<b>Cell. 333 934 0231</b> · Tel. 091 6487983",
+  "Lun-Sab 9:00-19:00 · Butterflynails.beauty480@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Sampolo+478+Palermo"
+  ],
+  [
+   "Sito attuale",
+   "https://butterflynailsbeau.wixsite.com/butterfly-nailsbeaut"
+  ]
+ ],
+ "tel_href": "393339340231",
+ "copy_number": "333 934 0231"
+}
