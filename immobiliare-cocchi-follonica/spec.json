@@ -1,0 +1,210 @@
+{
+ "settore": "immobiliare",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "immobiliare-cocchi-follonica",
+ "name": "Immobiliare Cocchi",
+ "short": "Cocchi",
+ "wa": "393356775042",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fbf8f2",
+  "ink": "#1d2a2e",
+  "mute": "#5d6b6f",
+  "line": "#e6e0d3",
+  "c": "#1f6f6b",
+  "c2": "#2b8a85",
+  "a": "#b8873a",
+  "navy": "#16302f",
+  "sun": "#f2d9a6"
+ },
+ "nav": [
+  [
+   "locale",
+   "Affitti e vendite"
+  ],
+  [
+   "storia",
+   "L'agenzia"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Follonica (GR)",
+  "Affitti estivi e compravendita",
+  "Via Lago Trasimeno 10"
+ ],
+ "logo_img": null,
+ "logo_top": "Agenzia Immobiliare",
+ "logo_name": "Cocchi",
+ "logo_sub": "Follonica · Grosseto",
+ "eyebrow": "Follonica · Grosseto",
+ "h1": "Affitti estivi e compravendite a Follonica",
+ "lead": "Appartamenti da affittare per l'estate e da acquistare, mostrati con le foto vere di ogni casa, dalla cucina al balcone.",
+ "marquee": [
+  "Affitti estivi",
+  "Compravendita",
+  "Follonica",
+  "Foto vere",
+  "Immobiliare Cocchi"
+ ],
+ "toggle": {
+  "eyebrow": "Cosa offriamo",
+  "title": "Affitto per l'estate o casa da acquistare?",
+  "a": {
+   "tab": "Affitti estivi",
+   "img": "affitti.jpg",
+   "text": "Appartamenti arredati da affittare per l'estate a Follonica, con le stanze fotografate una per una.",
+   "btn": "Chiedi disponibilità"
+  },
+  "b": {
+   "tab": "Compravendita",
+   "img": "vendita.jpg",
+   "text": "Appartamenti in vendita in città, come quello in zona Salciaina al terzo piano con ascensore e due camere.",
+   "btn": "Parla con noi"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Camera da letto matrimoniale di un appartamento",
+  "eyebrow": "L'agenzia",
+  "title": "Una casa si capisce dalle foto vere",
+  "text": "Sul sito dell'agenzia ogni appartamento è mostrato stanza per stanza: cucina, camere, bagno e balcone, senza foto d'archivio.",
+  "facts": [
+   "<b>Affitti estivi</b> e compravendita",
+   "<b>Follonica</b> (GR)",
+   "Foto <b>di ogni stanza</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa stai cercando?",
+  "q1": "Di cosa hai bisogno?",
+  "o1": [
+   [
+    "Una casa per l'estate",
+    "Un affitto per le vacanze",
+    "Chiedi quali appartamenti sono liberi e per quali settimane."
+   ],
+   [
+    "Una casa da acquistare",
+    "Un appartamento in vendita",
+    "Chiedi gli immobili in vendita, come quello in zona Salciaina."
+   ],
+   [
+    "Un consiglio",
+    "Parliamone",
+    "Racconta cosa cerchi e ti rispondiamo."
+   ]
+  ],
+  "q2": "Quante persone siete?",
+  "o2": [
+   [
+    "Una coppia",
+    "Dillo all'agenzia: ti indicherà gli appartamenti adatti."
+   ],
+   [
+    "Una famiglia",
+    "Chiedi gli appartamenti con più camere."
+   ],
+   [
+    "Un gruppo",
+    "Spiega di quante persone si tratta."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dagli appartamenti",
+ "gal_title": "Le foto delle case",
+ "cats": [
+  [
+   "interni",
+   "Interni"
+  ],
+  [
+   "esterni",
+   "Balconi e terrazze"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Sala da pranzo",
+   "interni",
+   "Sala con tavolo e finestre luminose"
+  ],
+  [
+   "g2.jpg",
+   "Il balcone",
+   "esterni",
+   "Balcone lungo con ringhiera"
+  ],
+  [
+   "g3.jpg",
+   "Il soggiorno",
+   "interni",
+   "Soggiorno con divano"
+  ],
+  [
+   "g4.jpg",
+   "Il corridoio",
+   "interni",
+   "Corridoio con porte in legno"
+  ],
+  [
+   "g5.jpg",
+   "La cucina",
+   "interni",
+   "Cucina con tavolo apparecchiato"
+  ],
+  [
+   "g6.jpg",
+   "Zona pranzo",
+   "interni",
+   "Zona pranzo con sedie in vimini"
+  ],
+  [
+   "g7.jpg",
+   "Cucina",
+   "interni",
+   "Angolo cottura con piano a gas"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://info365192.wixsite.com/immobiliarecocchi/vendita",
+ "menu_sub": "Gli immobili in vendita sul sito dell'agenzia.",
+ "menu_btn": "Vedi gli immobili",
+ "visit_title": "A Follonica, in Via Lago Trasimeno",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Lago Trasimeno 10</b>, 58022 Follonica (GR)",
+  "<b>Tel. 0566 54220</b>",
+  "Cell. 335 6775042 · giuseppecocchi64@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Lago+Trasimeno+10+Follonica"
+  ],
+  [
+   "Sito attuale",
+   "https://info365192.wixsite.com/immobiliarecocchi"
+  ]
+ ],
+ "tel_href": "39056654220",
+ "copy_number": "0566 54220"
+}
