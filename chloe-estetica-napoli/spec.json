@@ -1,0 +1,218 @@
+{
+ "settore": "estetica",
+ "stile": "classico",
+ "hero": "hero.jpg",
+ "slug": "chloe-estetica-napoli",
+ "name": "Chloe Estetica e Benessere",
+ "short": "Chloe",
+ "wa": "393386340579",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f8faf5",
+  "ink": "#25302a",
+  "mute": "#5f6e64",
+  "line": "#e1e9dc",
+  "c": "#5a8a3c",
+  "c2": "#76a352",
+  "a": "#b5547a",
+  "navy": "#22301f",
+  "sun": "#e8d8a6"
+ },
+ "chips": [
+  "Napoli (NA)",
+  "Trattamenti viso e corpo",
+  "Centro Direzionale Isola E5"
+ ],
+ "logo_h": 74,
+ "logo_top": "Estetica e benessere",
+ "logo_name": "Chloe",
+ "logo_sub": "Napoli · Centro Direzionale",
+ "eyebrow": "Napoli · Centro Direzionale",
+ "h1": "Estetica e benessere, a Napoli",
+ "lead": "Un istituto accogliente dove si arriva e si lascia fuori la fretta: trattamenti viso e corpo, pedicure con micromotore ed epilazione laser.",
+ "marquee": [
+  "Trattamenti viso",
+  "Trattamenti corpo",
+  "Epilazione laser",
+  "Pedicure",
+  "Napoli"
+ ],
+ "toggle": {
+  "eyebrow": "I trattamenti",
+  "title": "Corpo o viso?",
+  "a": {
+   "tab": "Corpo",
+   "img": "a.jpg",
+   "text": "Pressoterapia, rimodellamento e trattamenti per cellulite e liquidi in eccesso, con apparecchiature di nuova generazione.",
+   "btn": "Chiedi informazioni"
+  },
+  "b": {
+   "tab": "Piedi",
+   "img": "b.jpg",
+   "text": "Pedicure con micromotore per la cura dei piedi, tra i trattamenti del centro.",
+   "btn": "Prenota un appuntamento"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La titolare all'ingresso del centro Chloe",
+  "eyebrow": "Chi siamo",
+  "title": "Un nome che viene dal greco antico",
+  "text": "Chloe nasce dall'esperienza ultra-ventennale di Domenica nel settore estetico. Il nome viene dal greco chlóe, germoglio: il centro è pensato per lasciare fuori la fretta e le ansie.",
+  "facts": [
+   "<b>Oltre 20 anni</b> di esperienza",
+   "<b>Viso e corpo</b>, laser e pedicure",
+   "<b>Napoli</b> (NA)"
+  ]
+ },
+ "quiz": {
+  "title": "Di cosa hai bisogno?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un trattamento corpo",
+    "Corpo",
+    "Rimodellamento, cellulite e liquidi in eccesso."
+   ],
+   [
+    "Cura del viso",
+    "Viso",
+    "Trattamenti viso con le apparecchiature del centro."
+   ],
+   [
+    "Epilazione o pedicure",
+    "Laser e piedi",
+    "Epilazione laser e pedicure con micromotore."
+   ]
+  ],
+  "q2": "Quando passi?",
+  "o2": [
+   [
+    "La mattina",
+    "Il centro apre dalle 8:00."
+   ],
+   [
+    "Il pomeriggio",
+    "Si riceve fino alle 19:00."
+   ],
+   [
+    "Un giorno qualsiasi",
+    "Dal lunedì al venerdì."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal centro",
+ "gal_title": "Cabine e trattamenti",
+ "cats": [
+  [
+   "cabine",
+   "Il centro"
+  ],
+  [
+   "trattamenti",
+   "Trattamenti"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "La cabina",
+   "cabine",
+   "La cabina del centro con due operatrici"
+  ],
+  [
+   "g2.jpg",
+   "Trattamento corpo",
+   "trattamenti",
+   "Trattamento corpo con manipolo"
+  ],
+  [
+   "g3.jpg",
+   "Massaggio",
+   "trattamenti",
+   "Massaggio alla gamba con guanti"
+  ],
+  [
+   "g4.jpg",
+   "Trattamento viso",
+   "trattamenti",
+   "Trattamento viso con apparecchio"
+  ],
+  [
+   "g5.jpg",
+   "Relax",
+   "trattamenti",
+   "Cliente con maschera per gli occhi"
+  ],
+  [
+   "g6.jpg",
+   "Mani",
+   "trattamenti",
+   "Mani con smalto rosa"
+  ],
+  [
+   "g7.jpg",
+   "Luce rossa",
+   "trattamenti",
+   "Trattamento viso con luce rossa"
+  ],
+  [
+   "g8.jpg",
+   "Corpo",
+   "trattamenti",
+   "Trattamento con apparecchio sul corpo"
+  ]
+ ],
+ "visit_title": "A Napoli, al Centro Direzionale",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Centro Direzionale Isola E5</b>, Scala B, Piano I, 80143 Napoli (NA)",
+  "<b>Tel. 338 634 0579</b>",
+  "chloeesteticaebenessere@gmail.com",
+  "Orari: lun-ven 8-19"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Centro+Direzionale+Isola+E5+Napoli"
+  ],
+  [
+   "Sito attuale",
+   "https://chloecentroestetico.webnode.it/"
+  ]
+ ],
+ "tel_href": "393386340579",
+ "copy_number": "338 634 0579",
+ "logo_img": null,
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri",
+ "nav": [
+  [
+   "locale",
+   "L'attività"
+  ],
+  [
+   "storia",
+   "Chi siamo"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ]
+}
