@@ -1,0 +1,208 @@
+{
+ "settore": "bnb",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "bb-il-mari-taranto",
+ "name": "B&B il MaRì",
+ "short": "il MaRì",
+ "wa": "393469437542",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#faf6f2",
+  "ink": "#2a2220",
+  "mute": "#78696a",
+  "line": "#eadfd9",
+  "c": "#8a5a6b",
+  "c2": "#a8728a",
+  "a": "#b08a4e",
+  "navy": "#2a2220",
+  "sun": "#efd9b2"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il B&B"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Taranto",
+  "Romantic Room",
+  "Colazione inclusa"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "il MaRì",
+ "logo_sub": "Taranto · Puglia",
+ "eyebrow": "Taranto · Puglia",
+ "h1": "La tua casa, lontano da casa",
+ "lead": "Camere luminose e accoglienti a Taranto, con colazione servita al bar o consegnata a casa.",
+ "marquee": [
+  "Romantic Room",
+  "Shabby Room",
+  "Appartamentino",
+  "Colazione",
+  "Taranto"
+ ],
+ "toggle": {
+  "eyebrow": "Le camere",
+  "title": "Romantic o Shabby?",
+  "a": {
+   "tab": "Romantic Room",
+   "img": "a.jpg",
+   "text": "Camera matrimoniale con elegante letto a baldacchino, bagno privato e tutti i comfort.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "Shabby Room",
+   "img": "b.jpg",
+   "text": "Stanza luminosa in stile shabby, con cucina ad uso esclusivo e bagno privato.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Una camera del B&B",
+  "eyebrow": "Il B&B",
+  "title": "Benvenuto nella tua casa",
+  "text": "Un B&B a Taranto con camere curate in ogni dettaglio, WiFi gratuito e illimitato in tutta la struttura e un appartamentino indipendente per fino a tre ospiti.",
+  "facts": [
+   "<b>3 soluzioni</b>: Romantic, Shabby, Appartamentino",
+   "<b>WiFi</b> gratuito",
+   "<b>Check-in</b> dalle 15:00 alle 20:00"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Con chi viaggi?",
+  "o1": [
+   [
+    "In coppia",
+    "Romantic Room",
+    "Letto a baldacchino e bagno privato."
+   ],
+   [
+    "Con un amico",
+    "Shabby Room",
+    "Cucina ad uso esclusivo."
+   ],
+   [
+    "In tre",
+    "Appartamentino",
+    "Ingresso indipendente, fino a tre ospiti."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Colazione",
+    "Servita al bar o consegnata a casa."
+   ],
+   [
+    "Arrivo",
+    "Check-in dalle 15:00 alle 20:00."
+   ],
+   [
+    "Comfort",
+    "Aria condizionata, riscaldamento e smart tv."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il B&B",
+ "gal_title": "Le camere",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Camera",
+   "camere",
+   "Camera luminosa"
+  ],
+  [
+   "g02.jpg",
+   "Dettaglio",
+   "camere",
+   "Comodino"
+  ],
+  [
+   "g03.jpg",
+   "Cuscini",
+   "camere",
+   "Dettaglio del letto"
+  ],
+  [
+   "g04.jpg",
+   "Comodino",
+   "camere",
+   "Angolo della camera"
+  ],
+  [
+   "g05.jpg",
+   "Porta",
+   "camere",
+   "Ingresso"
+  ],
+  [
+   "g06.jpg",
+   "Camere",
+   "camere",
+   "Letti con asciugamani"
+  ],
+  [
+   "g07.jpg",
+   "Ingresso",
+   "camere",
+   "Porta e corridoio"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Taranto",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>B&B il MaRì</b>, Taranto (Puglia)",
+  "<b>Tel. 346 943 7542</b>",
+  "ilmaritaranto@gmail.com",
+  "Check-in dalle 15:00 alle 20:00"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=B%26B+il+MaR%C3%AC+Taranto"
+  ],
+  [
+   "Sito attuale",
+   "https://ilmaritaranto.wordpress.com/"
+  ]
+ ],
+ "tel_href": "393469437542",
+ "copy_number": "346 943 7542"
+}
