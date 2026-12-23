@@ -1,0 +1,211 @@
+{
+ "settore": "ristorante",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "trattoria-l-azzardo-birori",
+ "name": "Bar Trattoria L'Azzardo",
+ "short": "L'Azzardo",
+ "wa": "393495333004",
+ "fonts": [
+  "Gloock",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fbf6f0",
+  "ink": "#2b1b16",
+  "mute": "#75635a",
+  "line": "#eaded2",
+  "c": "#a8322d",
+  "c2": "#c4453f",
+  "a": "#6f7d35",
+  "navy": "#2b1b16",
+  "sun": "#f0c987"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Birori (NU)",
+  "Cucina casereccia",
+  "Dal 2009"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Bar Trattoria",
+ "logo_name": "L'Azzardo",
+ "logo_sub": "Birori · Nuoro",
+ "eyebrow": "Birori · Marghine",
+ "h1": "Cucina semplice e tradizionale, a Birori",
+ "lead": "Ricette tradizionali con ingredienti scelti, nel cuore del Marghine: la cucina casereccia di Rita e della sua famiglia.",
+ "marquee": [
+  "Cucina casereccia",
+  "Ricette tradizionali",
+  "Dal 2009",
+  "Birori"
+ ],
+ "toggle": {
+  "eyebrow": "La cucina",
+  "title": "Cosa ti va oggi?",
+  "a": {
+   "tab": "La sala",
+   "img": "a.jpg",
+   "text": "Un locale dall'animo gentile, all'insegna della cordialità.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I piatti",
+   "img": "b.jpg",
+   "text": "Cucina fatta di cura e tradizione, dalla cuoca Rita.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Un piatto della trattoria",
+  "eyebrow": "La storia",
+  "title": "Nata nel 2009, tra il verde e i nuraghi",
+  "text": "Nel 2009, a Birori, nasce la Trattoria L'Azzardo: il lavoro di Rita e della sua famiglia e l'idea di Franco. Gli stessi valori degli ingredienti: cura e tradizione.",
+  "facts": [
+   "<b>Dal 2009</b> a Birori",
+   "<b>Cucina</b> casereccia",
+   "<b>La cuoca</b> è Rita"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un primo",
+    "Primi",
+    "Pasta e lasagne della tradizione."
+   ],
+   [
+    "Un pranzo in famiglia",
+    "Sala",
+    "Tavoli apparecchiati per stare insieme."
+   ],
+   [
+    "Un caffè",
+    "Bar",
+    "Il locale è anche bar."
+   ]
+  ],
+  "q2": "Quando passi?",
+  "o2": [
+   [
+    "Lunedì–giovedì",
+    "Dalle 5:30 alle 21:00."
+   ],
+   [
+    "Venerdì e sabato",
+    "Dalle 6:00 alle 21:00."
+   ],
+   [
+    "Domenica",
+    "Il locale è chiuso."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il locale",
+ "gal_title": "La sala e i piatti",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "sala",
+   "La sala"
+  ],
+  [
+   "piatti",
+   "I piatti"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "La sala",
+   "sala",
+   "Tavoli apparecchiati nella sala"
+  ],
+  [
+   "g02.jpg",
+   "Il dipinto",
+   "sala",
+   "Il dipinto sulla parete della sala"
+  ],
+  [
+   "g03.jpg",
+   "Altra sala",
+   "sala",
+   "Un angolo della sala"
+  ],
+  [
+   "g04.jpg",
+   "Tavolo",
+   "sala",
+   "Tavolo con tovaglia rossa"
+  ],
+  [
+   "g05.jpg",
+   "Il piatto",
+   "piatti",
+   "Un piatto di pasta"
+  ],
+  [
+   "g06.jpg",
+   "Lasagne",
+   "piatti",
+   "Lasagne al forno"
+  ],
+  [
+   "g07.jpg",
+   "Primo",
+   "piatti",
+   "Un primo piatto"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Birori, sulla SP57",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>SP57</b>, 08010 Birori (NU)",
+  "<b>Tel. 349 533 3004</b>",
+  "trattorialazzardo@gmail.com",
+  "Orari: lun–gio 5:30–21:00 · ven–sab 6:00–21:00 · domenica chiuso"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Trattoria+L%27Azzardo+Birori"
+  ],
+  [
+   "Sito attuale",
+   "https://trattoria-gastronomy-pizzeria-lazzardo-birori.webnode.it/"
+  ]
+ ],
+ "tel_href": "393495333004",
+ "copy_number": "349 533 3004"
+}
