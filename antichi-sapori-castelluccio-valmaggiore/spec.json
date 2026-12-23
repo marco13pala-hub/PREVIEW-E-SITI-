@@ -1,0 +1,181 @@
+{
+ "settore": "pizzeria",
+ "stile": "classico",
+ "hero": "hero.jpg",
+ "slug": "antichi-sapori-castelluccio-valmaggiore",
+ "name": "Antichi Sapori Trattoria Bar Pizzeria",
+ "short": "Antichi Sapori",
+ "wa": "393275523231",
+ "fonts": [
+  "Gloock",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#fbf5ee",
+  "ink": "#2b1712",
+  "mute": "#76594e",
+  "line": "#ecdccd",
+  "c": "#b0262b",
+  "c2": "#cc3a3f",
+  "a": "#6f7d35",
+  "navy": "#2a1510",
+  "sun": "#f0c987"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Castelluccio Valmaggiore (FG)",
+  "Pizza a lenta lievitazione",
+  "Dal 2015"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Trattoria Bar Pizzeria",
+ "logo_name": "Antichi Sapori",
+ "logo_sub": "Castelluccio Valmaggiore · Foggia",
+ "eyebrow": "Monti Dauni · Foggia",
+ "h1": "Pizza, pasta fatta a mano e ingredienti a km 0",
+ "lead": "Una trattoria pizzeria in un piccolo borgo dei Monti Dauni: pizza cotta nel forno a legna e pasta fresca fatta a mano.",
+ "marquee": [
+  "Pizza a lenta lievitazione",
+  "Pasta fresca a mano",
+  "Forno a legna",
+  "Ingredienti a km 0",
+  "Monti Dauni"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Pizza o pasta fatta a mano?",
+  "a": {
+   "tab": "La pizza",
+   "img": "a.jpg",
+   "text": "Pizza leggera, friabile e croccante a lenta lievitazione, cotta nel forno a legna con legna di ulivo o di albero da frutto.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I piatti",
+   "img": "b.jpg",
+   "text": "Pasta fresca fatta a mano secondo tradizione, con prodotti freschi di stagione e a km 0, cucinata al momento.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Un tavolo apparecchiato",
+  "eyebrow": "Il locale",
+  "title": "Una famiglia di buongustai, dal 2015",
+  "text": "Dal 2015 la trattoria pizzeria Antichi Sapori è a Castelluccio Valmaggiore, piccolo borgo sui monti Dauni. Locale a conduzione familiare, nato dalla ricerca della tradizione culinaria del paese.",
+  "facts": [
+   "<b>Dal 2015</b> a Castelluccio Valmaggiore",
+   "<b>Conduzione</b> familiare",
+   "<b>Forno</b> a legna"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va stasera?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Una pizza",
+    "A lenta lievitazione",
+    "Cotta nel forno a legna, a cena."
+   ],
+   [
+    "Un primo",
+    "Pasta fatta a mano",
+    "Pasta fresca secondo la tradizione."
+   ],
+   [
+    "Una grigliata",
+    "Dalla brace",
+    "Carne alla griglia, come nelle foto del locale."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Un tavolo tranquillo, prenotando."
+   ],
+   [
+    "Con amici",
+    "Prenotate con qualche giorno di anticipo."
+   ],
+   [
+    "In famiglia",
+    "Dite al personale le vostre esigenze alimentari."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il locale",
+ "gal_title": "La sala e i piatti",
+ "cats": [
+  [
+   "sala",
+   "Il locale"
+  ],
+  [
+   "piatti",
+   "I piatti"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "In cucina",
+   "piatti",
+   "Sugo in pentola e una frittura in padella"
+  ],
+  [
+   "g02.jpg",
+   "Alla brace",
+   "piatti",
+   "Un arrosto cotto alla brace"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Castelluccio Valmaggiore",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Castelluccio Valmaggiore</b> (FG), sui monti Dauni",
+  "<b>Cell. 327 552 3231</b>",
+  "checchiarocchina@hotmail.it"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Antichi+Sapori+Castelluccio+Valmaggiore"
+  ],
+  [
+   "Sito attuale",
+   "https://checchiarocchina.wixsite.com/pizzeriatrattoriaant"
+  ]
+ ],
+ "tel_href": "393275523231",
+ "copy_number": "327 552 3231"
+}
