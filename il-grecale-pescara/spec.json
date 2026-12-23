@@ -1,0 +1,211 @@
+{
+ "settore": "ristorante",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "il-grecale-pescara",
+ "name": "Ristorante Il Grecale",
+ "short": "Il Grecale",
+ "wa": "3908565754",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f4f8fa",
+  "ink": "#12283a",
+  "mute": "#566b7a",
+  "line": "#d9e4ea",
+  "c": "#17607f",
+  "c2": "#2a7ea1",
+  "a": "#d9703a",
+  "navy": "#0f2434",
+  "sun": "#f2d7a0"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Pescara (PE)",
+  "Cucina marinara",
+  "Alla marina di Pescara"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Ristorante",
+ "logo_name": "Il Grecale",
+ "logo_sub": "Pescara · Abruzzo",
+ "eyebrow": "Alla marina di Pescara",
+ "h1": "La tradizione della cucina marinara nei vostri piatti",
+ "lead": "Tra i piatti della tradizione di mare, il brodetto, le linguine allo scoglio e i dolci di produzione propria, a pochi passi dal Ponte del Mare.",
+ "marquee": [
+  "Cucina marinara",
+  "Pescara",
+  "Brodetto",
+  "Dolci della casa",
+  "Pane di produzione propria"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "La sala o i piatti?",
+  "a": {
+   "tab": "La sala",
+   "img": "a.jpg",
+   "text": "Una sala d'ispirazione marinara, con il timone alla parete e i tavoli apparecchiati.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I piatti",
+   "img": "b.jpg",
+   "text": "Spaghetti alle vongole, fritture, arrosto misto di pesce e antipasti di mare, secondo disponibilità.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Un tavolo apparecchiato",
+  "eyebrow": "Il locale",
+  "title": "La cucina dei marinai, a Pescara",
+  "text": "Nei piatti del Grecale c'è la tradizione della cucina marinara che i marinai e le loro mogli hanno creato e tramandato. Il locale è all'interno della marina di Pescara, a pochi passi dal Ponte del Mare. Dolci e pane sono di produzione propria.",
+  "facts": [
+   "<b>Cucina</b> marinara",
+   "<b>Dolci e pane</b> di produzione propria",
+   "<b>Accanto</b> al Ponte del Mare"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un antipasto di mare",
+    "Per iniziare",
+    "Mix di antipasti freddi e caldi, anche per dividere."
+   ],
+   [
+    "Un primo",
+    "Di mare",
+    "Linguine allo scoglio e ravioli di ricotta con mazzancolle."
+   ],
+   [
+    "Il pesce alla griglia",
+    "Secondo",
+    "Arrosto misto di pesce, secondo disponibilità."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Un tavolo tranquillo, prenotando."
+   ],
+   [
+    "Con amici",
+    "Prenotate per tempo, soprattutto nel fine settimana."
+   ],
+   [
+    "Da asporto",
+    "Il locale fa anche asporto e consegna a domicilio."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il locale",
+ "gal_title": "La sala e i piatti",
+ "cats": [
+  [
+   "sala",
+   "La sala"
+  ],
+  [
+   "piatti",
+   "I piatti"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Insalata di mare",
+   "piatti",
+   "Insalata di mare servita nelle conchiglie"
+  ],
+  [
+   "g02.jpg",
+   "Antipasti",
+   "piatti",
+   "Antipasti di pesce"
+  ],
+  [
+   "g03.jpg",
+   "Calamari",
+   "piatti",
+   "Calamari con cipolla e olio"
+  ],
+  [
+   "g04.jpg",
+   "Il timone",
+   "sala",
+   "Il timone alla parete"
+  ],
+  [
+   "g05.jpg",
+   "Gamberi",
+   "piatti",
+   "Gamberi in padella"
+  ],
+  [
+   "g06.jpg",
+   "Antipasto",
+   "piatti",
+   "Un antipasto misto"
+  ],
+  [
+   "g07.jpg",
+   "Zucche e girasoli",
+   "sala",
+   "Una composizione autunnale nel locale"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Pescara, sulla marina",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Thaon di Revel 43</b>, 65126 Pescara (PE)",
+  "<b>Tel. 085 65754</b>",
+  "ristoranteilgrecale@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+Il+Grecale+Via+Thaon+di+Revel+43+Pescara"
+  ],
+  [
+   "Sito attuale",
+   "https://ristoranteilgrecale.altervista.org/"
+  ]
+ ],
+ "tel_href": "3908565754",
+ "copy_number": "085 65754"
+}
