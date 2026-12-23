@@ -1,0 +1,186 @@
+{
+ "settore": "parrucchiere",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "parrucchieri-in-via-veneto-azzate",
+ "name": "Parrucchieri in via Veneto",
+ "short": "Via Veneto",
+ "wa": "390332459100",
+ "fonts": [
+  "Playfair Display",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#faf7f5",
+  "ink": "#1f1a1c",
+  "mute": "#6a5f62",
+  "line": "#e8dfdc",
+  "c": "#8c1d2f",
+  "c2": "#a8374a",
+  "a": "#b08d57",
+  "navy": "#1d1618",
+  "sun": "#efcfc4"
+ },
+ "chips": [
+  "Azzate (VA)",
+  "Cute sana, capello sano",
+  "Donna e uomo"
+ ],
+ "logo_top": "Parrucchieri",
+ "logo_name": "in via Veneto",
+ "logo_sub": "Azzate · Varese",
+ "eyebrow": "Azzate · Varese",
+ "h1": "Cute sana, capello sano",
+ "lead": "Un'equipe specializzata nella cura del capello e del cuoio capelluto, con i prodotti La Biosthetique, ad Azzate.",
+ "marquee": [
+  "Taglio donna",
+  "Taglio uomo",
+  "Colore",
+  "Raccolti",
+  "Azzate"
+ ],
+ "toggle": {
+  "eyebrow": "Il salone",
+  "title": "Colore o taglio?",
+  "a": {
+   "tab": "Colore",
+   "img": "a.jpg",
+   "text": "Colori, schiariture e nuove tendenze: tra le specialità del salone ci sono i colpi di sole e le schiariture.",
+   "btn": "Prenota un appuntamento"
+  },
+  "b": {
+   "tab": "Taglio uomo",
+   "img": "b.jpg",
+   "text": "Tagli per lui, curati anche nelle sfumature, accanto al servizio donna.",
+   "btn": "Chiedi un appuntamento"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "L'angolo accoglienza del salone",
+  "eyebrow": "Chi siamo",
+  "title": "Una parrucchiera alla vecchia maniera",
+  "text": "La titolare, Patrizia, fa la parrucchiera da oltre 25 anni, specializzata in taglio, colpi di sole e permanente. Con lei lavorano altre parrucchiere, tra cui una specializzata nei raccolti.",
+  "facts": [
+   "<b>Oltre 25 anni</b> di esperienza",
+   "<b>Trattamenti tricologici</b> per la cute",
+   "<b>Azzate</b> (VA)"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un nuovo colore",
+    "Colore e schiariture",
+    "Colpi di sole, schiariture e colori alla moda."
+   ],
+   [
+    "Un taglio",
+    "Taglio donna o uomo",
+    "Il salone fa tagli per lei e per lui."
+   ],
+   [
+    "Cura della cute",
+    "Trattamento tricologico",
+    "Un trattamento per la salute di cute e capello."
+   ]
+  ],
+  "q2": "Come preferisci?",
+  "o2": [
+   [
+    "Con calma",
+    "Chiedi un appuntamento al telefono."
+   ],
+   [
+    "Per una cerimonia",
+    "Parla con il salone dei raccolti."
+   ],
+   [
+    "Solo un consiglio",
+    "Chiedi alle parrucchiere."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal salone",
+ "gal_title": "Lavori e prodotti",
+ "cats": [
+  [
+   "lavori",
+   "Lavori"
+  ],
+  [
+   "salone",
+   "Il salone"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Prodotti",
+   "salone",
+   "Prodotti La Biosthetique sul banco"
+  ],
+  [
+   "g2.jpg",
+   "Treccine",
+   "lavori",
+   "Acconciatura con treccine lunghe"
+  ],
+  [
+   "g3.jpg",
+   "L'ingresso",
+   "salone",
+   "L'ingresso del salone"
+  ]
+ ],
+ "visit_title": "Ad Azzate, in via Vittorio Veneto",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Vittorio Veneto</b>, 21022 Azzate (VA)",
+  "<b>Tel. 0332 459100</b>",
+  "parrucchieriviavenetoazzate@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Vittorio+Veneto+Azzate"
+  ],
+  [
+   "Sito attuale",
+   "https://www.parrucchieriinviaveneto.it/"
+  ]
+ ],
+ "tel_href": "390332459100",
+ "copy_number": "0332 459100",
+ "logo_img": null,
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri",
+ "nav": [
+  [
+   "locale",
+   "L'attività"
+  ],
+  [
+   "storia",
+   "Chi siamo"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ]
+}
