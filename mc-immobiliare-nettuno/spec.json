@@ -1,0 +1,205 @@
+{
+ "settore": "immobiliare",
+ "stile": "classico",
+ "hero": "hero.jpg",
+ "slug": "mc-immobiliare-nettuno",
+ "name": "MC Immobiliare",
+ "short": "MC Immobiliare",
+ "wa": "393351316462",
+ "fonts": [
+  "Playfair Display",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f9f6f0",
+  "ink": "#1c2630",
+  "mute": "#5c6672",
+  "line": "#e4ddd0",
+  "c": "#1f4e79",
+  "c2": "#2d6aa0",
+  "a": "#c0782f",
+  "navy": "#14283d",
+  "sun": "#f1d5a2"
+ },
+ "nav": [
+  [
+   "locale",
+   "Case e servizi"
+  ],
+  [
+   "storia",
+   "L'agenzia"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Nettuno (RM)",
+  "Compravendita e ristrutturazioni",
+  "Sul mercato da oltre 20 anni"
+ ],
+ "logo_img": null,
+ "logo_top": "Agenzia Immobiliare",
+ "logo_name": "MC Immobiliare",
+ "logo_sub": "Nettuno · Roma",
+ "eyebrow": "Nettuno · Roma",
+ "h1": "La tua casa al mare, a Nettuno",
+ "lead": "Agenzia di intermediazioni immobiliari a Nettuno: vendita, affitto e valutazioni, con assistenza tecnica, notarile e finanziaria.",
+ "marquee": [
+  "Vendita",
+  "Affitto",
+  "Valutazioni gratuite",
+  "Nettuno",
+  "MC Immobiliare"
+ ],
+ "toggle": {
+  "eyebrow": "Cosa offriamo",
+  "title": "Comprare, affittare o ristrutturare?",
+  "a": {
+   "tab": "Compravendita",
+   "img": "affitti.jpg",
+   "text": "Vendita e affitto di appartamenti, anche in zona mare, con valutazioni e consulenze gratuite.",
+   "btn": "Chiedi gli annunci"
+  },
+  "b": {
+   "tab": "Ristrutturare",
+   "img": "vendita.jpg",
+   "text": "L'agenzia segue anche costruzioni e ristrutturazioni, piccole riparazioni, pittura, idraulica ed elettricità, oltre a sgomberi e traslochi.",
+   "btn": "Chiedi un preventivo"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Camera da letto di un appartamento",
+  "eyebrow": "L'agenzia",
+  "title": "Dalla casa al mare al rogito",
+  "text": "MC Immobiliare è presente sul mercato da oltre 20 anni: puoi rivolgerti a loro per vendere, acquistare o affittare la tua casa al mare, con assistenza tecnica, notarile e finanziaria.",
+  "facts": [
+   "<b>Oltre 20 anni</b> sul mercato",
+   "<b>Nettuno</b> (RM)",
+   "Consulenza <b>mutui</b> gratuita"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa stai cercando?",
+  "q1": "Di cosa hai bisogno?",
+  "o1": [
+   [
+    "Una casa al mare",
+    "In vendita",
+    "Chiedi gli appartamenti in vendita, anche con vista mare."
+   ],
+   [
+    "Un affitto",
+    "In affitto",
+    "Chiedi gli appartamenti in affitto."
+   ],
+   [
+    "Un consiglio",
+    "Parliamone",
+    "Racconta cosa cerchi e ti rispondono."
+   ]
+  ],
+  "q2": "Per chi è la casa?",
+  "o2": [
+   [
+    "Per me o in coppia",
+    "Dillo all'agenzia: ti indicherà le soluzioni adatte."
+   ],
+   [
+    "Per la famiglia",
+    "Chiedi gli immobili con più camere."
+   ],
+   [
+    "Per investimento",
+    "Spiega cosa hai in mente."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dagli annunci",
+ "gal_title": "Le foto degli immobili",
+ "cats": [
+  [
+   "interni",
+   "Interni"
+  ],
+  [
+   "esterni",
+   "Terrazze e strade"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "Il bagno",
+   "interni",
+   "Bagno con mobile e specchio"
+  ],
+  [
+   "g2.jpg",
+   "La camera",
+   "interni",
+   "Camera con armadio a muro"
+  ],
+  [
+   "g3.jpg",
+   "La cucina",
+   "interni",
+   "Cucina abitabile con tavolo"
+  ],
+  [
+   "g4.jpg",
+   "Il soggiorno",
+   "interni",
+   "Zona pranzo con tavolo ovale"
+  ],
+  [
+   "g5.jpg",
+   "Il bagno con doccia",
+   "interni",
+   "Bagno con lavabo e doccia"
+  ],
+  [
+   "g6.jpg",
+   "La strada",
+   "esterni",
+   "Via alberata di Nettuno"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://mcimmobiliare.webnode.it/galleria-fotografica/",
+ "menu_sub": "La galleria foto sul sito dell'agenzia.",
+ "menu_btn": "Vedi la galleria",
+ "visit_title": "A Nettuno, vicino al centro",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Nettuno</b> (RM) · aperti anche la domenica mattina",
+  "<b>Tel. 06 9805040</b>",
+  "Cell. 335 1316462 · mcimmobiliare68@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/search/?api=1&query=MC+Immobiliare+Nettuno"
+  ],
+  [
+   "Sito attuale",
+   "https://mcimmobiliare.webnode.it/"
+  ]
+ ],
+ "tel_href": "393351316462",
+ "copy_number": "335 1316462",
+ "indirizzo": "Nettuno (RM)"
+}
