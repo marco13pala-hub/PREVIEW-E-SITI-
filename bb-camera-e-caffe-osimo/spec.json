@@ -1,0 +1,208 @@
+{
+ "settore": "bnb",
+ "stile": "vetrina",
+ "hero": "hero.jpg",
+ "slug": "bb-camera-e-caffe-osimo",
+ "name": "B&B Camera e Caffè",
+ "short": "Camera e Caffè",
+ "wa": "393284922346",
+ "fonts": [
+  "Cormorant Garamond",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f8f5fa",
+  "ink": "#2a2430",
+  "mute": "#6f6577",
+  "line": "#e6dfec",
+  "c": "#7a5c99",
+  "c2": "#9578b3",
+  "a": "#8a9a6b",
+  "navy": "#2a2430",
+  "sun": "#eadcf2"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il B&B"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Osimo (AN)",
+  "3 camere matrimoniali",
+  "Vicino alla Riviera del Conero"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "Camera e Caffè",
+ "logo_sub": "Osimo · Ancona",
+ "eyebrow": "Osimo · Marche",
+ "h1": "Un risveglio calmo, a due passi dal Conero",
+ "lead": "Tre camere matrimoniali con ingresso indipendente in un edificio nuovo, in campagna a Osimo, con colazione all'italiana ogni mattina.",
+ "marquee": [
+  "Camere",
+  "Colazione",
+  "Ingresso indipendente",
+  "Riviera del Conero",
+  "Osimo"
+ ],
+ "toggle": {
+  "eyebrow": "Le camere",
+  "title": "La camera e il bagno",
+  "a": {
+   "tab": "La camera",
+   "img": "a.jpg",
+   "text": "Camera matrimoniale con ingresso indipendente, bagno in camera e colazione inclusa.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "Le tinte",
+   "img": "b.jpg",
+   "text": "Camere arredate con attenzione ai dettagli, dai toni chiari al lilla, in un edificio nuovo.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "Scrivania e TV in camera",
+  "eyebrow": "Il B&B",
+  "title": "Accolti da Raffaela",
+  "text": "Ogni mattina Raffaela cura personalmente la colazione all'italiana, con attenzione a ogni dettaglio. Il B&B si trova in zona campagna, a breve distanza dalla Riviera del Conero.",
+  "facts": [
+   "<b>3 camere</b> matrimoniali",
+   "<b>Wifi</b> gratis e parcheggio",
+   "<b>Colazione</b> inclusa"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Con chi viaggi?",
+  "o1": [
+   [
+    "In coppia",
+    "Camera matrimoniale",
+    "Ingresso indipendente e bagno in camera."
+   ],
+   [
+    "Per lavoro",
+    "Un posto tranquillo",
+    "Wifi gratis e parcheggio."
+   ],
+   [
+    "In famiglia",
+    "Chiedi la disponibilità",
+    "Struttura indicata anche per famiglie."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Colazione",
+    "All'italiana, curata da Raffaela."
+   ],
+   [
+    "Mare",
+    "La Riviera del Conero è a breve distanza."
+   ],
+   [
+    "Aeroporto",
+    "Ancona-Falconara dista circa 19 km."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il B&B",
+ "gal_title": "Le camere",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Camera",
+   "camere",
+   "La camera"
+  ],
+  [
+   "g02.jpg",
+   "Dettaglio",
+   "camere",
+   "Dettagli del bagno"
+  ],
+  [
+   "g03.jpg",
+   "Bagno",
+   "camere",
+   "La doccia"
+  ],
+  [
+   "g04.jpg",
+   "Bagno",
+   "camere",
+   "Il lavabo"
+  ],
+  [
+   "g05.jpg",
+   "Camera",
+   "camere",
+   "Camera lilla"
+  ],
+  [
+   "g06.jpg",
+   "Camera",
+   "camere",
+   "Angolo scrivania"
+  ],
+  [
+   "g07.jpg",
+   "Bagno",
+   "camere",
+   "Il bagno"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Osimo",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>B&B Camera e Caffè</b>, Via Recanati 44, Osimo (AN)",
+  "<b>Tel. 328 492 2346</b>",
+  "info@cameraecaffeosimo.it",
+  "Parcheggio e wifi gratis"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=B%26B+Camera+e+Caff%C3%A8+Osimo"
+  ],
+  [
+   "Pagina attuale",
+   "https://beb.it/cameraecaffe/it/"
+  ]
+ ],
+ "tel_href": "393284922346",
+ "copy_number": "328 492 2346"
+}
