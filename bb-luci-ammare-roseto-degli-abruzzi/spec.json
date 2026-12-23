@@ -1,0 +1,226 @@
+{
+ "settore": "bnb",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "bb-luci-ammare-roseto-degli-abruzzi",
+ "name": "B&B Luci a'mmare",
+ "short": "Luci a'mmare",
+ "wa": "393472509711",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f4f9fb",
+  "ink": "#14282f",
+  "mute": "#587079",
+  "line": "#d9e7ec",
+  "c": "#1f6f8b",
+  "c2": "#2f8fae",
+  "a": "#e0833a",
+  "navy": "#14282f",
+  "sun": "#f3d9a6"
+ },
+ "nav": [
+  [
+   "locale",
+   "Le camere"
+  ],
+  [
+   "storia",
+   "Il B&B"
+  ],
+  [
+   "serata",
+   "Cosa ti serve"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Roseto degli Abruzzi (TE)",
+  "3 camere matrimoniali",
+  "Terrazza solarium vista mare"
+ ],
+ "logo_img": null,
+ "logo_h": 74,
+ "logo_top": "Bed & Breakfast",
+ "logo_name": "Luci a'mmare",
+ "logo_sub": "Roseto degli Abruzzi · Teramo",
+ "eyebrow": "Roseto degli Abruzzi · Abruzzo",
+ "h1": "Le luci dal mare, la colazione sulla terrazza",
+ "lead": "Tre camere matrimoniali con bagno privato e aria condizionata, due delle quali si affacciano sul grande terrazzo solarium con vista mare.",
+ "marquee": [
+  "Vista mare",
+  "Terrazza solarium",
+  "3 camere",
+  "Colazione",
+  "Roseto degli Abruzzi"
+ ],
+ "toggle": {
+  "eyebrow": "Il B&B",
+  "title": "Camera o terrazza?",
+  "a": {
+   "tab": "Le camere",
+   "img": "a.jpg",
+   "text": "Tre camere matrimoniali, sobrie e spaziose, con bagno privato e aria condizionata. Si può aggiungere un terzo letto e, nella suite più grande, anche un quarto.",
+   "btn": "Chiedi la disponibilità"
+  },
+  "b": {
+   "tab": "La terrazza",
+   "img": "b.jpg",
+   "text": "Un grande terrazzo solarium con vista mare, dove fare colazione e guardare le luci delle barche dei pescatori.",
+   "btn": "Chiedi la disponibilità"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La sala comune del B&B",
+  "eyebrow": "Il B&B",
+  "title": "Le luci dal mare",
+  "text": "Il nome viene da un termine dialettale locale: sono le lampade a prua delle barche dei pescatori, che dalla terrazza si vedono illuminare il mare di notte. Il B&B è stato il secondo ad aprire a Roseto.",
+  "facts": [
+   "<b>3 camere</b> matrimoniali",
+   "<b>Terrazza</b> solarium vista mare",
+   "<b>Lungomare Trieste</b>, Roseto"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti serve?",
+  "q1": "Con chi viaggi?",
+  "o1": [
+   [
+    "In coppia",
+    "Una camera matrimoniale",
+    "Con bagno privato e aria condizionata."
+   ],
+   [
+    "Con un amico",
+    "Una camera con terzo letto",
+    "Si può aggiungere un terzo letto."
+   ],
+   [
+    "In famiglia",
+    "La suite più grande",
+    "Possibile anche un quarto letto."
+   ]
+  ],
+  "q2": "Cosa ti interessa?",
+  "o2": [
+   [
+    "Colazione",
+    "Si fa sulla terrazza panoramica."
+   ],
+   [
+    "Mare",
+    "Il B&B è sul Lungomare Trieste, con vista mare dalla terrazza."
+   ],
+   [
+    "Bici",
+    "Dalla ciclovia verde adriatica si raggiungono le località vicine."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Il B&B",
+ "gal_title": "Le camere e la terrazza",
+ "gal_dummy": 0,
+ "cats": [
+  [
+   "camere",
+   "Le camere"
+  ]
+ ],
+ "gallery": [
+  [
+   "g01.jpg",
+   "Colazione",
+   "camere",
+   "La colazione"
+  ],
+  [
+   "g02.jpg",
+   "Colazione",
+   "camere",
+   "Tavola della colazione"
+  ],
+  [
+   "g03.jpg",
+   "Tazze",
+   "camere",
+   "Tazze e piattini"
+  ],
+  [
+   "g04.jpg",
+   "Scala",
+   "camere",
+   "Salone con scala"
+  ],
+  [
+   "g05.jpg",
+   "Camera",
+   "camere",
+   "Camera con letto in ferro"
+  ],
+  [
+   "g06.jpg",
+   "Salone",
+   "camere",
+   "Il salone"
+  ],
+  [
+   "g07.jpg",
+   "Terrazza",
+   "camere",
+   "La terrazza con ombrelloni"
+  ],
+  [
+   "g08.jpg",
+   "Gazebo",
+   "camere",
+   "Il gazebo in giardino"
+  ],
+  [
+   "g09.jpg",
+   "Salotto",
+   "camere",
+   "Il salotto"
+  ],
+  [
+   "g10.jpg",
+   "Dettaglio",
+   "camere",
+   "Il letto in ferro battuto"
+  ]
+ ],
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "Apri il menù",
+ "visit_title": "A Roseto degli Abruzzi",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>B&B Luci a'mmare</b>, Lungomare Trieste 32, Roseto degli Abruzzi (TE)",
+  "<b>Tel. 347 250 9711</b>",
+  "info@luciammare.com",
+  "Camere con bagno privato e aria condizionata"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=B%26B+Luci+a%27mmare+Roseto+degli+Abruzzi"
+  ],
+  [
+   "Pagina attuale",
+   "https://beb.it/luciammare/it/"
+  ]
+ ],
+ "tel_href": "393472509711",
+ "copy_number": "347 250 9711"
+}
