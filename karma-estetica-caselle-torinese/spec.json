@@ -1,0 +1,205 @@
+{
+ "settore": "estetica",
+ "stile": "editoriale",
+ "hero": "hero.jpg",
+ "slug": "karma-estetica-caselle-torinese",
+ "name": "Karma Estetica di Mirella",
+ "short": "Karma Estetica",
+ "wa": "393348454383",
+ "fonts": [
+  "Fraunces",
+  "Outfit"
+ ],
+ "colors": {
+  "bg": "#f8f6f1",
+  "ink": "#17242b",
+  "mute": "#5f6d73",
+  "line": "#e4e1d8",
+  "c": "#1d7aa3",
+  "c2": "#2b92bf",
+  "a": "#c9962b",
+  "navy": "#14222a",
+  "sun": "#f0d99b"
+ },
+ "nav": [
+  [
+   "locale",
+   "I trattamenti"
+  ],
+  [
+   "storia",
+   "Il centro"
+  ],
+  [
+   "serata",
+   "Cosa cerchi"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Caselle Torinese (TO)",
+  "Trattamenti e massaggi",
+  "Via Torino 30"
+ ],
+ "logo_img": null,
+ "logo_top": "Centro estetico",
+ "logo_name": "Karma Estetica",
+ "logo_sub": "di Mirella · Caselle Torinese",
+ "eyebrow": "Caselle Torinese · Centro estetico",
+ "h1": "Trattamenti e massaggi a Caselle Torinese",
+ "lead": "Karma Estetica di Mirella, in Via Torino a Caselle Torinese: massaggi, trattamenti viso, cera brasiliana e bagno sonoro con campana tibetana.",
+ "marquee": [
+  "Massaggi",
+  "Trattamenti viso",
+  "Cera brasiliana",
+  "Bagno sonoro",
+  "Caselle Torinese"
+ ],
+ "toggle": {
+  "eyebrow": "Il benessere",
+  "title": "Massaggio o viso?",
+  "a": {
+   "tab": "Massaggio",
+   "img": "a.jpg",
+   "text": "Massaggio rilassante professionale al cioccolato con spa su lettino Aquaria, tra i trattamenti proposti dal centro.",
+   "btn": "Prenota un trattamento"
+  },
+  "b": {
+   "tab": "Viso",
+   "img": "b.jpg",
+   "text": "Trattamenti viso anche con i nuovi fili tensori di collagene, contro il cedimento dei tessuti.",
+   "btn": "Prenota un trattamento"
+  }
+ },
+ "about": {
+  "img": "about.jpg",
+  "alt": "La zona d'accoglienza del centro con divano bianco e quadro",
+  "eyebrow": "Il centro",
+  "title": "Un centro estetico a Caselle Torinese",
+  "text": "Karma Estetica di Mirella propone massaggi, trattamenti viso, cera brasiliana e, come novità, il bagno sonoro con campana tibetana. Si riceve su prenotazione.",
+  "facts": [
+   "<b>Massaggi</b> e viso",
+   "<b>Bagno sonoro</b> con campana tibetana",
+   "Su <b>prenotazione</b>"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa cerchi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Un massaggio",
+    "Massaggi",
+    "Dal massaggio rilassante al cioccolato a quello con spa su lettino Aquaria."
+   ],
+   [
+    "Cura del viso",
+    "Trattamenti viso",
+    "Anche con i nuovi fili tensori di collagene."
+   ],
+   [
+    "Epilazione",
+    "Cera brasiliana",
+    "Il centro effettua il servizio di cera brasiliana."
+   ]
+  ],
+  "q2": "Quando vuoi venire?",
+  "o2": [
+   [
+    "Presto",
+    "Chiama lo 011 9913199 o scrivi su WhatsApp."
+   ],
+   [
+    "Con calma",
+    "Si riceve su prenotazione, da martedì a sabato."
+   ],
+   [
+    "Ancora non so",
+    "Scrivici: ti consigliamo il trattamento giusto."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dal centro",
+ "gal_title": "Il centro e le cabine",
+ "cats": [
+  [
+   "centro",
+   "Il centro"
+  ],
+  [
+   "cabine",
+   "Le cabine"
+  ]
+ ],
+ "gallery": [
+  [
+   "g1.jpg",
+   "La sera",
+   "centro",
+   "L'ingresso del centro di sera"
+  ],
+  [
+   "g2.jpg",
+   "L'ingresso",
+   "centro",
+   "La vetrina e l'insegna Karma Estetica"
+  ],
+  [
+   "g3.jpg",
+   "Lettino",
+   "cabine",
+   "Il comando del lettino con le funzioni"
+  ],
+  [
+   "g4.jpg",
+   "L'accoglienza",
+   "centro",
+   "Zona d'attesa con il divano bianco"
+  ],
+  [
+   "g5.jpg",
+   "La cabina",
+   "cabine",
+   "Cabina con lettino e pareti gialle"
+  ],
+  [
+   "g6.jpg",
+   "Apparecchiatura",
+   "cabine",
+   "Apparecchiatura per i trattamenti viso"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": "https://karma-esteticaweb.webnode.it/",
+ "menu_sub": "Il sito attuale del centro, con la galleria e i contatti.",
+ "menu_btn": "Vedi il sito attuale",
+ "visit_title": "A Caselle Torinese, in Via Torino",
+ "visit_img": "visit.jpg",
+ "info": [
+  "<b>Via Torino 30</b>, Caselle Torinese (TO)",
+  "<b>Tel. 011 9913199</b> · Cell. 334 8454383",
+  "Mar-Sab 9-20 continuato · Dom e Lun chiuso · su prenotazione",
+  "orchideafenice@gmail.com"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Via+Torino+30+Caselle+Torinese"
+  ],
+  [
+   "Sito attuale",
+   "https://karma-esteticaweb.webnode.it/"
+  ]
+ ],
+ "tel_href": "393348454383",
+ "copy_number": "334 8454383"
+}
