@@ -1,0 +1,246 @@
+{
+ "settore": "agriturismo",
+ "stile": "classico",
+ "hero": "hero.jpg",
+ "slug": "agriturismo-arcobaleno-aramengo",
+ "name": "Agriturismo Arcobaleno",
+ "short": "Arcobaleno",
+ "wa": "393474191801",
+ "fonts": [
+  "DM Serif Display",
+  "Poppins"
+ ],
+ "colors": {
+  "bg": "#fbf7ee",
+  "ink": "#2a2320",
+  "mute": "#6a5f58",
+  "line": "#ece2cf",
+  "c": "#b9542a",
+  "c2": "#d06a3c",
+  "a": "#4f8a4b",
+  "navy": "#33283f",
+  "sun": "#f2c94c"
+ },
+ "nav": [
+  [
+   "locale",
+   "L'agriturismo"
+  ],
+  [
+   "storia",
+   "La storia"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Aramengo (AT)",
+  "Cucina vegetariana e vegana",
+  "Fattoria didattica e apicoltura"
+ ],
+ "logo_img": null,
+ "logo_top": "Agriturismo",
+ "logo_name": "Arcobaleno",
+ "logo_sub": "Aramengo d'Asti · Monferrato",
+ "eyebrow": "Aramengo d'Asti · Monferrato",
+ "h1": "Cucina vegetariana, api e yurta sulle colline del Monferrato",
+ "lead": "Un piccolo agriturismo ad Aramengo d'Asti: cucina esclusivamente vegetariana o vegana, quattro camere, fattoria didattica, miele proprio e una yurta per eventi.",
+ "marquee": [
+  "Agriturismo",
+  "Cucina vegetariana",
+  "Miele",
+  "Fattoria didattica",
+  "Yurta"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra proposta",
+  "title": "A tavola o tra le api?",
+  "a": {
+   "tab": "La cucina",
+   "img": "peperoni.jpg",
+   "text": "Facciamo esclusivamente cucina vegetariana o vegana, con menù fisso. Su prenotazione, per pranzi, cene e giorni di festa.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "Le api",
+   "img": "apicoltore.jpg",
+   "text": "Abbiamo le api e produciamo miele di acacia, castagno, tiglio, ciliegio, rododendro, edera e millefiori, oltre a propoli, candele in cera d'api e nocciomiele.",
+   "btn": "Chiedi il miele"
+  }
+ },
+ "about": {
+  "img": "interno.jpg",
+  "alt": "L'interno della cascina con la scala in legno",
+  "eyebrow": "La cascina",
+  "title": "Una cascina tra le colline, a 30 km da Asti",
+  "text": "Siamo un piccolo agriturismo sulle colline del Monferrato, a 20 km da Chivasso, 40 da Torino e 30 da Asti. Per il pernottamento abbiamo quattro camere, per un totale di 15-20 posti letto. Siamo anche Fattoria Didattica, soprattutto per le scuole, e abbiamo una yurta di 8 metri di diametro per eventi e workshop.",
+  "facts": [
+   "Cucina <b>vegetariana o vegana</b>",
+   "<b>4 camere</b>, 15-20 posti letto",
+   "<b>Yurta</b> di 8 metri per eventi"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va da noi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Mangiare",
+    "Menù vegetariano o vegano",
+    "Solo menù fisso, su prenotazione, con piatti vegetariani o vegani."
+   ],
+   [
+    "Dormire",
+    "Quattro camere",
+    "Camere in cascina tra le colline del Monferrato, per 15-20 posti letto."
+   ],
+   [
+    "Vivere un evento",
+    "La yurta",
+    "Workshop, yoga, musica ed eventi nella yurta, con aperitivi vegetariani."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In coppia",
+    "Una cena vegetariana e una notte in cascina."
+   ],
+   [
+    "In famiglia",
+    "Un giorno in fattoria: api, asini e gallinelle."
+   ],
+   [
+    "Con la scuola",
+    "Percorsi didattici: il mondo delle api, dal grano ai biscotti, i giochi di una volta."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dall'agriturismo",
+ "gal_title": "Cascina, yurta e fattoria",
+ "cats": [
+  [
+   "cascina",
+   "Cascina e camere"
+  ],
+  [
+   "fattoria",
+   "Fattoria e prodotti"
+  ]
+ ],
+ "gallery": [
+  [
+   "sala.jpg",
+   "La sala",
+   "cascina",
+   "La sala da pranzo con il camino"
+  ],
+  [
+   "giardino.jpg",
+   "Il giardino",
+   "cascina",
+   "Il giardino con il tavolo apparecchiato"
+  ],
+  [
+   "camera.jpg",
+   "Una camera",
+   "cascina",
+   "Camera con letti a castello"
+  ],
+  [
+   "camera2.jpg",
+   "Camera matrimoniale",
+   "cascina",
+   "Camera matrimoniale con il copriletto a fiori"
+  ],
+  [
+   "yurta.jpg",
+   "La yurta",
+   "cascina",
+   "La yurta nel prato"
+  ],
+  [
+   "yurta-interno.jpg",
+   "Dentro la yurta",
+   "cascina",
+   "L'interno della yurta con il pavimento in legno"
+  ],
+  [
+   "asini.jpg",
+   "Gli asini",
+   "fattoria",
+   "Due asini che si affacciano alla staccionata"
+  ],
+  [
+   "galline.jpg",
+   "Galli e galline",
+   "fattoria",
+   "Un gallo e le galline nel prato"
+  ],
+  [
+   "arnia.jpg",
+   "L'arnia didattica",
+   "fattoria",
+   "I bambini osservano un'arnia con vetro"
+  ],
+  [
+   "bambini.jpg",
+   "Fattoria didattica",
+   "fattoria",
+   "Bambini in visita alla fattoria"
+  ],
+  [
+   "miele.jpg",
+   "Il miele",
+   "fattoria",
+   "Un vasetto del nostro miele"
+  ],
+  [
+   "vasetti.jpg",
+   "I vasetti",
+   "fattoria",
+   "Gli scaffali con i prodotti dell'azienda"
+  ],
+  [
+   "paiolo.jpg",
+   "Il paiolo",
+   "fattoria",
+   "Un grande paiolo sul fuoco all'aperto"
+  ]
+ ],
+ "gal_dummy": 0,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null,
+ "menu_sub": "",
+ "menu_btn": "",
+ "visit_title": "Ad Aramengo, in Borgata Pratorotondo",
+ "visit_img": "cancello.jpg",
+ "info": [
+  "<b>Borgata Pratorotondo 65</b>, Aramengo d'Asti (AT)",
+  "<b>Tel. 0141 909183</b> · cell. 347 419 1801 (Paolo) · 340 806 0688 (Antonella)",
+  "antonella.chareun@libero.it"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Agriturismo+Arcobaleno+Borgata+Pratorotondo+65+Aramengo"
+  ],
+  [
+   "Sito attuale",
+   "https://sites.google.com/view/agriturismo-arcobaleno"
+  ]
+ ],
+ "tel_href": "393474191801",
+ "copy_number": "347 419 1801"
+}
