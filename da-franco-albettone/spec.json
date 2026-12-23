@@ -1,0 +1,187 @@
+{
+ "slug": "da-franco-albettone",
+ "settore": "ristorante",
+ "stile": "classico",
+ "name": "Ristorante Da Franco",
+ "short": "Da Franco",
+ "wa": "390444790600",
+ "tel_href": "390444790600",
+ "copy_number": "0444 790600",
+ "fonts": [
+  "Fraunces",
+  "Work Sans"
+ ],
+ "colors": {
+  "bg": "#fbf4ea",
+  "ink": "#2a1a12",
+  "mute": "#6a5646",
+  "line": "#eadccb",
+  "c": "#a8321f",
+  "c2": "#c24530",
+  "a": "#7a5a23",
+  "navy": "#2b1a12",
+  "sun": "#f0c36d"
+ },
+ "nav": [
+  [
+   "locale",
+   "La cucina"
+  ],
+  [
+   "storia",
+   "Il locale"
+  ],
+  [
+   "serata",
+   "Cosa ti va"
+  ],
+  [
+   "foto",
+   "Foto"
+  ],
+  [
+   "vieni",
+   "Dove siamo"
+  ]
+ ],
+ "chips": [
+  "Albettone (VI)",
+  "Cucina vicentina",
+  "Dal 1970"
+ ],
+ "eyebrow": "Albettone · Vicenza",
+ "h1": "La cucina vicentina di una volta, ad Albettone",
+ "lead": "Pasta fatta in casa e carne allo spiedo o ai ferri, in un ristorante a gestione familiare che cucina dal 1970.",
+ "marquee": [
+  "Cucina vicentina",
+  "Pasta fatta in casa",
+  "Carne allo spiedo",
+  "Dal 1970",
+  "Albettone"
+ ],
+ "toggle": {
+  "eyebrow": "La nostra cucina",
+  "title": "Spiedo o dolce?",
+  "a": {
+   "tab": "Alla brace",
+   "img": "spiedo.jpg",
+   "text": "Carne allo spiedo, su prenotazione, e carne ai ferri: il cuore della cucina veneta di casa.",
+   "btn": "Prenota un tavolo"
+  },
+  "b": {
+   "tab": "I dolci",
+   "img": "dolci.jpg",
+   "text": "Dolci casarecci, buoni e genuini, per chiudere il pranzo o la cena.",
+   "btn": "Prenota un tavolo"
+  }
+ },
+ "about": {
+  "img": "terrazza.jpg",
+  "alt": "La terrazza all'aperto del ristorante",
+  "eyebrow": "Il locale",
+  "title": "Gestione familiare dal 1970",
+  "text": "Il Ristorante Da Franco accoglie in un ambiente rustico, raffinato e ospitale, dove assaggiare i sapori delle specialità caserecce locali: pasta fresca fatta in casa ogni giorno, carne allo spiedo su prenotazione, dolci fatti in casa.",
+  "facts": [
+   "<b>Pasta fresca</b> fatta in casa ogni giorno",
+   "<b>Carne allo spiedo</b> su prenotazione",
+   "<b>Albettone</b> (VI)"
+  ]
+ },
+ "quiz": {
+  "title": "Cosa ti va oggi?",
+  "q1": "Cosa desideri?",
+  "o1": [
+   [
+    "Pasta",
+    "Pasta fresca fatta in casa",
+    "Preparata ogni giorno: chiedi cosa c'è oggi."
+   ],
+   [
+    "Carne",
+    "Spiedo o ferri",
+    "La carne allo spiedo si prenota: telefona per tempo."
+   ],
+   [
+    "Un dolce",
+    "Un dolce casereccio",
+    "Dolci fatti in casa, buoni e genuini."
+   ]
+  ],
+  "q2": "Con chi sei?",
+  "o2": [
+   [
+    "In due",
+    "Un pranzo o una cena per due."
+   ],
+   [
+    "Con amici",
+    "Prenota per tempo, soprattutto se vuoi la carne allo spiedo."
+   ],
+   [
+    "In famiglia",
+    "Dillo al telefono, ti consiglieranno il tavolo."
+   ]
+  ]
+ },
+ "gal_eyebrow": "Dalla cucina e dalla sala",
+ "gal_title": "Carne, sala e terrazza",
+ "cats": [
+  [
+   "cucina",
+   "La cucina"
+  ],
+  [
+   "sala",
+   "La sala"
+  ]
+ ],
+ "gallery": [
+  [
+   "arrosti.jpg",
+   "Gli arrosti",
+   "cucina",
+   "Arrosti in teglia"
+  ],
+  [
+   "girarrosto.jpg",
+   "Il girarrosto",
+   "cucina",
+   "Il grande girarrosto al centro della sala"
+  ],
+  [
+   "carne.jpg",
+   "Allo spiedo",
+   "cucina",
+   "Carne allo spiedo accanto al fuoco"
+  ],
+  [
+   "sala.jpg",
+   "La sala",
+   "sala",
+   "La sala con i tavoli apparecchiati"
+  ]
+ ],
+ "gal_dummy": 0,
+ "visit_title": "Ad Albettone, in via Castello",
+ "visit_img": "griglia.jpg",
+ "info": [
+  "<b>Via Castello 12</b>, 36020 Albettone (VI)",
+  "<b>Tel. 0444 790600</b> · ristorantedafrancoalbettone@gmail.com",
+  "Mercoledì, venerdì e sabato pranzo e cena · domenica 9:00-23:00 · lunedì, martedì e giovedì solo pranzo"
+ ],
+ "links": [
+  [
+   "Indicazioni",
+   "https://www.google.com/maps/dir/?api=1&destination=Ristorante+da+Franco+Via+Castello+12+Albettone"
+  ],
+  [
+   "Sito attuale",
+   "https://gloriapani89.wixsite.com/website"
+  ]
+ ],
+ "hero": "hero.jpg",
+ "logo_img": null,
+ "reviews": [],
+ "rev_lead": "",
+ "menu_url": null
+}
